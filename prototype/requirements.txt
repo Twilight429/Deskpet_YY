@@ -1,0 +1,4 @@
+# Python 3.10+ with Tkinter. No web dependencies or network services.
+# Pillow provides antialiased scaling for the reference-based character art.
+# Without Pillow, Tkinter scales the same PNGs by integer factors.
+Pillow>=10

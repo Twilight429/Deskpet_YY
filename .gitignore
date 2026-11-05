@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+prototype/data/
+prototype/startup-error.log
+prototype/*-check-*/
+prototype/ui-smoke-*/
+v4/tts-test-*/
+*.log
+*.zip
+*.part
+v4/runtime/
+v4/logs/
+v4/outputs/
+# Local voice assets are supplied separately, including reference recordings.
+v4/秧秧_ZH/
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+# Original requirement extract and review archives are local source material.
+docs/requirements-extracted.txt
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example

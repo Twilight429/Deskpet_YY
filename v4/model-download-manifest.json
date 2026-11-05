@@ -1,0 +1,120 @@
+{
+  "repository": "lj1995/GPT-SoVITS",
+  "revision": "8f8857563c040d542de108a2c18b0425abd6c9c5",
+  "files": [
+    {
+      "type": "file",
+      "oid": "0bb839d4b0cd2ad41cb13c6500fd660800aaefdf",
+      "size": 1449,
+      "path": "chinese-hubert-base/config.json"
+    },
+    {
+      "type": "file",
+      "oid": "409547bbb99588f69a603019a707505610fa38d3",
+      "size": 212,
+      "path": "chinese-hubert-base/preprocessor_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "a73dedefbc10383bc70e289fe0897d2157c6f66b",
+      "size": 188811417,
+      "lfs": {
+        "oid": "24164f129c66499d1346e2aa55f183250c223161ec2770c0da3d3b08cf432d3c",
+        "size": 188811417,
+        "pointerSize": 134
+      },
+      "xetHash": "fb2028f4a31a17a464d12317f7ec7e5c551104da078fb2f6238ee87f460e8e82",
+      "path": "chinese-hubert-base/pytorch_model.bin"
+    },
+    {
+      "type": "file",
+      "oid": "3ae58d7f0734373bb28d3b6b9d6858b34f600b4a",
+      "size": 963,
+      "path": "chinese-roberta-wwm-ext-large/config.json"
+    },
+    {
+      "type": "file",
+      "oid": "9d67762821a81a27af2c60d8094ad86cad6510c3",
+      "size": 651225145,
+      "lfs": {
+        "oid": "e53a693acc59ace251d143d068096ae0d7b79e4b1b503fa84c9dcf576448c1d8",
+        "size": 651225145,
+        "pointerSize": 134
+      },
+      "xetHash": "cc347a6ac57fe7c9830f6be93e68423580acb87bfae382a4b53d9f9703f2cfc3",
+      "path": "chinese-roberta-wwm-ext-large/pytorch_model.bin"
+    },
+    {
+      "type": "file",
+      "oid": "9e77beb20869ea3b7850166fbc8cc7734662a017",
+      "size": 268962,
+      "path": "chinese-roberta-wwm-ext-large/tokenizer.json"
+    },
+    {
+      "type": "file",
+      "oid": "0176922b6a3ddd823b3357fd934c14279980c583",
+      "size": 769025545,
+      "lfs": {
+        "oid": "906fe22f48c3e037a389df291d4d32a9414e15dbb8f9628643e83aaced109ea4",
+        "size": 769025545,
+        "pointerSize": 134
+      },
+      "xetHash": "c246f202f3643af6b2adc3640d8a87bcd08c697b4676ba20bbd50654efc1fc21",
+      "path": "gsv-v4-pretrained/s2Gv4.pth"
+    },
+    {
+      "type": "file",
+      "oid": "6691a922691bb7fab617b5aed395b1566e4cec87",
+      "size": 57781109,
+      "lfs": {
+        "oid": "4d611913df7b12d49e8976c944558d2d096816365edfc6c35a9e85b67dd14ed9",
+        "size": 57781109,
+        "pointerSize": 133
+      },
+      "xetHash": "c6def718f11884df93be1e99b7b2f0e0cc9a3ccb821706a47e2e730daa89d253",
+      "path": "gsv-v4-pretrained/vocoder.pth"
+    }
+  ],
+  "g2pw": {
+    "url": "https://huggingface.co/XXXXRT/GPT-SoVITS-Pretrained/resolve/main/G2PWModel.zip",
+    "size": 588856634,
+    "sha256": "46292be0374a49308069233cd5c147ae4c41806558e4781a2467a31a4d8099da",
+    "files": [
+      {
+        "path": "G2PWModel/bopomofo_to_pinyin_wo_tune_dict.json",
+        "size": 7739,
+        "sha256": "0fe90e26be7653023772b3ad2d08952961bbf295fb39ba685c7172d3d9769f52"
+      },
+      {
+        "path": "G2PWModel/char_bopomofo_dict.json",
+        "size": 1851143,
+        "sha256": "4832fb6a553a9c5ee0c18b5cb698ce0acc312f324ee77ee61c340266d228184d"
+      },
+      {
+        "path": "G2PWModel/config.py",
+        "size": 347,
+        "sha256": "b6154e494355d14a8d2c8a38d07720f77b34479e26aab21a5f63495ae904da76"
+      },
+      {
+        "path": "G2PWModel/g2pW.onnx",
+        "size": 635212732,
+        "sha256": "2eb3c71fd95117b2e1abef8d2d0cd78aae894bbe7f0fac105ddc9c32ce63cbd0"
+      },
+      {
+        "path": "G2PWModel/MONOPHONIC_CHARS.txt",
+        "size": 120744,
+        "sha256": "fe7ed53098648441a94f414ed5fd3395789d1dceb98dc1e584489c2d43036b69"
+      },
+      {
+        "path": "G2PWModel/POLYPHONIC_CHARS.txt",
+        "size": 102444,
+        "sha256": "cc7e5a3eb377e3289af5e3a6be7505ac11a0d21422f80cfbf161059798f8671b"
+      },
+      {
+        "path": "G2PWModel/version",
+        "size": 5,
+        "sha256": "cf063c2ce8ac1403d4dca358f0568dfd32684e7a4412e24bc6e7cd1a7cd0cefb"
+      }
+    ]
+  }
+}

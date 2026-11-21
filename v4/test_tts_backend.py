@@ -2,6 +2,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+import wave
 
 import numpy as np
 
@@ -26,6 +27,15 @@ class AdapterTests(unittest.TestCase):
         self.temp=tempfile.TemporaryDirectory(prefix="tts-test-",dir=Path(__file__).resolve().parent)
         self.base=Path(self.temp.name)
         self.patch=patch.object(backend,"BASE",self.base);self.patch.start()
+        voice = self.base / "voice"
+        voice_patch = patch.object(backend, "VOICE", voice)
+        voice_patch.start()
+        self.addCleanup(voice_patch.stop)
+        reference = voice / "reference_audios" / "测试参考音频.wav"
+        reference.parent.mkdir(parents=True)
+        with wave.open(str(reference), "wb") as audio:
+            audio.setparams((1, 2, 16000, 0, "NONE", "not compressed"))
+            audio.writeframes(b"\0\0" * 1600)
         self.engine=backend.YangyangTTS();self.engine.pipeline=Pipeline();self.engine.device_label="unit-test"
     def tearDown(self):
         self.patch.stop()

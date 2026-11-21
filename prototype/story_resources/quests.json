@@ -1,0 +1,2543 @@
+{
+  "schema_version": 1,
+  "coverage": "根据已取得的任务页、版本公告与可核对的本地任务依赖整理。灰机页面缺口单独列出，目录不能代表全游戏覆盖。",
+  "source_url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+  "dependency_policy": "explicit_prerequisites_only",
+  "missing_pages": [
+    "危行任务/荣耀尽头的天空",
+    "奇谭任务/璇心如月寄尘情",
+    "潮汐任务/予以明日的花束"
+  ],
+  "quests": [
+    {
+      "id": "prologue-1",
+      "label": "序章 · 万象新声·上",
+      "requires": [],
+      "kind": "潮汐任务",
+      "chapter": "序章",
+      "act": "",
+      "source_title": "潮汐任务/万象新声",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E4%B8%87%E8%B1%A1%E6%96%B0%E5%A3%B0",
+        "revision": "53385",
+        "pageid": 14212,
+        "sha256": "0f540eaefbbea639d8ecb84dd3877912a7b8708d99cc4ca9cc3d7d21dd06e85a"
+      },
+      "aliases": [
+        "万象新声·上"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "万象新声·上",
+          "description_sha256": "f247cb600e7b45a2219a87590529fd0dff50a1ca05bce6a0da8805f75234aa4e"
+        }
+      ],
+      "dependency_basis": "preserved_baseline_subtask_dependency",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第一章·序幕「"
+      },
+      "chapter_source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%A8%A1%E6%9D%BF%3A%E4%BB%BB%E5%8A%A1%E4%BF%A1%E6%81%AF",
+        "revision": "50254",
+        "parameter": "章号",
+        "value": "0"
+      },
+      "dependency_source": {
+        "stable_id": "prologue-1",
+        "catalog_source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾"
+      }
+    },
+    {
+      "id": "prologue-2",
+      "label": "序章 · 万象新声·下",
+      "requires": [
+        "prologue-1"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "序章",
+      "act": "",
+      "source_title": "潮汐任务/万象新声",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E4%B8%87%E8%B1%A1%E6%96%B0%E5%A3%B0",
+        "revision": "53385",
+        "pageid": 14212,
+        "sha256": "0f540eaefbbea639d8ecb84dd3877912a7b8708d99cc4ca9cc3d7d21dd06e85a"
+      },
+      "aliases": [
+        "万象新声·下"
+      ],
+      "subtasks": [
+        {
+          "index": 2,
+          "title": "万象新声·下",
+          "description_sha256": "f247cb600e7b45a2219a87590529fd0dff50a1ca05bce6a0da8805f75234aa4e"
+        }
+      ],
+      "dependency_basis": "preserved_baseline_subtask_dependency",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第一章·序幕「"
+      },
+      "chapter_source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%A8%A1%E6%9D%BF%3A%E4%BB%BB%E5%8A%A1%E4%BF%A1%E6%81%AF",
+        "revision": "50254",
+        "parameter": "章号",
+        "value": "0"
+      },
+      "dependency_source": {
+        "stable_id": "prologue-2",
+        "catalog_source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾"
+      }
+    },
+    {
+      "id": "chapter1-act1",
+      "label": "第一章·第一幕 · 嘤鸣初相召",
+      "requires": [
+        "prologue-2"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第一幕",
+      "source_title": "潮汐任务/嘤鸣初相召",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%98%A4%E9%B8%A3%E5%88%9D%E7%9B%B8%E5%8F%AC",
+        "revision": "26150",
+        "pageid": 14214,
+        "sha256": "9348bcecda5a9726a2008446b2dd69d2763bcace86bfa1926d4ab86c3506f71c"
+      },
+      "aliases": [
+        "嘤鸣初相召"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "嘤鸣初相召",
+          "description_sha256": "e6291a29b3bb3afe83c2de8406805d70f8127085349b34b935ffab46987b5c78"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第一幕「"
+      }
+    },
+    {
+      "id": "chapter1-act2",
+      "label": "第一章·第二幕 · 撞金止行阵",
+      "requires": [
+        "chapter1-act1"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第二幕",
+      "source_title": "潮汐任务/撞金止行阵",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%92%9E%E9%87%91%E6%AD%A2%E8%A1%8C%E9%98%B5",
+        "revision": "26167",
+        "pageid": 14231,
+        "sha256": "17c2a4677f1278dc27a2371a622c81b00f61b2b0e8cd9433f06f0861e958914e"
+      },
+      "aliases": [
+        "撞金止行阵"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "撞金止行阵",
+          "description_sha256": "d6137dc0e54d447a5d0869c7720c802e05ec1c6a96515ec8b782e65871b45093"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第二幕「"
+      }
+    },
+    {
+      "id": "chapter1-act3",
+      "label": "第一章·第三幕 · 奔策候残星",
+      "requires": [
+        "chapter1-act2"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第三幕",
+      "source_title": "潮汐任务/奔策候残星",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%A5%94%E7%AD%96%E5%80%99%E6%AE%8B%E6%98%9F",
+        "revision": "26155",
+        "pageid": 14219,
+        "sha256": "a8554dc00c8d335ecbc0187c05b7bc60652bc8db77099581f3f46fa9c51aebaf"
+      },
+      "aliases": [
+        "奔策候残星"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "奔策候残星",
+          "description_sha256": "effd1a0e6a20518228f78d028f632b0c29736a45e75668cbf1e51d4bbb440e93"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第三幕「"
+      }
+    },
+    {
+      "id": "chapter1-act4",
+      "label": "第一章·第四幕 · 庭际刀刃鸣",
+      "requires": [
+        "chapter1-act3"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第四幕",
+      "source_title": "潮汐任务/庭际刀刃鸣",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%BA%AD%E9%99%85%E5%88%80%E5%88%83%E9%B8%A3",
+        "revision": "26316",
+        "pageid": 14222,
+        "sha256": "22e4ada6207a9060c7bd73167f54e917bb4c1d76dc79fe4743458473638f42b0"
+      },
+      "aliases": [
+        "庭际刀刃鸣"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "庭际刀刃鸣",
+          "description_sha256": "8ba1209b596f4f2d56b4f6f5ccb5daa358ef39431f6f55d945cb1364d215535f"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第四幕「"
+      }
+    },
+    {
+      "id": "chapter1-act5",
+      "label": "第一章·第五幕 · 欲知天将雨",
+      "requires": [
+        "chapter1-act4"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第五幕",
+      "source_title": "潮汐任务/欲知天将雨",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%AC%B2%E7%9F%A5%E5%A4%A9%E5%B0%86%E9%9B%A8",
+        "revision": "26175",
+        "pageid": 14239,
+        "sha256": "aa39b167fea297ef256e94a50445ec5076534aaaffab041e9c2660eb4c7646ca"
+      },
+      "aliases": [
+        "欲知天将雨"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "欲知天将雨",
+          "description_sha256": "1b63df5caabb4d4780b66d4ee79a1bcca27cb54ca89ba7c957a0dc988254b073"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第五幕「"
+      }
+    },
+    {
+      "id": "chapter1-act6",
+      "label": "第一章·第六幕 · 千里卷戎旌",
+      "requires": [
+        "chapter1-act5"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第六幕",
+      "source_title": "潮汐任务/千里卷戎旌",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%8D%83%E9%87%8C%E5%8D%B7%E6%88%8E%E6%97%8C",
+        "revision": "26211",
+        "pageid": 14211,
+        "sha256": "f8d978f0985c160654a9e0fa86f1c7630a895cbfca495006a7e5b26be06eb4ff"
+      },
+      "aliases": [
+        "千里卷戎旌"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "千里卷戎旌",
+          "description_sha256": "b68fffe696af0b5f710c365c758ceeda83c224a3f18ce7645f1502e8b2d9e1f4"
+        },
+        {
+          "index": 2,
+          "title": "千里卷戎旌",
+          "description_sha256": "b68fffe696af0b5f710c365c758ceeda83c224a3f18ce7645f1502e8b2d9e1f4"
+        },
+        {
+          "index": 3,
+          "title": "千里卷戎旌",
+          "description_sha256": "b68fffe696af0b5f710c365c758ceeda83c224a3f18ce7645f1502e8b2d9e1f4"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第六幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14295",
+      "label": "伴星任务 · 长夜将明",
+      "requires": [
+        "chapter1-act6"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/长夜将明",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E9%95%BF%E5%A4%9C%E5%B0%86%E6%98%8E",
+        "revision": "53227",
+        "pageid": 14295,
+        "sha256": "4da48834d40c5971bd20f70703d6f471ca01ead66c734af4fed325e83b6bfd61"
+      },
+      "aliases": [
+        "长夜将明",
+        "川流竞渡",
+        "往日蜃景",
+        "春草如故"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "川流竞渡",
+          "description_sha256": "7e54f26aa9641b41372c83d377120755af5c935c7948fe46a6872da5a1a0739f"
+        },
+        {
+          "index": 2,
+          "title": "往日蜃景",
+          "description_sha256": "8a758782e54758dcfc135f90e2dd64a2ec832f301c2627dec7f4f153a8e44028"
+        },
+        {
+          "index": 3,
+          "title": "春草如故",
+          "description_sha256": "07f40c9109c152c72b11d213105bd82eacc69e3775df4e51f7936a3d1d898f5b"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14294",
+      "label": "伴星任务 · 此际我独行",
+      "requires": [
+        "chapter1-act3"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/此际我独行",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E6%AD%A4%E9%99%85%E6%88%91%E7%8B%AC%E8%A1%8C",
+        "revision": "53230",
+        "pageid": 14294,
+        "sha256": "f52186cefd644d125b103de7df14db49d3c3c58d190aca7e78d91630f7e7501d"
+      },
+      "aliases": [
+        "此际我独行"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "此际我独行",
+          "description_sha256": "276071c07487cf2c94a33ccae66011a243abffa1ba5605c8b5bd76bd429d7b60"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」「"
+      }
+    },
+    {
+      "id": "huiji-task-14286",
+      "label": "伴星任务 · 啸野归城",
+      "requires": [
+        "chapter1-act3"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/啸野归城",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E5%95%B8%E9%87%8E%E5%BD%92%E5%9F%8E",
+        "revision": "53229",
+        "pageid": 14286,
+        "sha256": "45389c055a3412a439cba0473e8fda4a43a3780a825b2d735426da9c9c82a4a8"
+      },
+      "aliases": [
+        "啸野归城"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "啸野归城",
+          "description_sha256": "1268e5ed376b6dac47d676aed131b7f1544bd050dddaebba8142b728590f7686"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」「"
+      }
+    },
+    {
+      "id": "huiji-task-14296",
+      "label": "伴星任务 · 自问丹青",
+      "requires": [],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/自问丹青",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E8%87%AA%E9%97%AE%E4%B8%B9%E9%9D%92",
+        "revision": "26302",
+        "pageid": 14296,
+        "sha256": "266149cc7d9997336618e4e4f5d23e959711a2900eea3042a2587cf86e1676ed"
+      },
+      "aliases": [
+        "自问丹青"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "自问丹青",
+          "description_sha256": "55761982025f338555e85d96574d59a3649597977f45c084aba5b1191a4121ad"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14289",
+      "label": "伴星任务 · 小小羊咩大冒险",
+      "requires": [
+        "chapter1-act6"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/小小羊咩大冒险",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E5%B0%8F%E5%B0%8F%E7%BE%8A%E5%92%A9%E5%A4%A7%E5%86%92%E9%99%A9",
+        "revision": "53231",
+        "pageid": 14289,
+        "sha256": "736ed4d64fd38aec7eab2f7c63bd1d19f1637baa36197fba7708ca171cd37793"
+      },
+      "aliases": [
+        "小小羊咩大冒险"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "小小羊咩大冒险",
+          "description_sha256": "3d57cb477fc08a5b418aa273aa094e7cc02e87b0cc51a111dbb09e01b6fd12f4"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14568",
+      "label": "危行任务 · 叶落无声",
+      "requires": [],
+      "kind": "危行任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "危行任务/叶落无声",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E5%8D%B1%E8%A1%8C%E4%BB%BB%E5%8A%A1/%E5%8F%B6%E8%90%BD%E6%97%A0%E5%A3%B0",
+        "revision": "53238",
+        "pageid": 14568,
+        "sha256": "1448dde57f923b2f63dc8e9c9c012595a09ab40c7f09cdd11304370d4d2d3dce"
+      },
+      "aliases": [
+        "叶落无声"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "叶落无声",
+          "description_sha256": "ae78f8f4d85482f62c1838efba7c2b3eae07c350a3a703d8c7fc1f13630013bd"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [
+        "危行任务/叶落无声"
+      ],
+      "dependency_issues": [
+        "self_prerequisite"
+      ],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【危行任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14592",
+      "label": "危行任务 · 若流星盛放",
+      "requires": [],
+      "kind": "危行任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "危行任务/若流星盛放",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E5%8D%B1%E8%A1%8C%E4%BB%BB%E5%8A%A1/%E8%8B%A5%E6%B5%81%E6%98%9F%E7%9B%9B%E6%94%BE",
+        "revision": "26627",
+        "pageid": 14592,
+        "sha256": "1d4b5b9936dae4534d84ea3e02a30be4b1a9ed02a16b983a85e0ce51c1a91dd1"
+      },
+      "aliases": [
+        "若流星盛放"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "若流星盛放",
+          "description_sha256": "e97941d627cd4f26d62de683c1f776001200d879f56c3e8da4e97b9a224e6b55"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [
+        "危行任务/若流星盛放"
+      ],
+      "dependency_issues": [
+        "self_prerequisite"
+      ],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【危行任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-35051",
+      "label": "活动任务 · 唯你的长夏永不凋落",
+      "requires": [],
+      "kind": "活动任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "活动任务/唯你的长夏永不凋落",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%B4%BB%E5%8A%A8%E4%BB%BB%E5%8A%A1/%E5%94%AF%E4%BD%A0%E7%9A%84%E9%95%BF%E5%A4%8F%E6%B0%B8%E4%B8%8D%E5%87%8B%E8%90%BD",
+        "revision": "53278",
+        "pageid": 35051,
+        "sha256": "66e9133cc9fc753d8272fc783599b94f701fd1ce175fad60b06fa7685f037423"
+      },
+      "aliases": [
+        "唯你的长夏永不凋落"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "唯你的长夏永不凋落",
+          "description_sha256": "a372bb4726f47bb3a9904e2b5a8068fc1a34fc5c1ceff0b6ed65818061515ec7"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【活动任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14586",
+      "label": "危行任务 · 渊底之火",
+      "requires": [],
+      "kind": "危行任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "危行任务/渊底之火",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E5%8D%B1%E8%A1%8C%E4%BB%BB%E5%8A%A1/%E6%B8%8A%E5%BA%95%E4%B9%8B%E7%81%AB",
+        "revision": "26621",
+        "pageid": 14586,
+        "sha256": "37b0130165639ddf7ae651f67d5266cbf2f96cc6686373310c62b6ac250b7a39"
+      },
+      "aliases": [
+        "渊底之火"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "渊底之火",
+          "description_sha256": "c1e875b48dd6c239e12603077ae5f9724ed04770682492c6377feb0dda8c8f82"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」「"
+      }
+    },
+    {
+      "id": "huiji-task-14249",
+      "label": "潮汐任务 · 行路遇新知",
+      "requires": [
+        "chapter1-act6"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "潮汐任务/行路遇新知",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E8%A1%8C%E8%B7%AF%E9%81%87%E6%96%B0%E7%9F%A5",
+        "revision": "26317",
+        "pageid": 14249,
+        "sha256": "a182aa77d6a04aad2479c1cc52c11534cff5dd461f0692fcdecaacf933a3a156"
+      },
+      "aliases": [
+        "行路遇新知"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "行路遇新知",
+          "description_sha256": "c8bfe8c681213ed6669a2b08c667155ee83d0b6ff896535705ff8fc21a840149"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": []
+    },
+    {
+      "id": "huiji-task-14229",
+      "label": "第一章·第七幕 · 往岁乘霄醒惊蛰",
+      "requires": [
+        "huiji-task-14249"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第七幕",
+      "source_title": "潮汐任务/往岁乘霄醒惊蛰",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%BE%80%E5%B2%81%E4%B9%98%E9%9C%84%E9%86%92%E6%83%8A%E8%9B%B0",
+        "revision": "26223",
+        "pageid": 14229,
+        "sha256": "f84db7ac17b655804b8319803b0916a79f4a0749b521192ff32fc455b54b9ce4"
+      },
+      "aliases": [
+        "往岁乘霄醒惊蛰",
+        "梦境遗尘",
+        "远赴乘霄",
+        "叩天关",
+        "朝觐之路",
+        "眠龙庭",
+        "时序之主",
+        "风消雪霁"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "梦境遗尘",
+          "description_sha256": "d7463e8b5fbf5c8495cfd5f0e1184706d6cdf755cf10ab968aa1fbaeb376ab13"
+        },
+        {
+          "index": 2,
+          "title": "远赴乘霄",
+          "description_sha256": "bebf0bdff6ec00f3da41ef8e38dc525be8686cabc4543119421d0410bacbb228"
+        },
+        {
+          "index": 3,
+          "title": "叩天关",
+          "description_sha256": "6ecc9086e63285c4528b8713a752e30527e0e6d8f184040f02203afe6176153e"
+        },
+        {
+          "index": 4,
+          "title": "朝觐之路",
+          "description_sha256": "9ea5be661d388339684e85ecc15bb4fe8ee605d63741a800829c601330c1dd0d"
+        },
+        {
+          "index": 5,
+          "title": "眠龙庭",
+          "description_sha256": "dc8abb331e71ebcc736aac9beed5b5b4b6e713b6799f7cb5271d8e99d362eef3"
+        },
+        {
+          "index": 6,
+          "title": "时序之主",
+          "description_sha256": "1b2d09aaab4c451065e3a5a4c7b55c5192353ea91fb8148ca83c8e4772367d7c"
+        },
+        {
+          "index": 7,
+          "title": "风消雪霁",
+          "description_sha256": "0cac8d75f1eb2c77301d7ff9a173868875eae3d7272140d40f33d6a9af0e03bf"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第一章·第七幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14293",
+      "label": "伴星任务 · 离火弈长生",
+      "requires": [
+        "huiji-task-14229"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/离火弈长生",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E7%A6%BB%E7%81%AB%E5%BC%88%E9%95%BF%E7%94%9F",
+        "revision": "53232",
+        "pageid": 14293,
+        "sha256": "96b3dd80e59a7675d1b64354d5689217c996f1a993255dd7f78b815347d8d9d4"
+      },
+      "aliases": [
+        "离火弈长生"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "离火弈长生",
+          "description_sha256": "37b2ec9250b4fc363d6af79bd1c412857996d7621ebca691aa9047fc532022f3"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14240",
+      "label": "第一章·第八幕 · 来自毁灭的回声",
+      "requires": [
+        "huiji-task-14229"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第一章",
+      "act": "第八幕",
+      "source_title": "潮汐任务/来自毁灭的回声",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%9D%A5%E8%87%AA%E6%AF%81%E7%81%AD%E7%9A%84%E5%9B%9E%E5%A3%B0",
+        "revision": "26176",
+        "pageid": 14240,
+        "sha256": "9151410d8cbba4a5d64ad81069c9a9ede69c6ecf55abced22e16818c3a9021a7"
+      },
+      "aliases": [
+        "来自毁灭的回声"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "来自毁灭的回声",
+          "description_sha256": "a78c008c6e77318273e71ce620a836ce4efb43bcc6c56a1d36cd4067c50e2e77"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第一章·第八幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14292",
+      "label": "伴星任务 · 小径分岔的星海",
+      "requires": [
+        "huiji-task-14240"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/小径分岔的星海",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E5%B0%8F%E5%BE%84%E5%88%86%E5%B2%94%E7%9A%84%E6%98%9F%E6%B5%B7",
+        "revision": "53233",
+        "pageid": 14292,
+        "sha256": "326a54d63a1da8530e36061a8acf3cc5512e24343f91d67e1fbccbc8161d7deb"
+      },
+      "aliases": [
+        "小径分岔的星海"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "小径分岔的星海",
+          "description_sha256": "804a9ab35c3b1795e4448bb5dab57babd98c06b4161e586c2e94d720eb047528"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14218",
+      "label": "第二章·序幕 · 如一叶小舟穿行于茫茫海洋",
+      "requires": [
+        "huiji-task-14240"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "序幕",
+      "source_title": "潮汐任务/如一叶小舟穿行于茫茫海洋",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%A6%82%E4%B8%80%E5%8F%B6%E5%B0%8F%E8%88%9F%E7%A9%BF%E8%A1%8C%E4%BA%8E%E8%8C%AB%E8%8C%AB%E6%B5%B7%E6%B4%8B",
+        "revision": "26154",
+        "pageid": 14218,
+        "sha256": "b846548c9d1c09f431e33190c878abdbbd16fbb115f143cdcef582998cf1c0a3"
+      },
+      "aliases": [
+        "如一叶小舟穿行于茫茫海洋"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "如一叶小舟穿行于茫茫海洋",
+          "description_sha256": "ee966cc0035219c85b9cd32a2edaafc2ad671ee4148a09eaf897768b429c1850"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第二章·序幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14251",
+      "label": "第二章·第一幕 · 那神圣微风时常吹入",
+      "requires": [
+        "huiji-task-14218"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第一幕",
+      "source_title": "潮汐任务/那神圣微风时常吹入",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E9%82%A3%E7%A5%9E%E5%9C%A3%E5%BE%AE%E9%A3%8E%E6%97%B6%E5%B8%B8%E5%90%B9%E5%85%A5",
+        "revision": "26187",
+        "pageid": 14251,
+        "sha256": "ecb814fcaad7ce218681548cb0a15e0d0886a755c2632d676e19e21e5f5729e7"
+      },
+      "aliases": [
+        "那神圣微风时常吹入"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "那神圣微风时常吹入",
+          "description_sha256": "c7db84c8977f0157f4d28870621ec8a420d51ed4dfa0818bbaff111163d1cabf"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第一幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14217",
+      "label": "第二章·第二幕 · 夜与昼，均请摘下面纱",
+      "requires": [
+        "huiji-task-14251"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第二幕",
+      "source_title": "潮汐任务/夜与昼，均请摘下面纱",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%A4%9C%E4%B8%8E%E6%98%BC%EF%BC%8C%E5%9D%87%E8%AF%B7%E6%91%98%E4%B8%8B%E9%9D%A2%E7%BA%B1",
+        "revision": "26153",
+        "pageid": 14217,
+        "sha256": "d8c4060db1ca1bc0d7d35e3274105bbb15e0b20db320dc9de7cf8e2208de2eb1"
+      },
+      "aliases": [
+        "夜与昼，均请摘下面纱"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "夜与昼，均请摘下面纱",
+          "description_sha256": "2a309bb02342434346b6c1fe423ba99669f489e2acf6b4b7043aaf540f4c0e24"
+        },
+        {
+          "index": 2,
+          "title": "夜与昼，均请摘下面纱",
+          "description_sha256": "338466701ba6d2565108e178713e98f436e93f4c791994432841eb05bfadcb38"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第二幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14233",
+      "label": "第二章·第三幕 · 昔我悲伤，今却歌唱",
+      "requires": [
+        "huiji-task-14217"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第三幕",
+      "source_title": "潮汐任务/昔我悲伤，今却歌唱",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%98%94%E6%88%91%E6%82%B2%E4%BC%A4%EF%BC%8C%E4%BB%8A%E5%8D%B4%E6%AD%8C%E5%94%B1",
+        "revision": "26169",
+        "pageid": 14233,
+        "sha256": "3d0f2a663c861c9a63dc76897ebc7da47d5b5a83395a04b7eb717cafa98aec07"
+      },
+      "aliases": [
+        "昔我悲伤，今却歌唱"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "昔我悲伤，今却歌唱",
+          "description_sha256": "f91789383dcabc7ff1e196cb82724784294c9be0cad3115e51c3a39d1df803ed"
+        },
+        {
+          "index": 2,
+          "title": "昔我悲伤，今却歌唱",
+          "description_sha256": "7402b263dfb5fac025de06c109d2456da4d6e69860fab95e6b8f0163891bd034"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第三幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14290",
+      "label": "伴星任务 · 如果在雨夜，一个家族",
+      "requires": [
+        "huiji-task-14233"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/如果在雨夜，一个家族",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E5%A6%82%E6%9E%9C%E5%9C%A8%E9%9B%A8%E5%A4%9C%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%AE%B6%E6%97%8F",
+        "revision": "53234",
+        "pageid": 14290,
+        "sha256": "6a23154fb7bba2b645a356cdbe09d90e32246af32611337fe7aa4feb3133bdf9"
+      },
+      "aliases": [
+        "如果在雨夜，一个家族"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "如果在雨夜，一个家族",
+          "description_sha256": "ad5a15e7858ae1076671c6db32de135209660207f25cefa45086bdf467608e25"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14288",
+      "label": "伴星任务 · 今夜星光灿烂",
+      "requires": [
+        "huiji-task-14233"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/今夜星光灿烂",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E4%BB%8A%E5%A4%9C%E6%98%9F%E5%85%89%E7%81%BF%E7%83%82",
+        "revision": "53235",
+        "pageid": 14288,
+        "sha256": "12745ca9be643925990984978b2ba48f20e8b1f223efa24d7a1f22a112d6aeea"
+      },
+      "aliases": [
+        "今夜星光灿烂"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "今夜星光灿烂",
+          "description_sha256": "1d901f4efb163c5f843b871157f2dadc699bf1d22fa0bbf98a495156fceeb220"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」「"
+      }
+    },
+    {
+      "id": "huiji-task-14287",
+      "label": "伴星任务 · 启航日，船长！",
+      "requires": [
+        "huiji-task-14233"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/启航日，船长！",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E5%90%AF%E8%88%AA%E6%97%A5%EF%BC%8C%E8%88%B9%E9%95%BF%EF%BC%81",
+        "revision": "53236",
+        "pageid": 14287,
+        "sha256": "f0d4372d270f8bd7bab495cfa7315671ba5a749a3fe09f457f1f20a68aa6e288"
+      },
+      "aliases": [
+        "启航日，船长！"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "启航日，船长！",
+          "description_sha256": "a4b768b861e9b7a88f99648d9711f936af821865b854a5810b68ad8ce5e4b174"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14216",
+      "label": "第二章·第四幕 · 圣者，忤逆者，告死者",
+      "requires": [
+        "huiji-task-14233"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第四幕",
+      "source_title": "潮汐任务/圣者，忤逆者，告死者",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%9C%A3%E8%80%85%EF%BC%8C%E5%BF%A4%E9%80%86%E8%80%85%EF%BC%8C%E5%91%8A%E6%AD%BB%E8%80%85",
+        "revision": "26152",
+        "pageid": 14216,
+        "sha256": "8e412e1a5bdc0324ee5e3da0630107518ce97afe50776eb07e91d071e67c843c"
+      },
+      "aliases": [
+        "圣者，忤逆者，告死者"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "圣者，忤逆者，告死者",
+          "description_sha256": "915518d82dec0e2a7f6c6ec5da2407fdd252ae67f6d2a268fb4cd5b57df48854"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第二章·第四幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14291",
+      "label": "伴星任务 · 幽夜幻梦",
+      "requires": [
+        "huiji-task-14216"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/幽夜幻梦",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E5%B9%BD%E5%A4%9C%E5%B9%BB%E6%A2%A6",
+        "revision": "53239",
+        "pageid": 14291,
+        "sha256": "83df11adc0e50f683d10a95e278c8690805b4281826a3211b325318d12e01c1f"
+      },
+      "aliases": [
+        "幽夜幻梦"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "幽夜幻梦",
+          "description_sha256": "f9921bf9afa48f770cfd968a503142570bbf78bf98098967e878d585757e4ad4"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14285",
+      "label": "伴星任务 · 夜行的焰光",
+      "requires": [
+        "huiji-task-14233"
+      ],
+      "kind": "伴星任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "伴星任务/夜行的焰光",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E4%BC%B4%E6%98%9F%E4%BB%BB%E5%8A%A1/%E5%A4%9C%E8%A1%8C%E7%9A%84%E7%84%B0%E5%85%89",
+        "revision": "53237",
+        "pageid": 14285,
+        "sha256": "242ae7755f64c31948178c97c8c094907ad798cfa83da8370da132ffef0b15eb"
+      },
+      "aliases": [
+        "夜行的焰光"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "夜行的焰光",
+          "description_sha256": "a8d8522578bfeb5a9b9616dd88018203e22d48a7dad98e5def2b2d114031e082"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【伴星任务】「"
+      }
+    },
+    {
+      "id": "huiji-task-14248",
+      "label": "第二章·第五幕 · 荣耀暗面",
+      "requires": [
+        "huiji-task-14216"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第五幕",
+      "source_title": "潮汐任务/荣耀暗面",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E8%8D%A3%E8%80%80%E6%9A%97%E9%9D%A2",
+        "revision": "26226",
+        "pageid": 14248,
+        "sha256": "563f0bd289599b61a0e915bad1a37676ecab0b6f062971586e7f18a570f2017c"
+      },
+      "aliases": [
+        "荣耀暗面"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "荣耀暗面",
+          "description_sha256": "e088ddbb71989e40e410d475f2f34e521a743bbb4ee3e2435eaa2c2b93e55a91"
+        },
+        {
+          "index": 2,
+          "title": "荣耀暗面",
+          "description_sha256": "0266a418ae547e31f0246c52414cbb883534e0b8b876918477de30774a2c7fd0"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第二章·第五幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14243",
+      "label": "第二章·第六幕 · 燃烧的心",
+      "requires": [
+        "huiji-task-14248"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第六幕",
+      "source_title": "潮汐任务/燃烧的心",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E7%87%83%E7%83%A7%E7%9A%84%E5%BF%83",
+        "revision": "26179",
+        "pageid": 14243,
+        "sha256": "b3ffe5e48ed399b7966a3171f825c47655e92408e69a4bee19e97ae67331a435"
+      },
+      "aliases": [
+        "燃烧的心"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "燃烧的心",
+          "description_sha256": "5f3a7c21536763d24f396b94f7c53ab91336b58bf7b762865d04fc4c78daac6e"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第六幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14230",
+      "label": "第二章·第七幕 · 捕梦于神秘园中",
+      "requires": [
+        "huiji-task-14243"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第七幕",
+      "source_title": "潮汐任务/捕梦于神秘园中",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%8D%95%E6%A2%A6%E4%BA%8E%E7%A5%9E%E7%A7%98%E5%9B%AD%E4%B8%AD",
+        "revision": "26227",
+        "pageid": 14230,
+        "sha256": "8b4db068965eba448ee60d196fe98630b3aec3b1f4f38afe3a90fb69d85bec8c"
+      },
+      "aliases": [
+        "捕梦于神秘园中"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "捕梦于神秘园中",
+          "description_sha256": "93c10323a607f0e1b9e2ef8779915a47a12e8a2c1872074c7662387ca2ca69da"
+        },
+        {
+          "index": 2,
+          "title": "捕梦于神秘园中",
+          "description_sha256": "93c10323a607f0e1b9e2ef8779915a47a12e8a2c1872074c7662387ca2ca69da"
+        },
+        {
+          "index": 3,
+          "title": "捕梦于神秘园中",
+          "description_sha256": "93c10323a607f0e1b9e2ef8779915a47a12e8a2c1872074c7662387ca2ca69da"
+        },
+        {
+          "index": 4,
+          "title": "捕梦于神秘园中",
+          "description_sha256": "93c10323a607f0e1b9e2ef8779915a47a12e8a2c1872074c7662387ca2ca69da"
+        },
+        {
+          "index": 5,
+          "title": "捕梦于神秘园中",
+          "description_sha256": "93c10323a607f0e1b9e2ef8779915a47a12e8a2c1872074c7662387ca2ca69da"
+        },
+        {
+          "index": 6,
+          "title": "捕梦于神秘园中",
+          "description_sha256": "93c10323a607f0e1b9e2ef8779915a47a12e8a2c1872074c7662387ca2ca69da"
+        },
+        {
+          "index": 7,
+          "title": "捕梦于神秘园中",
+          "description_sha256": "93c10323a607f0e1b9e2ef8779915a47a12e8a2c1872074c7662387ca2ca69da"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第二章·第七幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14252",
+      "label": "第二章·潮汐序曲 · 铁锈，剑与烈阳",
+      "requires": [
+        "huiji-task-14230"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "潮汐序曲",
+      "source_title": "潮汐任务/铁锈，剑与烈阳",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E9%93%81%E9%94%88%EF%BC%8C%E5%89%91%E4%B8%8E%E7%83%88%E9%98%B3",
+        "revision": "26188",
+        "pageid": 14252,
+        "sha256": "1ea9a20c72a3dfe8d67f490791e904b6774d533e1560e7b0cc5bd37f8c50f69d"
+      },
+      "aliases": [
+        "铁锈，剑与烈阳"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "铁锈，剑与烈阳",
+          "description_sha256": "42d9c498a8669fec101935fdce7d946f0c85efb19e067ceae4146b2ed21be4bf"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、潮汐序曲「"
+      }
+    },
+    {
+      "id": "huiji-task-14242",
+      "label": "第二章·第八幕 · 灼我以烈阳",
+      "requires": [
+        "huiji-task-14252"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第八幕",
+      "source_title": "潮汐任务/灼我以烈阳",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E7%81%BC%E6%88%91%E4%BB%A5%E7%83%88%E9%98%B3",
+        "revision": "26178",
+        "pageid": 14242,
+        "sha256": "0c31f978eec6e32fc9e87c8e7cff9cb9239a59a0ea648eaf121d1de9f4c539a8"
+      },
+      "aliases": [
+        "灼我以烈阳"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "灼我以烈阳",
+          "description_sha256": "4da3c2fc5fdd438ea9f1ef8075ab829d80533d9d62717a98353fd922eab15d4a"
+        },
+        {
+          "index": 2,
+          "title": "灼我以烈阳",
+          "description_sha256": "4da3c2fc5fdd438ea9f1ef8075ab829d80533d9d62717a98353fd922eab15d4a"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第二章·第八幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14210",
+      "label": "第二章·第九幕 · 今夜，注定属于月亮",
+      "requires": [
+        "huiji-task-14242"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第九幕",
+      "source_title": "潮汐任务/今夜，注定属于月亮",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E4%BB%8A%E5%A4%9C%EF%BC%8C%E6%B3%A8%E5%AE%9A%E5%B1%9E%E4%BA%8E%E6%9C%88%E4%BA%AE",
+        "revision": "26146",
+        "pageid": 14210,
+        "sha256": "b117cb97f8f882fbe8146aab8f9f9753f00850ffb822d883a38a2995cafa1fac"
+      },
+      "aliases": [
+        "今夜，注定属于月亮"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "今夜，注定属于月亮",
+          "description_sha256": "fced5a4698924021edbbce4c09aeb718510c772b43cd93660a6ba7eb048884e2"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第九幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14220",
+      "label": "第二章·第十幕 · 已逝的必将归来",
+      "requires": [
+        "huiji-task-14210"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第十幕",
+      "source_title": "潮汐任务/已逝的必将归来",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%B7%B2%E9%80%9D%E7%9A%84%E5%BF%85%E5%B0%86%E5%BD%92%E6%9D%A5",
+        "revision": "26156",
+        "pageid": 14220,
+        "sha256": "1bdb5b8c028e22c993580a741a0101fbb3e295ca76940a162744afd8ab5580bb"
+      },
+      "aliases": [
+        "已逝的必将归来"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "已逝的必将归来",
+          "description_sha256": "df37a3ded94bb551db0f6a7ed8c208e28fe0f2f41750bd83a18f1b82e63716d0"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第二章·第十幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14236",
+      "label": "第二章·第十一幕 · 暗潮将映的黎明",
+      "requires": [
+        "huiji-task-14220"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第十一幕",
+      "source_title": "潮汐任务/暗潮将映的黎明",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%9A%97%E6%BD%AE%E5%B0%86%E6%98%A0%E7%9A%84%E9%BB%8E%E6%98%8E",
+        "revision": "26172",
+        "pageid": 14236,
+        "sha256": "771b0321b7433485a29414201e0b56057fa73a5ea0beae654727657e263ce3ce"
+      },
+      "aliases": [
+        "暗潮将映的黎明"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "暗潮将映的黎明",
+          "description_sha256": "28c8d33df7d18ed1a505058f7848383d22e0ab700e6bb5ef4b261d9d0e6c76b0"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第十一幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14244",
+      "label": "第二章·幕间 · 独在异乡为异客",
+      "requires": [
+        "huiji-task-14236"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "幕间",
+      "source_title": "潮汐任务/独在异乡为异客",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E7%8B%AC%E5%9C%A8%E5%BC%82%E4%B9%A1%E4%B8%BA%E5%BC%82%E5%AE%A2",
+        "revision": "26180",
+        "pageid": 14244,
+        "sha256": "8ec4832e9f1bfd2781878cb0a2db742271b96f9f13d1e53edb919978f35c832f"
+      },
+      "aliases": [
+        "独在异乡为异客"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "独在异乡为异客",
+          "description_sha256": "9ae6594e6d6c7e09fed5aadf41e2721f26c6b0a9b02abef4ef6a8ff2e36f806d"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-14237",
+      "label": "第二章·第十二幕 · 曙光停摆于荒地之上",
+      "requires": [
+        "huiji-task-14218"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "第十二幕",
+      "source_title": "潮汐任务/曙光停摆于荒地之上",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%9B%99%E5%85%89%E5%81%9C%E6%91%86%E4%BA%8E%E8%8D%92%E5%9C%B0%E4%B9%8B%E4%B8%8A",
+        "revision": "26173",
+        "pageid": 14237,
+        "sha256": "b4ee4b6c455e21850a14b43201eefe1536786195090a6ba71c30dec30a18e62c"
+      },
+      "aliases": [
+        "曙光停摆于荒地之上"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "曙光停摆于荒地之上",
+          "description_sha256": "c3f0de679bfe93879e2fd7ce3d41dfa5e4e0153b857e3acafa946db598886af1"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第二章·第十二幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14234",
+      "label": "第二章·幕间 · 星光流转于眼眸之间",
+      "requires": [
+        "huiji-task-14237"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第二章",
+      "act": "幕间",
+      "source_title": "潮汐任务/星光流转于眼眸之间",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%98%9F%E5%85%89%E6%B5%81%E8%BD%AC%E4%BA%8E%E7%9C%BC%E7%9C%B8%E4%B9%8B%E9%97%B4",
+        "revision": "26170",
+        "pageid": 14234,
+        "sha256": "a9e492ee1267905e81b34a1646506ae0622d8f71c49d92c1fd9ce74a2a212985"
+      },
+      "aliases": [
+        "星光流转于眼眸之间"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "星光流转于眼眸之间",
+          "description_sha256": "84f431d5fc95c28fe7ab1eb07b64ab72192a1f68d4993d2da8b79cc97df52fee"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-14238",
+      "label": "第三章·序幕 · 未知的既感",
+      "requires": [
+        "huiji-task-14234"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "序幕",
+      "source_title": "潮汐任务/未知的既感",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%9C%AA%E7%9F%A5%E7%9A%84%E6%97%A2%E6%84%9F",
+        "revision": "26174",
+        "pageid": 14238,
+        "sha256": "d48b9247d6e1ea895ac53f8a8e146f6b467f8d8ecc8bbcb526a4006535ea4490"
+      },
+      "aliases": [
+        "未知的既感"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "未知的既感",
+          "description_sha256": "146863a5d8c6132d9ac505db0c6a38b4b1dbbd87913dd55cd693949a730198ed"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第三章·序幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14213",
+      "label": "第三章·第一幕 · 冰原下的星炬",
+      "requires": [
+        "huiji-task-14238"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "第一幕",
+      "source_title": "潮汐任务/冰原下的星炬",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%86%B0%E5%8E%9F%E4%B8%8B%E7%9A%84%E6%98%9F%E7%82%AC",
+        "revision": "26149",
+        "pageid": 14213,
+        "sha256": "862683d34d6740253dead6204a9ad45de37f759ede0557b9cf2c5a4336cb1c03"
+      },
+      "aliases": [
+        "冰原下的星炬"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "冰原下的星炬",
+          "description_sha256": "146863a5d8c6132d9ac505db0c6a38b4b1dbbd87913dd55cd693949a730198ed"
+        },
+        {
+          "index": 2,
+          "title": "冰原下的星炬",
+          "description_sha256": "00870d52ce10007f2b15ead40afdf2124b898dec5dbb4d06ae3462e27d573519"
+        },
+        {
+          "index": 3,
+          "title": "冰原下的星炬",
+          "description_sha256": "5f3240c05331e29deca3bb2b9409d15575929d55f1afb19c231e0aaac4bc0cd1"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第一幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14247",
+      "label": "第三章·第二幕 · 致第二次日出",
+      "requires": [
+        "huiji-task-14213"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "第二幕",
+      "source_title": "潮汐任务/致第二次日出",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E8%87%B4%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%97%A5%E5%87%BA",
+        "revision": "26183",
+        "pageid": 14247,
+        "sha256": "fd474dcac591cb2c355f5865e19baf2408ad33ed85a08634e6ba819319f15d22"
+      },
+      "aliases": [
+        "致第二次日出"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "致第二次日出",
+          "description_sha256": "5a6dd3c5fe9fc9a4228e22cc624f89b01017c1b63f07c8df8714a7201ed085d0"
+        },
+        {
+          "index": 2,
+          "title": "致第二次日出",
+          "description_sha256": "642ce5d486b1e46b4cc3bd90d971dbe2bd22b23030da1cbec62c922353bf89ae"
+        },
+        {
+          "index": 3,
+          "title": "致第二次日出",
+          "description_sha256": "86da53e42491bf329259983c8778c295680b95a57015bb273ad33bde4c20ceb5"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第二幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14250",
+      "label": "第三章·第三幕 · 远航星",
+      "requires": [
+        "huiji-task-14247"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "第三幕",
+      "source_title": "潮汐任务/远航星",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E8%BF%9C%E8%88%AA%E6%98%9F",
+        "revision": "26186",
+        "pageid": 14250,
+        "sha256": "64d3cc5376f04381cd9397848c19213ee508c01e6fcc735762ac354fca29dd4e"
+      },
+      "aliases": [
+        "远航星"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "远航星",
+          "description_sha256": "fb0a4d7c050faed08a6d1d502cf30da25c74f88bbcfc6d5ab22990995a9d52ae"
+        },
+        {
+          "index": 2,
+          "title": "远航星",
+          "description_sha256": "c2104b427c546a74454e9d22a332fb5c6d5a0c6d8b7e70f32b2dc15bda5c30f0"
+        },
+        {
+          "index": 3,
+          "title": "远航星",
+          "description_sha256": "2baeb5a261115fc56ba3ba948ed8e19f44eb779db4af2378319452c3107bda47"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第三章·第三幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14232",
+      "label": "第三章·幕间 · 日光落处",
+      "requires": [
+        "huiji-task-14250"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "幕间",
+      "source_title": "潮汐任务/日光落处",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%97%A5%E5%85%89%E8%90%BD%E5%A4%84",
+        "revision": "26168",
+        "pageid": 14232,
+        "sha256": "73901b62d1214e79575c39a6be748c71a5cf4348a473a598cd5a28660d9d6ca5"
+      },
+      "aliases": [
+        "日光落处"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "日光落处",
+          "description_sha256": "ac78141f4bd8126a7980b7578edbcc7f5e9a590a842a1d154edd92a746edc36d"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-14224",
+      "label": "第三章·第四幕 · 影下不落的黄金",
+      "requires": [
+        "huiji-task-14232"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "第四幕",
+      "source_title": "潮汐任务/影下不落的黄金",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%BD%B1%E4%B8%8B%E4%B8%8D%E8%90%BD%E7%9A%84%E9%BB%84%E9%87%91",
+        "revision": "26160",
+        "pageid": 14224,
+        "sha256": "ae6e79ebcd91b11211a80e75e304a3ede19c71f3399a0f3629987aa5fbbf3af1"
+      },
+      "aliases": [
+        "影下不落的黄金"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "影下不落的黄金",
+          "description_sha256": "3fff4e1fe12fa33ba8230e48f3fc4a1521b521be899e835e4f29718c008fc677"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第三章·第四幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14225",
+      "label": "第三章·幕间 · 影面颠倒的兔影",
+      "requires": [
+        "huiji-task-14224"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "幕间",
+      "source_title": "潮汐任务/影面颠倒的兔影",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%BD%B1%E9%9D%A2%E9%A2%A0%E5%80%92%E7%9A%84%E5%85%94%E5%BD%B1",
+        "revision": "26161",
+        "pageid": 14225,
+        "sha256": "516fc00c77a6b082a1505f46b32eea9cd8babf897b37a3de20003b1faae51245"
+      },
+      "aliases": [
+        "影面颠倒的兔影",
+        "明日摇曳的绯影"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "影面颠倒的兔影",
+          "description_sha256": "ce0957b0edbb70e50a0e5bce95cbb857bdda9c750c556b1b3b4a1ddb76e5dab1"
+        },
+        {
+          "index": 2,
+          "title": "明日摇曳的绯影",
+          "description_sha256": "4d2a535c8d27af5d76a5c70dced207660df8673f4c9ee68695d1a45fcbb21f31"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-14226",
+      "label": "第三章·幕间 · 愿系铃中",
+      "requires": [
+        "huiji-task-14225"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "幕间",
+      "source_title": "潮汐任务/愿系铃中",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%84%BF%E7%B3%BB%E9%93%83%E4%B8%AD",
+        "revision": "53225",
+        "pageid": 14226,
+        "sha256": "b5e5675addb86349a417619be2aee47c59672876d7db5e011bf7e4ee31b6ff56"
+      },
+      "aliases": [
+        "愿系铃中"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "愿系铃中",
+          "description_sha256": "81c469e2d8d046ae5c2e88b91a79714bddd26a02f1058a3c7e90fd2e89d25464"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第三章·幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-14235",
+      "label": "第三章·第五幕 · 昨夜群星",
+      "requires": [
+        "huiji-task-14226"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "第五幕",
+      "source_title": "潮汐任务/昨夜群星",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%98%A8%E5%A4%9C%E7%BE%A4%E6%98%9F",
+        "revision": "26171",
+        "pageid": 14235,
+        "sha256": "eb8240dea23c64100d864209d39cc8db35dac388698616ad20b5edd9750c8810"
+      },
+      "aliases": [
+        "昨夜群星"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "昨夜群星",
+          "description_sha256": "a38924a1bd6610413b32f07a3cde7af694da889c52999cc2827876e416d13702"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第五幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14227",
+      "label": "潮汐任务 · 愿系铃中·续",
+      "requires": [
+        "huiji-task-14235"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "",
+      "act": "",
+      "source_title": "潮汐任务/愿系铃中·续",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%84%BF%E7%B3%BB%E9%93%83%E4%B8%AD%C2%B7%E7%BB%AD",
+        "revision": "26163",
+        "pageid": 14227,
+        "sha256": "1f815f90a10b61676aad9c43c36a0ce6928ce94dbccafba401d2a98498ac5880"
+      },
+      "aliases": [
+        "愿系铃中·续"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "愿系铃中·续",
+          "description_sha256": "1930f7e145350dc6cf57ab4a0d3e19476ce4caf727774ea9acddbbee4386033e"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": []
+    },
+    {
+      "id": "huiji-task-14215",
+      "label": "第三章·幕间 · 在熔解的夜空下",
+      "requires": [
+        "huiji-task-14227"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "幕间",
+      "source_title": "潮汐任务/在熔解的夜空下",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%9C%A8%E7%86%94%E8%A7%A3%E7%9A%84%E5%A4%9C%E7%A9%BA%E4%B8%8B",
+        "revision": "26151",
+        "pageid": 14215,
+        "sha256": "21d9621ca35813efa4dc70b6bb90e2050d2a87f189a7c2579aed63e97c87ec49"
+      },
+      "aliases": [
+        "在熔解的夜空下"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "在熔解的夜空下",
+          "description_sha256": "4388e582150ce6c94b390c92de3714f74400fe8aeb53648c96e617b786199cfb"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-14228",
+      "label": "第三章·幕间 · 我们选择天空",
+      "requires": [
+        "huiji-task-14215"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第三章",
+      "act": "幕间",
+      "source_title": "潮汐任务/我们选择天空",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%88%91%E4%BB%AC%E9%80%89%E6%8B%A9%E5%A4%A9%E7%A9%BA",
+        "revision": "26164",
+        "pageid": 14228,
+        "sha256": "2044c89af85495a15d45354bd59090faf901a3aee43ea9fd588f4b201c25b24d"
+      },
+      "aliases": [
+        "我们选择天空"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "我们选择天空",
+          "description_sha256": "ebac282fc1b2b970b0160916ee0a13c8ac586705c616c7f6f0c09a263b0b068e"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第三章·幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-34920",
+      "label": "第三章·外传 · 边缘幻梦",
+      "requires": [
+        "huiji-task-14215"
+      ],
+      "kind": "异闻任务",
+      "chapter": "第三章",
+      "act": "外传",
+      "source_title": "异闻任务/边缘幻梦",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E5%BC%82%E9%97%BB%E4%BB%BB%E5%8A%A1/%E8%BE%B9%E7%BC%98%E5%B9%BB%E6%A2%A6",
+        "revision": "52796",
+        "pageid": 34920,
+        "sha256": "18dfec396abdcd9e9734ab5c7f0f4e14334429dc52727d877c71b2b6fab77446"
+      },
+      "aliases": [
+        "边缘幻梦"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "边缘幻梦",
+          "description_sha256": "e7c4489c23d59ce78ca1eb7d25bab9f539932a52797a4fb360f5b1118cdb5740"
+        },
+        {
+          "index": 2,
+          "title": "边缘幻梦",
+          "description_sha256": "e7c4489c23d59ce78ca1eb7d25bab9f539932a52797a4fb360f5b1118cdb5740"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」{{W}}【异闻任务】第三章·外传「"
+      }
+    },
+    {
+      "id": "huiji-task-14221",
+      "label": "第四章·第一幕 · 山雨欲来风满楼",
+      "requires": [
+        "huiji-task-14228"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第四章",
+      "act": "第一幕",
+      "source_title": "潮汐任务/山雨欲来风满楼",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%B1%B1%E9%9B%A8%E6%AC%B2%E6%9D%A5%E9%A3%8E%E6%BB%A1%E6%A5%BC",
+        "revision": "26157",
+        "pageid": 14221,
+        "sha256": "7510940443f8d391990863947a8b764c337d3d04bf122e8976b614c948a3aacc"
+      },
+      "aliases": [
+        "山雨欲来风满楼"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "山雨欲来风满楼",
+          "description_sha256": "82ef8580d4b5e83a6677fc17e6b2492d30bd655e603c2247a00234d1b12f670b"
+        },
+        {
+          "index": 2,
+          "title": "山雨欲来风满楼",
+          "description_sha256": "82ef8580d4b5e83a6677fc17e6b2492d30bd655e603c2247a00234d1b12f670b"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第四章·第一幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14246",
+      "label": "第四章·第二幕 · 玄翎振壑定澜音",
+      "requires": [
+        "huiji-task-14221"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第四章",
+      "act": "第二幕",
+      "source_title": "潮汐任务/玄翎振壑定澜音",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E7%8E%84%E7%BF%8E%E6%8C%AF%E5%A3%91%E5%AE%9A%E6%BE%9C%E9%9F%B3",
+        "revision": "26182",
+        "pageid": 14246,
+        "sha256": "b62200937bb9a19723c4ff1c3448cf1036809178d2769cfbadd20fa0e3137f90"
+      },
+      "aliases": [
+        "玄翎振壑定澜音"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "玄翎振壑定澜音",
+          "description_sha256": "9c6b396edbeccd064bc3be777f655484f72dd55d9f822c92b790ff6661d67ff1"
+        },
+        {
+          "index": 2,
+          "title": "玄翎振壑定澜音",
+          "description_sha256": "9c6b396edbeccd064bc3be777f655484f72dd55d9f822c92b790ff6661d67ff1"
+        },
+        {
+          "index": 3,
+          "title": "玄翎振壑定澜音",
+          "description_sha256": "258dc6353e7cab053d5ea25c7858180245afb094556a58b8ce334920651145b8"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、第二幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14241",
+      "label": "第四章·幕间 · 灵籁之契冥相因",
+      "requires": [
+        "huiji-task-14246"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第四章",
+      "act": "幕间",
+      "source_title": "潮汐任务/灵籁之契冥相因",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E7%81%B5%E7%B1%81%E4%B9%8B%E5%A5%91%E5%86%A5%E7%9B%B8%E5%9B%A0",
+        "revision": "26177",
+        "pageid": 14241,
+        "sha256": "c7f66106c7fc02521bb0d4a8e2ec9de9b0ae758f13f47312c5e24f8416089a27"
+      },
+      "aliases": [
+        "灵籁之契冥相因"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "灵籁之契冥相因",
+          "description_sha256": "3ccd0d7b4dea0787af35bd5133709f6977e643e216c95f31cf0d05f3a75ce90c"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-14245",
+      "label": "第四章·第三幕 · 烟云幽远心剑鸣",
+      "requires": [
+        "huiji-task-14241"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第四章",
+      "act": "第三幕",
+      "source_title": "潮汐任务/烟云幽远心剑鸣",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E7%83%9F%E4%BA%91%E5%B9%BD%E8%BF%9C%E5%BF%83%E5%89%91%E9%B8%A3",
+        "revision": "26181",
+        "pageid": 14245,
+        "sha256": "0f88d95acf16a88a57b47f105cb030bac49179bdbb1b50fe75e9e76940c7d84e"
+      },
+      "aliases": [
+        "烟云幽远心剑鸣"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "烟云幽远心剑鸣",
+          "description_sha256": "430cd8f2c9034e7843b246303a0778b7c1225e11e77a74898aa3de3fc790b27d"
+        },
+        {
+          "index": 2,
+          "title": "烟云幽远心剑鸣",
+          "description_sha256": "4fd8c9425b3c5ced33d229f1b7ce39c27298c1720917bf8ccc240778af568118"
+        },
+        {
+          "index": 3,
+          "title": "烟云幽远心剑鸣",
+          "description_sha256": "4fd8c9425b3c5ced33d229f1b7ce39c27298c1720917bf8ccc240778af568118"
+        },
+        {
+          "index": 4,
+          "title": "烟云幽远心剑鸣",
+          "description_sha256": "b4fb423cfe9436fd65b98ea3e79bba358c17f361272a5d265f83c872b4dcd23a"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第四章·第三幕「"
+      }
+    },
+    {
+      "id": "huiji-task-14223",
+      "label": "第四章·幕间 · 幽客销残声",
+      "requires": [
+        "huiji-task-14245"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第四章",
+      "act": "幕间",
+      "source_title": "潮汐任务/幽客销残声",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E5%B9%BD%E5%AE%A2%E9%94%80%E6%AE%8B%E5%A3%B0",
+        "revision": "26159",
+        "pageid": 14223,
+        "sha256": "46db9f3389186f7a51de618445649302dee9611936aea4c18bc4dea61456a074"
+      },
+      "aliases": [
+        "幽客销残声"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "幽客销残声",
+          "description_sha256": "1e9c670ccad4106a24af7cfb74980d432c615da8a347c4d67b513f016ab69e2d"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "」、幕间「"
+      }
+    },
+    {
+      "id": "huiji-task-34786",
+      "label": "第四章·第四幕 · 梦枢心相由心生",
+      "requires": [
+        "huiji-task-14223"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第四章",
+      "act": "第四幕",
+      "source_title": "潮汐任务/梦枢心相由心生",
+      "source": {
+        "url": "https://wuwa.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%BB%BB%E5%8A%A1/%E6%A2%A6%E6%9E%A2%E5%BF%83%E7%9B%B8%E7%94%B1%E5%BF%83%E7%94%9F",
+        "revision": "52631",
+        "pageid": 34786,
+        "sha256": "8a26f476d49b5af4fa9c35d6d5f54e83a585e5c35a4b2f00c205a32570da3849"
+      },
+      "aliases": [
+        "梦枢心相由心生",
+        "梦枢心相由心生·后日谈"
+      ],
+      "subtasks": [
+        {
+          "index": 1,
+          "title": "梦枢心相由心生",
+          "description_sha256": "e2a03a4210dc69afe5d9f51033785df5fb4eca13953b09f9d86758658f4de4dc"
+        },
+        {
+          "index": 2,
+          "title": "梦枢心相由心生",
+          "description_sha256": "e595d20a8e11f6bf1c30d573bc43154e292834f789ee7a23988938f207495377"
+        },
+        {
+          "index": 3,
+          "title": "梦枢心相由心生·后日谈",
+          "description_sha256": "5d8703a8d494cad89633fb917668cf20ef6baad63732dc1acef1bd2614272517"
+        }
+      ],
+      "dependency_basis": "explicit_task_parameters",
+      "unresolved_requires": [],
+      "dependency_issues": [],
+      "listing_source": {
+        "page_title": "版本",
+        "revision": "55654",
+        "url": "https://wuwa.huijiwiki.com/wiki/%E7%89%88%E6%9C%AC",
+        "local_xml": "prototype/data/source-probes/website-export/20261114-template-definitions/definitions-and-versions.xml",
+        "context": "'''剧情'''：【潮汐任务】第四章·第四幕「"
+      }
+    },
+    {
+      "id": "main-119000001",
+      "label": "第四章·第五幕 · 予以明日的花束",
+      "requires": [
+        "huiji-task-34786"
+      ],
+      "kind": "潮汐任务",
+      "chapter": "第四章",
+      "act": "第五幕",
+      "source_title": "潮汐任务/予以明日的花束",
+      "source": {
+        "type": "official_announcement",
+        "url": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5708",
+        "published": "2026-11-07"
+      },
+      "aliases": [
+        "予以明日的花束"
+      ],
+      "subtasks": [],
+      "dependency_basis": "official_act_identity_and_explicit_local_task_parameters",
+      "dependency_evidence": {
+        "predecessor_quest_id": "168850009",
+        "predecessor_story_id": "1068850009",
+        "predecessor_detail_sha256": "3235ed06c9f3a433320a3538321e508cb1a1e5d7e65959e86e031e60f8b7d8bd",
+        "records": [
+          {
+            "story_id": "1019000001",
+            "quest_id": "119000001",
+            "predecessor_quest_id": "168850009",
+            "detail_sha256": "98ce42f95495280d8c3603a350a991674c8fd8fb0b776fcd88cea7eaad143bab"
+          },
+          {
+            "story_id": "1081000000",
+            "quest_id": "181000000",
+            "predecessor_quest_id": "119000001",
+            "detail_sha256": "7c56d7b8dc7376f672517720be9d54b9285f51cb788862a054a4194e9417e1e5"
+          }
+        ]
+      },
+      "unresolved_requires": [],
+      "dependency_issues": []
+    }
+  ]
+}

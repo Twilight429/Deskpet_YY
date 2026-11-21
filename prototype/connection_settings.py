@@ -41,26 +41,31 @@ def protect_key(value: str, decrypt=False):
 
 
 class ConnectionSettings:
-    def __init__(self,path: Path):
+    def __init__(self,path: Path,persona=False):
+        self.persona=persona
         self.path=Path(path);self._session_key="";self.load_error=None
         self.values={"model":DEFAULT_MODEL,"online_enabled":True,"voice_enabled":True,"voice_speed":1.0,"voice_steps":16}
+        self.values.update(provider="deepseek",base_url="http://127.0.0.1:8000/v1")
+        if persona:self.values["model"]="yangyang-persona"
         self.encrypted_key=""
         if self.path.exists():
             try:
                 data=json.loads(self.path.read_text(encoding="utf-8"))
                 for name in ("online_enabled","voice_enabled"):
                     if type(data.get(name)) is bool:self.values[name]=data[name]
-                if data.get("model") in MODELS:self.values["model"]=data["model"]
+                if data.get("model") in MODELS or (persona and isinstance(data.get("model"),str) and 0<len(data["model"])<=200):self.values["model"]=data["model"]
+                if data.get("provider") in ("deepseek","compatible"):self.values["provider"]=data["provider"]
+                if persona and isinstance(data.get("base_url"),str):self.values["base_url"]=data["base_url"]
                 if type(data.get("voice_speed")) in (float,int) and .7<=data["voice_speed"]<=1.3:self.values["voice_speed"]=data["voice_speed"]
                 if data.get("voice_steps") in (8,16,32):self.values["voice_steps"]=data["voice_steps"]
                 self.encrypted_key=str(data.get("api_key_dpapi",""))
             except (OSError,ValueError,TypeError,AttributeError):self.load_error="连接配置无法读取，已使用默认值。"
-        env_model=os.environ.get("DEEPSEEK_MODEL")
-        if env_model in MODELS:self.values["model"]=env_model
+        env_model=os.environ.get("PERSONA_MODEL" if persona else "DEEPSEEK_MODEL")
+        if env_model and (persona or env_model in MODELS):self.values["model"]=env_model
 
     def api_key(self):
         if self._session_key:return self._session_key
-        env=os.environ.get("DEEPSEEK_API_KEY","").strip()
+        env=os.environ.get("PERSONA_API_KEY" if self.persona else "DEEPSEEK_API_KEY","").strip()
         if env:return env
         if self.encrypted_key:
             try:return protect_key(self.encrypted_key,decrypt=True)
@@ -69,7 +74,7 @@ class ConnectionSettings:
 
     def key_source(self):
         if self._session_key:return "当前会话"
-        if os.environ.get("DEEPSEEK_API_KEY","").strip():return "环境变量"
+        if os.environ.get("PERSONA_API_KEY" if self.persona else "DEEPSEEK_API_KEY","").strip():return "环境变量"
         if self.encrypted_key:return "Windows 账户加密保存" if self.api_key() else "已保存密钥无法解密，请重新填写"
         return "尚未配置"
 

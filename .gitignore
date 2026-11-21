@@ -12,6 +12,7 @@ prototype/data/
 prototype/startup-error.log
 prototype/*-check-*/
 prototype/ui-smoke-*/
+prototype/source-real-v2-*/
 v4/tts-test-*/
 *.log
 *.zip
@@ -21,6 +22,8 @@ v4/logs/
 v4/outputs/
 # Local voice assets are supplied separately, including reference recordings.
 v4/秧秧_ZH/
+# Local handoff snapshots include story source data and review evidence.
+outputs/handoff_*/
 *.pth
 *.ckpt
 *.onnx
@@ -28,6 +31,9 @@ v4/秧秧_ZH/
 *.bin
 # Original requirement extract and review archives are local source material.
 docs/requirements-extracted.txt
+/NEXT_CHAT.md
+/docs/工作交接_*.md
+/docs/剧情正文接入进展_2026-11-17.md
 .env
 .env.*
 **/.env

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "note": "结构示例，内容为虚构测试，不是鸣潮剧情。reviewed=false，不会进入对话上下文。",
+  "materials": [
+    {
+      "id": "example-lantern-01", "title": "虚构示例：灯塔旁的分歧", "section": "示例事件",
+      "text": "两位虚构旅人讨论是否冒雨修灯，一方担心行船，另一方担心修灯者的安全。双方都在保护他人，但关注的风险不同。",
+      "source_url": "example:fictional", "source_revision": "example-v1",
+      "categories": ["剧情梗概", "人物经历"], "characters": ["虚构旅人甲", "虚构旅人乙"],
+      "terms": ["灯塔", "分歧", "保护", "冒雨"], "quests": ["prologue-1"],
+      "available_after": "prologue-1", "event_time": "虚构年代，不作为解锁条件",
+      "kind": "summary", "perspective": "reported", "reviewed": false
+    }
+  ]
+}

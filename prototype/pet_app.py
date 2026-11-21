@@ -17,12 +17,22 @@ import random
 import sys
 import time
 import tkinter as tk
-from tkinter import ttk, messagebox
+from tkinter import ttk, messagebox, filedialog
 
 from connection_settings import ConnectionSettings, MODELS
-from deepseek_client import DeepSeekClient, DeepSeekError
+from llm_client import create_chat_model, LLMError, validate_base_url
 from plain_dialogue import ChatSession, prepare, commit
 from speech_bridge import SpeechBridge, CACHE as SPEECH_CACHE
+from story_store import StoryStore
+from story_window import open_story_window
+from character_story_window import open_character_story_window
+from ocr_capture import SubtitleCapture
+from ocr_engine import OcrError
+from ocr_window import open_ocr_window
+from source_controller import SourceController
+from source_sync import SourceError
+from source_window import open_source_window
+from progress_window import open_progress_window
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
@@ -57,7 +67,7 @@ class ScrollPane(tk.Frame):
 
 
 class PetApp:
-    def __init__(self):
+    def __init__(self,data_dir=None):
         self.root = tk.Tk()
         self.root.title("秧秧 · 桌面同行")
         self.root.withdraw()
@@ -67,14 +77,21 @@ class PetApp:
         if sys.platform == "win32":
             self.root.wm_attributes("-transparentcolor", KEY)
         self.root.tk.call("tk", "scaling", 1.333333)
-        self.engine = ChatSession()
-        self.connections = ConnectionSettings(ROOT / "data" / "connections.json")
+        data_dir=Path(data_dir) if data_dir is not None else ROOT/"data"
+        self.data_dir=data_dir
+        self.story = StoryStore(data_dir / "story.sqlite3")
+        self.engine = ChatSession(self.story)
+        self.connections = ConnectionSettings(data_dir / "connections.json")
+        self.local_connections = ConnectionSettings(data_dir / "persona-connection.json",persona=True)
         self.events=queue.Queue()
+        self.sources=SourceController(data_dir,lambda event:self.events.put(("source",event)))
+        self.ocr=SubtitleCapture(lambda event:self.events.put(("ocr",event)),data_dir/"ocr-temp")
+        self.ocr_status="字幕采集未启用";self.ocr_last=""
         self.voice=SpeechBridge(lambda event:self.events.put(("voice",event)))
         self.request_id=0;self.network_cancel=threading.Event();self.pending_turn=None
         self.voice_job=None;self.last_audio=None;self.last_spoken_text="";self.closed=False
-        self.dialogue_status="DeepSeek 已配置" if self.connections.api_key() else "请先在设置中连接 DeepSeek"
-        self.has_connection=bool(self.connections.api_key())
+        self.dialogue_status="对话模型已配置" if self.model_ready() else "请先在设置中连接对话模型"
+        self.has_connection=self.model_ready()
         self.chat_notice=""
         self.voice_status="语音尚未加载" if self.voice.available else "未找到本机语音环境"
         self.pet_size = 200
@@ -118,6 +135,14 @@ class PetApp:
     def status_text(self):
         return self.dialogue_status+"\n"+self.voice_status
 
+    def model_ready(self):
+        if self.connections.values.get("provider")=="compatible":
+            return bool(self.local_connections.values.get("model") and self.local_connections.values.get("base_url"))
+        return bool(self.connections.api_key())
+
+    def chat_model(self):
+        return create_chat_model(self.connections,getattr(self,"local_connections",None))
+
     def refresh_status(self):
         if hasattr(self,"chat_status") and self.chat_status.winfo_exists():
             text = "正在想一想……" if self.busy else self.chat_notice
@@ -150,6 +175,9 @@ class PetApp:
 
     def speak(self,text=None):
         manual=text is None
+        if self._refresh_source_context():
+            if manual:raise ValueError('资料已更新，旧回复已撤回，请重新提问后再朗读。')
+            return
         if manual and self.last_audio and Path(self.last_audio).is_file():
             self.stop_voice()
             with wave.open(self.last_audio,"rb") as audio:duration=audio.getnframes()/audio.getframerate()
@@ -171,9 +199,10 @@ class PetApp:
         self.voice_job=self.voice.submit();self.refresh_status()
 
     def accept_reply(self,turn,text,kind=None):
+        self._refresh_source_context()
         if not commit(self.engine,turn,text):return
         self.last_spoken_text=text.strip();self.last_audio=None
-        self.dialogue_status="已收到 DeepSeek 回复"
+        self.dialogue_status="已整理人物回顾" if kind=="character_recap" else "已收到模型回复"
         self.bubble(self.last_spoken_text,10);self.emotion("wave",2)
         if self.panel and self.panel.winfo_exists() and self.current_page=="chat":self.render_page("chat")
         if self.connections.values["voice_enabled"]:
@@ -181,27 +210,35 @@ class PetApp:
             except ValueError as error:
                 self.voice_status=str(error);self.chat_notice="朗读暂不可用，可在设置中检查。";self.refresh_status()
 
-    def start_reply(self,text):
+    def start_reply(self,text,*,clear_entry=False):
         if self.busy:return
+        self._refresh_source_context()
         self.chat_notice=""
         turn=prepare(self.engine,text)
-        if not self.connections.values["online_enabled"]:
-            self.chat_notice="在线对话已关闭，请在设置中开启。"
-            self.refresh_status()
+        if turn.local_reply is None:
+            if not self.connections.values["online_enabled"]:
+                self.chat_notice="在线对话已关闭，请在设置中开启。"
+                self.refresh_status()
+                return
+            if not self.model_ready():self.connection_dialog();return
+        if clear_entry:
+            self.draft=""
+            self.entry.delete(0,"end")
+        if turn.local_reply is not None:
+            self.stop_voice()
+            self.accept_reply(turn,turn.local_reply,kind="character_recap")
             return
-        key=self.connections.api_key()
-        if not key:self.connection_dialog();return
+        client=self.chat_model()
         self.stop_voice();self.request_id+=1;request=self.request_id
         self.network_cancel=threading.Event();cancel=self.network_cancel
         self.pending_turn=turn;self.busy=True;self.dialogue_status="秧秧正在想一想……"
-        client=DeepSeekClient(key,self.connections.values["model"])
         self.refresh_status()
         def work():
             try:self.events.put(("reply",request,turn,client.complete_text(turn.messages,cancel),None))
             except InterruptedError:self.events.put(("cancelled",request))
-            except DeepSeekError as error:self.events.put(("network_error",request,str(error)))
+            except LLMError as error:self.events.put(("network_error",request,str(error)))
             except Exception:self.events.put(("network_error",request,"对话服务未能完成，稍后再试吧。"))
-        threading.Thread(target=work,daemon=True,name="pet-deepseek").start()
+        threading.Thread(target=work,daemon=True,name="pet-dialogue").start()
         if self.panel and self.current_page=="chat":self.render_page("chat")
 
     def poll_events(self):
@@ -211,6 +248,7 @@ class PetApp:
             except queue.Empty:break
             if event[0]=="voice":
                 value=event[1]
+                if value.get('kind')=='done':self._refresh_source_context()
                 if value.get("id")!=self.voice_job:continue
                 if value["kind"]=="status":self.voice_status=value["text"]
                 elif value["kind"]=="done":
@@ -227,6 +265,18 @@ class PetApp:
                 elif value["kind"]=="error":
                     self.voice_status=value["text"];self.voice_job=None;self.chat_notice="朗读暂不可用，可在设置中检查。"
                 elif value["kind"]=="cancelled":self.voice_status="本次语音已取消";self.voice_job=None
+            elif event[0]=="ocr":
+                value=event[1]
+                if value.get("generation")!=self.ocr.generation:continue
+                if value["kind"]=="subtitle":
+                    self.story.append_subtitle(value["raw"],value["text"],value["speaker"],value["confidence"],new_occurrence=bool(value.get('after_gap')))
+                    cached=self.story.recent_subtitles(limit=1)
+                    if cached:self.ocr_last=(cached[-1]['speaker']+'：' if cached[-1]['speaker'] else '')+cached[-1]['text']
+                else:self.ocr_status=value["text"]
+            elif event[0]=="source":
+                if event[1]["kind"] in ("changed","finished"):
+                    try:self.publish_sources()
+                    except (ValueError,OSError) as error:self.sources.status=f"缓存已保留，发布失败：{error}"
             elif event[0] in ("reply","network_error","cancelled"):
                 if event[1]!=self.request_id:continue
                 failed_turn=self.pending_turn
@@ -247,7 +297,23 @@ class PetApp:
                 if hasattr(self,"connection_result") and self.connection_result.winfo_exists():self.connection_result.configure(text=text)
                 if hasattr(self,"test_connection_button") and self.test_connection_button.winfo_exists():self.test_connection_button.configure(state="normal")
             self.refresh_status()
+        if hasattr(self,"sources"):self.sources.tick()
+        if hasattr(self,"story") and time.monotonic()>=getattr(self,"next_subtitle_cleanup",0):
+            self.story.prune_subtitles();self.next_subtitle_cleanup=time.monotonic()+60
         self.root.after(120,self.poll_events)
+
+    def publish_sources(self):
+        items=self.sources.cache.reviewed_materials()
+        existing=[m for m in self.story.all_materials() if m.get("managed_source")=="huiji"]
+        # Metadata and review provenance affect retrieval/UI as well as text.
+        if self.story.material_signature(items)==self.story.material_signature(existing):return False
+        self.story.import_materials(items,replace_source="huiji")
+        self.invalidate_turn();self.engine.reset_chat()
+        self.root.event_generate("<<StoryContextChanged>>")
+        return True
+
+    def _refresh_source_context(self):
+        return self.publish_sources() if hasattr(self,'sources') and hasattr(self,'story') else False
 
     def voice_finished(self,job):
         if self.closed or job!=self.voice_job:return
@@ -372,7 +438,7 @@ class PetApp:
 
     def safe(self,fn):
         try:return fn()
-        except (ValueError,OSError) as e:
+        except (ValueError,OSError,LLMError,OcrError,SourceError) as e:
             parent=self.dialog if self.dialog and self.dialog.winfo_exists() else self.panel or self.root
             messagebox.showinfo("小秧秧",str(e),parent=parent)
 
@@ -479,12 +545,7 @@ class PetApp:
         if self.busy:return
         text=self.entry.get().strip()
         if not text:return
-        prepare(self.engine,text)
-        if not self.connections.values["online_enabled"]:
-            self.chat_notice="在线对话已关闭，请在设置中开启。";self.refresh_status();return
-        if not self.connections.api_key():self.connection_dialog();return
-        self.draft="";self.entry.delete(0,"end")
-        self.start_reply(text)
+        self.start_reply(text,clear_entry=True)
 
     def reset_chat(self):
         if messagebox.askyesno("新对话","清空当前聊天，开始一段新对话？",parent=self.panel):
@@ -503,6 +564,10 @@ class PetApp:
         pane.pack(fill="both",expand=True)
         p=pane.body
         self.heading(p,"对话连接")
+        self.provider_var=tk.StringVar(value="人格模型 / 兼容接口" if self.connections.values.get("provider")=="compatible" else "DeepSeek")
+        provider=ttk.Combobox(p,textvariable=self.provider_var,values=["DeepSeek","人格模型 / 兼容接口"],state="readonly",font=(FONT,9))
+        provider.pack(fill="x",padx=(0,8),pady=(0,8))
+        provider.bind("<<ComboboxSelected>>",lambda _:self.change_provider_form())
         self.label(p,"API Key · 留空保留当前连接",8,MUTED).pack(anchor="w")
         self.api_key_entry=tk.Entry(p,show="•",font=(FONT,10),bg=CARD,fg=INK,relief="solid",bd=1)
         self.api_key_entry.pack(fill="x",ipady=6,pady=(5,6),padx=(0,8))
@@ -511,12 +576,35 @@ class PetApp:
         row=tk.Frame(p,bg=PAPER)
         row.pack(fill="x",pady=(6,0),padx=(0,8))
         self.model_var=tk.StringVar(value=self.connections.values["model"])
-        ttk.Combobox(row,textvariable=self.model_var,values=MODELS,state="readonly",font=(FONT,9),width=17).pack(side="left",fill="x",expand=True,padx=(0,6))
+        self.model_picker=ttk.Combobox(row,textvariable=self.model_var,values=MODELS,state="readonly",font=(FONT,9),width=17)
+        self.model_picker.pack(side="left",fill="x",expand=True,padx=(0,6))
         self.button(row,"保存",self.save_connection,small=True).pack(side="right")
         self.test_connection_button=self.button(row,"测试",self.test_connection,small=True)
         self.test_connection_button.pack(side="right",padx=(0,5))
+        self.base_url_var=tk.StringVar()
+        self.endpoint_entry=tk.Entry(p,textvariable=self.base_url_var,font=(FONT,9))
+        self.endpoint_entry.pack(fill="x",ipady=5,padx=(0,8),pady=(8,0))
         self.connection_result=self.label(p,self.connection_notice(),8,MUTED,wraplength=320)
         self.connection_result.pack(anchor="w",pady=(5,12))
+        self.change_provider_form()
+        main_tasks=[q for q in self.story.catalog['quests'] if q.get('kind','潮汐任务')=='潮汐任务']
+        self.heading(p,"剧情进度",f"选择最近完成的主线，作为检索起点。主线 {len(main_tasks)} 项；伴星等其他任务可逐项确认。")
+        labels=["尚未开始主线"]+[q["label"] for q in main_tasks]
+        self.progress_var=tk.StringVar(value=self.story.progress_label)
+        progress=ttk.Combobox(p,textvariable=self.progress_var,values=labels,state="readonly",font=(FONT,9))
+        progress.pack(fill="x",padx=(0,8),pady=(0,6))
+        progress.bind("<<ComboboxSelected>>",lambda _:self.safe(self.set_story_progress))
+        self.progress_chain=tk.BooleanVar(value=self.story.includes_prerequisites)
+        self.progress_chain_control=tk.Checkbutton(p,text="同时确认已核实的前置任务（跳章时取消）",variable=self.progress_chain,command=lambda:self.safe(self.set_story_progress),bg=PAPER,font=(FONT,8),highlightthickness=0)
+        self.progress_chain_control.configure(state='disabled' if self.story.progress_mode=='custom' else 'normal')
+        self.progress_chain_control.pack(anchor="w",pady=(0,6))
+        self.button(p,'逐项选择已完成任务',lambda:open_progress_window(self),small=True).pack(anchor='w',pady=(0,6))
+        self.button(p,"扩展任务目录",self.import_task_catalog,small=True).pack(anchor="w",pady=(0,6))
+        self.button(p,"剧情素材 · 检索与导入",lambda:open_story_window(self),small=True).pack(anchor="w",pady=(0,12))
+        self.button(p,"人物剧情 · 回顾",lambda:open_character_story_window(self),small=True).pack(anchor="w",pady=(0,12))
+        self.button(p,"剧情来源 · 同步与覆盖",lambda:open_source_window(self),small=True).pack(anchor="w",pady=(0,12))
+        self.heading(p,"字幕采集","本机中文 OCR，仅采集选定窗口的字幕区域。")
+        self.button(p,"设置自动 OCR",lambda:open_ocr_window(self),small=True).pack(anchor="w",pady=(0,12))
         self.heading(p,"声音")
         self.voice_var=tk.BooleanVar(value=self.connections.values["voice_enabled"])
         tk.Checkbutton(p,text="自动朗读回复",variable=self.voice_var,command=lambda:self.safe(self.toggle_voice),bg=PAPER,fg=INK,activebackground=PAPER,selectcolor=PAPER,font=(FONT,9),highlightthickness=0).pack(anchor="w")
@@ -562,7 +650,7 @@ class PetApp:
         row.pack(fill="x",pady=8)
         self.button(row,"预加载声音",self.warmup_voice,small=True).pack(side="left",padx=(0,5))
         self.button(row,"重播回复",self.speak,small=True).pack(side="left")
-        self.label(more,"聊天仅保留在本次运行中。在线对话会发送当前消息与最近六轮对话；声音在本机生成。",8,MUTED,wraplength=320).pack(anchor="w",pady=(5,10))
+        self.label(more,"对话会向所选模型发送当前消息、最近六轮对话、字幕与检索到的已解锁素材；声音在本机生成。",8,MUTED,wraplength=320).pack(anchor="w",pady=(5,10))
         row=tk.Frame(more,bg=PAPER)
         row.pack(fill="x",pady=(0,8))
         self.button(row,"新对话",self.reset_chat,small=True).pack(side="left",padx=(0,5))
@@ -570,60 +658,104 @@ class PetApp:
         self.button(more,"打开语音缓存",self.open_speech_cache,small=True).pack(anchor="w",pady=(0,8))
         self.settings_status=self.label(more,self.status_text(),8,MUTED,wraplength=320)
         self.settings_status.pack(anchor="w",pady=(0,10))
-        self.label(more,"当前仅验证对话与语音，剧情与长期记忆未接入。",8,MUTED,wraplength=320).pack(anchor="w",pady=(0,10))
+        self.label(more,"自动 OCR 在字幕采集窗口中启用。网站同步进度见素材窗口。",8,MUTED,wraplength=320).pack(anchor="w",pady=(0,10))
         self.button(more,"退出桌宠",self.quit,small=True).pack(anchor="w",pady=(0,8))
         pane.bind_children()
 
     def connection_notice(self):
         if self.connections.load_error:return self.connections.load_error
-        return "已配置 · "+self.connections.values["model"] if self.connections.api_key() else "填写 DeepSeek 密钥后保存，即可开始聊天。"
+        return "已配置对话模型" if self.model_ready() else "填写 DeepSeek 密钥后保存，或选择已部署的人格模型。"
+
+    def change_provider_form(self):
+        local=self.provider_var.get()!="DeepSeek"
+        settings=self.local_connections if local else self.connections
+        self.api_key_entry.delete(0,"end")
+        self.remember_key_var.set(bool(settings.encrypted_key))
+        self.model_var.set(settings.values["model"])
+        self.model_picker.configure(state="normal" if local else "readonly",values=[] if local else MODELS)
+        self.endpoint_entry.configure(state="normal")
+        self.base_url_var.set(settings.values["base_url"] if local else "https://api.deepseek.com")
+        if not local:self.endpoint_entry.configure(state="disabled")
+        self.connection_result.configure(text="填写服务模型名和以 /v1 结尾的兼容地址；本机无鉴权服务可留空密钥。" if local else self.connection_notice())
+
+    def set_story_progress(self):
+        if self.story.progress_mode=='custom' and self.progress_var.get()==self.story.progress_label:return
+        selected=next((q["id"] for q in self.story.catalog["quests"] if q["label"]==self.progress_var.get()),"")
+        if hasattr(self,"ocr"):self.ocr.invalidate_context()
+        self.story.set_completed(selected,include_prerequisites=self.progress_chain.get() if hasattr(self,"progress_chain") else True)
+        if hasattr(self,'progress_chain_control'):self.progress_chain_control.configure(state='normal')
+        self.ocr_last=""
+        self.invalidate_turn();self.engine.reset_chat()
+        self.root.event_generate("<<StoryContextChanged>>")
+        self.chat_notice="剧情进度已更新，已清空旧对话与字幕，避免带入其他进度的内容。"
+        self.dialogue_status="剧情起点："+self.story.progress_label
+        self.refresh_status()
+
+    def import_task_catalog(self):
+        path=filedialog.askopenfilename(parent=self.panel or self.root,title="导入已校对的扩展任务目录",filetypes=[("任务目录 JSON","*.json")])
+        if not path:return
+        self.story.import_catalog(path)
+        if hasattr(self,"ocr"):self.ocr.invalidate_context()
+        self.ocr_last="";self.invalidate_turn();self.engine.reset_chat()
+        self.root.event_generate("<<StoryContextChanged>>")
+        self.render_page("settings")
 
     def apply_connection(self):
+        local=self.provider_var.get()!="DeepSeek"
+        profile=self.local_connections if local else self.connections
+        if local:
+            endpoint=validate_base_url(self.base_url_var.get())
+            model=self.model_var.get().strip()
+            if not model or len(model)>200:raise ValueError("请填写人格模型服务的实际模型名。")
+            profile.values.update(base_url=endpoint,model=model)
         new=self.api_key_entry.get().strip()
         if new:
-            self.connections.set_key(new,self.remember_key_var.get())
+            profile.set_key(new,self.remember_key_var.get())
             self.api_key_entry.delete(0,"end")
-        elif self.connections.encrypted_key and not self.remember_key_var.get():
-            current=self.connections.api_key()
-            if current:self.connections.set_key(current,False)
-            else:self.connections.forget_key()
-        self.connections.values["model"]=self.model_var.get()
+        elif profile.encrypted_key and not self.remember_key_var.get():
+            current=profile.api_key()
+            if current:profile.set_key(current,False)
+            else:profile.forget_key()
+        if not local:self.connections.values["model"]=self.model_var.get()
+        else:profile.save()
+        self.connections.values["provider"]="compatible" if local else "deepseek"
         self.connections.values["online_enabled"]=True
         self.connections.save()
         self.online_var.set(True)
-        self.has_connection=bool(self.connections.api_key())
+        self.has_connection=self.model_ready()
 
     def save_connection(self):
         self.apply_connection()
         self.invalidate_turn()
-        self.dialogue_status="DeepSeek 已配置" if self.connections.api_key() else "请先在设置中连接 DeepSeek"
-        self.connection_result.configure(text="已保存。" if self.connections.api_key() else "请填写 API Key。")
+        self.engine.reset_chat()
+        self.dialogue_status="对话模型已配置" if self.model_ready() else "请先在设置中连接对话模型"
+        self.connection_result.configure(text="已保存。" if self.model_ready() else "请填写 API Key。")
         self.test_connection_button.configure(state="normal")
         self.refresh_status()
 
     def test_connection(self):
         self.apply_connection()
-        token=self.connections.api_key()
-        if not token:raise ValueError("请先填写 API Key。")
+        if not self.model_ready():raise ValueError("请先填写 API Key。")
+        client=self.chat_model()
         self.invalidate_turn()
+        self.engine.reset_chat()
         self.request_id+=1
         request=self.request_id
         self.busy=True
         self.connection_result.configure(text="正在测试连接……")
         self.test_connection_button.configure(state="disabled")
-        client=DeepSeekClient(token,self.connections.values["model"])
         def work():
             try:
                 client.test_connection()
                 event=("connection_test",request,True,"连接成功 · "+client.model)
-            except DeepSeekError as error:event=("connection_test",request,False,str(error))
+            except LLMError as error:event=("connection_test",request,False,str(error))
             except Exception:event=("connection_test",request,False,"连接测试未完成，请检查网络。")
             self.events.put(event)
-        threading.Thread(target=work,daemon=True,name="deepseek-test").start()
+        threading.Thread(target=work,daemon=True,name="model-test").start()
 
     def toggle_online(self):
         self.invalidate_turn();self.connections.values["online_enabled"]=self.online_var.get();self.connections.save()
-        self.dialogue_status="DeepSeek 对话已开启" if self.online_var.get() else "在线对话已关闭"
+        self.dialogue_status="模型对话已开启" if self.online_var.get() else "模型对话已关闭"
         self.refresh_status()
 
     def toggle_voice(self):
@@ -646,12 +778,15 @@ class PetApp:
     def forget_api_key(self):
         parent=self.dialog if self.dialog and self.dialog.winfo_exists() else self.panel
         if not messagebox.askyesno("清除 API Key","清除本机加密保存与当前会话输入的密钥？环境变量不会改动。",parent=parent):return
-        self.invalidate_turn();self.connections.forget_key();self.dialogue_status="密钥来源："+self.connections.key_source()
-        self.has_connection=bool(self.connections.api_key());self.remember_key_var.set(False)
+        profile=self.local_connections if self.connections.values.get("provider")=="compatible" else self.connections
+        self.invalidate_turn();profile.forget_key();self.dialogue_status="密钥来源："+profile.key_source()
+        self.has_connection=self.model_ready();self.remember_key_var.set(False)
         if hasattr(self,"connection_result") and self.connection_result.winfo_exists():self.connection_result.configure(text=self.dialogue_status)
 
 
     def quit(self):
+        if hasattr(self,"sources"):self.sources.close()
+        if hasattr(self,"ocr"):self.ocr.close()
         self.closed=True;self.network_cancel.set();self.voice.close();winsound.PlaySound(None,0)
         self.root.destroy()
 
@@ -675,7 +810,11 @@ if __name__ == "__main__":
         try:ctypes.windll.shcore.SetProcessDpiAwareness(1)
         except (AttributeError,OSError):pass
     try:
-        app = PetApp()
+        smoke_storage=None
+        if "--ui-smoke" in sys.argv:
+            import tempfile
+            smoke_storage=tempfile.TemporaryDirectory(prefix="pet-ui-check-",dir=ROOT)
+        app = PetApp(Path(smoke_storage.name) if smoke_storage else None)
         if "--inspect" in sys.argv:
             # A normal native title bar lets desktop inspection tools target the panel.
             # Ordinary launches keep the compact, undecorated companion bubble.
@@ -686,16 +825,28 @@ if __name__ == "__main__":
             app.panel.overrideredirect(False)
         if "--ui-smoke" in sys.argv:
             # Smoke checks use temporary settings and never call a real model.
-            import tempfile
-            smoke_storage = tempfile.TemporaryDirectory(prefix="pet-ui-check-",dir=ROOT)
-            app.engine = ChatSession()
+            app.story=StoryStore(Path(smoke_storage.name)/"story.sqlite3")
+            app.engine = ChatSession(app.story)
             app.connections=ConnectionSettings(Path(smoke_storage.name)/"connections.json")
+            app.local_connections=ConnectionSettings(Path(smoke_storage.name)/"persona.json",persona=True)
             app.connections.values["voice_enabled"]=False
             app.has_connection=False
             app.open_panel("chat")
             app.entry.insert(0,"尚未发送的草稿")
             app.page_button.invoke();app.root.update()
             assert app.current_page=="settings" and app.dialog is None
+            app.progress_var.set(app.story.quests["prologue-1"]["label"])
+            app.set_story_progress();app.root.update()
+            assert app.story.completed_id=="prologue-1"
+            app.provider_var.set("人格模型 / 兼容接口");app.change_provider_form()
+            app.model_var.set("smoke-persona");app.save_connection();app.root.update()
+            assert app.chat_model().model=="smoke-persona"
+            assert app.model_ready() and not app.local_connections.api_key()
+            app.provider_var.set("DeepSeek");app.change_provider_form();app.save_connection()
+            assert not app.model_ready()
+            material_window=open_story_window(app);app.root.update()
+            assert material_window.winfo_exists()
+            material_window.destroy()
             assert not app.more_options.winfo_manager()
             app.more_button.invoke();app.root.update()
             app.more_button.invoke();app.root.update()
@@ -726,7 +877,7 @@ if __name__ == "__main__":
             for size in (160,240,200):app.resize_pet(size);app.root.update()
             app.quit()
             smoke_storage.cleanup()
-            print("UI smoke passed: two pages, draft preservation, missing-key setup, paused connection, plain-text reply, cancel, voice completion, collapsed options, three pet sizes.")
+            print("UI smoke passed: model switching, persisted progress, native material window, two pages, draft, cancellation, speech controls and three pet sizes. No live requests.")
         else:
             app.run()
     except Exception as exc:

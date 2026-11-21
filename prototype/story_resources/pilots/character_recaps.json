@@ -1,0 +1,2043 @@
+{
+  "schema_version": 1,
+  "note": "秧秧与爱弥斯回顾的最小独立整理梗概包。保留来源定位和进度条件。",
+  "materials": [
+    {
+      "id": "summary-prologue-1-yangyang-and-chixia-awaken-rover-in-yunling-valley",
+      "title": "炽霞和秧秧照看在云陵谷苏醒的旅人",
+      "section": "序章 · 万象新声·上",
+      "text": "旅人醒前，秧秧正留意类似溺水的症状和呼吸。炽霞见人醒来后才放松，介绍自己和秧秧。秧秧先问身体是否不适，说明此处是今州边地的云陵谷，再询问来历，发现旅人不记得原本身份。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1039000025",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "8b52ced97a68d833875fe8587aa078936d7459602365ee4585b343e9ce67ba71",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "炽霞",
+        "漂泊者"
+      ],
+      "terms": [
+        "云陵谷失忆苏醒和两人的首次照看"
+      ],
+      "quests": [
+        "prologue-1"
+      ],
+      "available_after": "prologue-1",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1039000025",
+          "quest_id": "139000025",
+          "reviewed_reference_id": "yakita-1039000025-c0-d0-13",
+          "chapter_field": "displayChapters",
+          "chapter_index": 0,
+          "chapter_sha256": "ba0476d2edd484dfb3056ee33207489860055810e69d8f276500318bc015e735",
+          "detail_sha256": "22133520901f9cee108debe39a631bd44620a28d9e436970513fed83ddbc7623",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-prologue-1-yangyang-offers-the-name-rover-and-a-way-out",
+      "title": "秧秧用「漂泊者」暂称失忆的旅人，并邀对方结伴离谷",
+      "section": "序章 · 万象新声·上",
+      "text": "秧秧听出旅人想不起名字，于是征询能否暂称对方为漂泊者。她说明云陵谷地势复杂，自己和炽霞熟悉出谷的道路，便邀请旅人结伴同行，等到了安全的地方再作打算。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1039000025",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "8b52ced97a68d833875fe8587aa078936d7459602365ee4585b343e9ce67ba71",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "炽霞",
+        "漂泊者"
+      ],
+      "terms": [
+        "漂泊者称呼的由来和秧秧的同行邀请"
+      ],
+      "quests": [
+        "prologue-1"
+      ],
+      "available_after": "prologue-1",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1039000025",
+          "quest_id": "139000025",
+          "reviewed_reference_id": "yakita-1039000025-c0-d17-23",
+          "chapter_field": "displayChapters",
+          "chapter_index": 0,
+          "chapter_sha256": "ba0476d2edd484dfb3056ee33207489860055810e69d8f276500318bc015e735",
+          "detail_sha256": "22133520901f9cee108debe39a631bd44620a28d9e436970513fed83ddbc7623",
+          "body_indices": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-act1-yangyang-offers-to-stay-with-rover-during-the-jinzhou-visit",
+      "title": "秧秧愿陪漂泊者在今州探寻身世",
+      "section": "第一章·第一幕 · 嘤鸣初相召",
+      "text": "秧秧告诉漂泊者，是自己和炽霞带对方来到今州，两人会在这段旅程中同行。她也问陌生城市和空白记忆是否令人不安，建议先去确认令尹这条线索。会面不能陪同，秧秧就和炽霞在庭外等。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1039000027",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "53eb1ab6274fb0ee0be8be49846d8451faf7fd80524089c9d06ec272cdde51b4",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "炽霞",
+        "漂泊者"
+      ],
+      "terms": [
+        "秧秧主动承诺同行并在边庭外等候"
+      ],
+      "quests": [
+        "chapter1-act1"
+      ],
+      "available_after": "chapter1-act1",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1039000027",
+          "quest_id": "139000027",
+          "reviewed_reference_id": "yakita-1039000027-c5-d23-35",
+          "chapter_field": "displayChapters",
+          "chapter_index": 5,
+          "chapter_sha256": "717e635c8b8731f837b869ce74260454c0ae9895c831a56d17926374724626a9",
+          "detail_sha256": "ea3a9cd6d4b580dcdcd6f0667bc2a5ff3d4f7430cdf804bd948ca8f2dcf48479",
+          "body_indices": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-act3-yangyang-senses-the-distress-around-qichi-village",
+      "title": "秧秧在祈池村察觉无音区中残留的痛苦",
+      "section": "第一章·第三幕 · 奔策候残星",
+      "text": "秧秧在紫叶上只察觉到微弱的不祥气息。到祈池村后，空气中残留的痛苦与憎恨已很明显。她判断这里发生过严重的事，提醒漂泊者这是无音区，先清理残象再调查。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1039000030",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "856c92131292ecdb27b1d2a5405eef5b9a56f42eb093fa05ec16aad929377209",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者"
+      ],
+      "terms": [
+        "祈池村的无音区与树叶上的气息"
+      ],
+      "quests": [
+        "chapter1-act3"
+      ],
+      "available_after": "chapter1-act3",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1039000030",
+          "quest_id": "139000030",
+          "reviewed_reference_id": "yakita-1039000030-c0-d0-4",
+          "chapter_field": "displayChapters",
+          "chapter_index": 0,
+          "chapter_sha256": "7f31a99c14b10879fd1ebc8bb639dde81bae8b994b1d39fe702eaa159c35621f",
+          "detail_sha256": "219c618762f1ea122b374a26da4a4c0164cb478b862fde7ca8bd70b3976f3cfc",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-act3-yangyang-senses-the-echo-wants-help-for-the-village",
+      "title": "秧秧感到那只残象希望祈池村获救",
+      "section": "第一章·第三幕 · 奔策候残星",
+      "text": "秧秧用流息感到残象身上有悲伤和期待，猜测它希望得到救赎的是整个村庄。她认为事情可能仍有相关的人留在附近，打算把情报同步给炽霞，并请求漂泊者在调查人员到来前陪她继续搜索。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1039000030",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "856c92131292ecdb27b1d2a5405eef5b9a56f42eb093fa05ec16aad929377209",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者"
+      ],
+      "terms": [
+        "祈池村残象的悲伤与救赎指向"
+      ],
+      "quests": [
+        "chapter1-act3"
+      ],
+      "available_after": "chapter1-act3",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1039000030",
+          "quest_id": "139000030",
+          "reviewed_reference_id": "yakita-1039000030-c5-d20-33",
+          "chapter_field": "displayChapters",
+          "chapter_index": 5,
+          "chapter_sha256": "fff5b267e32ce1cf39bbb97b53adaa9cfb5c1122559858a4da5d4fc5757f38b6",
+          "detail_sha256": "219c618762f1ea122b374a26da4a4c0164cb478b862fde7ca8bd70b3976f3cfc",
+          "body_indices": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-act6-yangyang-survivor",
+      "title": "秧秧用流息辨别真的伤员",
+      "section": "第一章第六幕 千里卷戎旌",
+      "text": "荒石高地附近有外貌像夜归士兵的溯洄雨幽灵，秧秧提醒漂泊者警惕。看见随后一位受伤队员时，她察觉流息逐渐稳定、没有异常，于是判断对方是真正的伤员，赶去询问情况。这是她在雨中辨认人与回放影像的具体一次判断。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1040000004",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "cb096858e542ff36c809e1728724e73541ba0f953bf4f71e4543d706f4123c29",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者"
+      ],
+      "terms": [
+        "流息",
+        "荒石高地",
+        "溯洄雨幽灵",
+        "夜归",
+        "伤员"
+      ],
+      "quests": [
+        "chapter1-act6"
+      ],
+      "available_after": "chapter1-act6",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1040000004",
+          "quest_id": "140000004",
+          "reviewed_reference_id": "yakita-1040000004-c22-d6-10",
+          "chapter_field": "displayChapters",
+          "chapter_index": 22,
+          "chapter_sha256": "d314c839be06c8c04a1eb884d2876928d59b4b021c6e0666425b6bc0bcd34655",
+          "detail_sha256": "d8e84962ea7fad1a9dc113c878f7e618d5a20e3d00b46952ce20e172d91405d0",
+          "body_indices": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "story_id": "1040000004",
+          "quest_id": "140000004",
+          "reviewed_reference_id": "yakita-1040000004-c29-d0-4",
+          "chapter_field": "displayChapters",
+          "chapter_index": 29,
+          "chapter_sha256": "b530bddc41c76c87fb691ae36abe78ac236b28c0da4fa20d6041ccd4d0a8647a",
+          "detail_sha256": "d8e84962ea7fad1a9dc113c878f7e618d5a20e3d00b46952ce20e172d91405d0",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14221-yangyang-chixia-trace-missing-travelers",
+      "title": "秧秧和炽霞借流息与调查结果追到玄方界门",
+      "section": "第四章·第一幕 · 山雨欲来风满楼 · 从来信到玄方",
+      "text": "秧秧用流息把微小线索串起来，炽霞也已经申请今巡尉的调查令。这些今州失踪者都曾打算经玄方地界前往梦州，却没人走到梦州或原路回来。两人决定携文书去哨卡了解情况。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092000006",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "692435c9230551c9872eeb96f226affeb8e46b47d6e0ee3ae50d349298e98db0",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "炽霞"
+      ],
+      "terms": [
+        "流息串联失踪案线索",
+        "过玄方前都有调查令"
+      ],
+      "quests": [
+        "huiji-task-14221"
+      ],
+      "available_after": "huiji-task-14221",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092000006",
+          "quest_id": "192000006",
+          "reviewed_reference_id": "yakita-1092000006-c3-d0-9",
+          "chapter_field": "displayChapters",
+          "chapter_index": 3,
+          "chapter_sha256": "842de1376425dd07b6c91e0ef0d428dd0205beb9868164bcef64a0907adcd4b9",
+          "detail_sha256": "f3752368963eb427f583bdbdb35429e677d2406181a23aeeef57a33add26caf5",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14246-letter-leads-to-xuantian",
+      "title": "悬天构是秧秧失踪前留在信里的线索，椋羽决定同行",
+      "section": "第四章·第二幕 · 玄翎振壑定澜音 · 悬天构与穗穗的交易",
+      "text": "为寻找失踪的秧秧，漂泊者仔细查看她的信，在信背发现流息刻下的「悬天构」。椋羽解释，那里原是玄方城制造机傀和销毁残象的工厂，如今连定玄卫和天工都难以接近。山门被封后，他无法去今州求援，决定同漂泊者去找秧秧。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1780000045",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "9d83974af635aea06630889b6c915699a4875ad24d2cbccec4d8ed8055fe0abc",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者",
+        "椋羽"
+      ],
+      "terms": [
+        "流息刻在信背",
+        "机傀工厂悬天构"
+      ],
+      "quests": [
+        "huiji-task-14246"
+      ],
+      "available_after": "huiji-task-14246",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1780000045",
+          "quest_id": "880000045",
+          "reviewed_reference_id": "yakita-1780000045-c0-d0-14",
+          "chapter_field": "displayChapters",
+          "chapter_index": 0,
+          "chapter_sha256": "5b418e86b0f2398c6b1c17abc76c3e41cc7838494e2de2729d7d42707cd370fc",
+          "detail_sha256": "0b58262bd7c3ead539d1ae73a52a7c8581a7c191914897d1f4020c67f984431e",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14246-yangyang-accepts-entrusted-voices",
+      "title": "千傀重楼一战，秧秧接过玄方的残响并请漂泊者送他们一程",
+      "section": "第四章·第二幕 · 玄翎振壑定澜音 · 玄方守城",
+      "text": "木禺以在深渊回荡两百年的残响压制二人，并仍想取得秧秧的残响。铃坊临行赠歌的记忆在这一战中和秧秧对残响的理解相接。秧秧的共鸣显出新的力量，她告诉漂泊者，那些人把最后的声音托付给她，想与他一起送这些声音走完最后一程。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1089000006",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "6e368207e504fdd82f16544c1cf3ed3b4bb8e79154d0acaa16a0648c360f9ce1",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者",
+        "木禺",
+        "铃坊"
+      ],
+      "terms": [
+        "秧秧接过玄方的最后声音",
+        "千傀重楼战中的赠歌与新共鸣"
+      ],
+      "quests": [
+        "huiji-task-14246"
+      ],
+      "available_after": "huiji-task-14246",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1089000006",
+          "quest_id": "189000006",
+          "reviewed_reference_id": "yakita-1089000006-c12-d26-33",
+          "chapter_field": "displayChapters",
+          "chapter_index": 12,
+          "chapter_sha256": "1633a5224cd3edeea9160d9769f313b04b27eef0267f9dce80b9f6ecafde3179",
+          "detail_sha256": "5fa006e220c1d514911ab083ce9727728966549e24c64161ec823b0762cba4a5",
+          "body_indices": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/26/TidTalk",
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/27/TidTalk",
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/28/TidTalk",
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/29/TidTalk",
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/30/TidTalk",
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/31/TidTalk",
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/32/TidTalk",
+            "PlotHandBook:189000006/Data/32/Flow -> 剧情_3_5_玄方城_决战_4_4_2:/5/TalkItems/33/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1089000006",
+          "quest_id": "189000006",
+          "reviewed_reference_id": "yakita-1089000006-c22-d0-0",
+          "chapter_field": "displayChapters",
+          "chapter_index": 22,
+          "chapter_sha256": "d6fd4e71927ea6e403c65e61d88750155e8db21ef875743d24cfdce786698735",
+          "detail_sha256": "5fa006e220c1d514911ab083ce9727728966549e24c64161ec823b0762cba4a5",
+          "body_indices": [
+            0
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:189000006/Data/63/Flow -> 剧情_3_5_玄方城_决战_4_3_36:/1/TalkItems/0/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1089000006",
+          "quest_id": "189000006",
+          "reviewed_reference_id": "yakita-1089000006-c23-d0-0",
+          "chapter_field": "displayChapters",
+          "chapter_index": 23,
+          "chapter_sha256": "c173ed5f84851bc704dc94396571bca43d7ae69252ebc00d4dc0f7b10c35cdbf",
+          "detail_sha256": "5fa006e220c1d514911ab083ce9727728966549e24c64161ec823b0762cba4a5",
+          "body_indices": [
+            0
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:189000006/Data/66/Flow -> 剧情_3_5_玄方城_决战_4_3_4:/1/TalkItems/0/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1089000006",
+          "quest_id": "189000006",
+          "reviewed_reference_id": "yakita-1089000006-c25-d0-1",
+          "chapter_field": "displayChapters",
+          "chapter_index": 25,
+          "chapter_sha256": "837c2a634b2acefb1a8f92e26e9f2dfe01baf25adad5fe26317d19aa22cd7777",
+          "detail_sha256": "5fa006e220c1d514911ab083ce9727728966549e24c64161ec823b0762cba4a5",
+          "body_indices": [
+            0,
+            1
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:189000006/Data/72/Flow -> 剧情_3_5_玄方城_决战_4_3_9:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:189000006/Data/72/Flow -> 剧情_3_5_玄方城_决战_4_3_9:/1/TalkItems/1/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1089000006",
+          "quest_id": "189000006",
+          "reviewed_reference_id": "yakita-1089000006-c27-d25-29",
+          "chapter_field": "displayChapters",
+          "chapter_index": 27,
+          "chapter_sha256": "ba633d0d88a7acae54b24c97a9c4a2ed8290e8e66a57855f31dccdb0cb14d32c",
+          "detail_sha256": "5fa006e220c1d514911ab083ce9727728966549e24c64161ec823b0762cba4a5",
+          "body_indices": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:189000006/Data/76/Flow -> 剧情_3_5_玄方城_决战_4_3_6:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:189000006/Data/76/Flow -> 剧情_3_5_玄方城_决战_4_3_6:/1/TalkItems/1/TidTalk",
+            "PlotHandBook:189000006/Data/76/Flow -> 剧情_3_5_玄方城_决战_4_3_6:/1/TalkItems/2/TidTalk",
+            "PlotHandBook:189000006/Data/76/Flow -> 剧情_3_5_玄方城_决战_4_3_6:/1/TalkItems/3/TidTalk",
+            "PlotHandBook:189000006/Data/76/Flow -> 剧情_3_5_玄方城_决战_4_3_6:/1/TalkItems/4/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1089000006",
+          "quest_id": "189000006",
+          "reviewed_reference_id": "yakita-1089000006-c28-d0-3",
+          "chapter_field": "displayChapters",
+          "chapter_index": 28,
+          "chapter_sha256": "6fc0b5e1cfd715b1746b9701b2f9d735319b4496fd95b9b0e88b41c9a371a837",
+          "detail_sha256": "5fa006e220c1d514911ab083ce9727728966549e24c64161ec823b0762cba4a5",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:189000006/Data/78/Flow -> 剧情_3_5_玄方城_决战_4_3_13:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:189000006/Data/78/Flow -> 剧情_3_5_玄方城_决战_4_3_13:/1/TalkItems/1/TidTalk",
+            "PlotHandBook:189000006/Data/78/Flow -> 剧情_3_5_玄方城_决战_4_3_13:/1/TalkItems/2/TidTalk",
+            "PlotHandBook:189000006/Data/78/Flow -> 剧情_3_5_玄方城_决战_4_3_13:/1/TalkItems/3/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1089000006",
+          "quest_id": "189000006",
+          "reviewed_reference_id": "yakita-1089000006-c29-d0-2",
+          "chapter_field": "displayChapters",
+          "chapter_index": 29,
+          "chapter_sha256": "15fbab9fd7cdc7e8f80d264d85bc1720b81f4eaa69cb1ec2a961d3b7f172c2e8",
+          "detail_sha256": "5fa006e220c1d514911ab083ce9727728966549e24c64161ec823b0762cba4a5",
+          "body_indices": [
+            0,
+            1,
+            2
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:189000006/Data/80/Flow -> 剧情_3_5_玄方城_决战_4_3_14:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:189000006/Data/80/Flow -> 剧情_3_5_玄方城_决战_4_3_14:/1/TalkItems/1/TidTalk",
+            "PlotHandBook:189000006/Data/80/Flow -> 剧情_3_5_玄方城_决战_4_3_14:/1/TalkItems/2/TidTalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14246-yangyang-asks-to-stay-beyond-closed-case",
+      "title": "今州案子已结，秧秧仍请求留下来帮助玄方",
+      "section": "第四章·第二幕 · 玄翎振壑定澜音 · 玄方战后",
+      "text": "今汐问秧秧之后想去哪。秧秧说，按夜归军规案子结束便应该回今州，但眼下玄方依然动荡，还有人需要帮助，也仍有自己能做的事。她请求和漂泊者一起暂留玄方，今汐尊重她的决定。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092750000",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "25d4dc3c80ad49c9d90ca301f0a5593c343c75827331f76f16aa1f615817cf26",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "今汐",
+        "秋鸿",
+        "漂泊者"
+      ],
+      "terms": [
+        "秧秧主动请求留在玄方",
+        "失踪案已结仍留下"
+      ],
+      "quests": [
+        "huiji-task-14246"
+      ],
+      "available_after": "huiji-task-14246",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092750000",
+          "quest_id": "192750000",
+          "reviewed_reference_id": "yakita-1092750000-c3-d2-14",
+          "chapter_field": "displayChapters",
+          "chapter_index": 3,
+          "chapter_sha256": "7855dd80044427d6c84c1927ae27e33fb591b2b502dd9b4cd312860fef4356b2",
+          "detail_sha256": "61c0307615f23aee658241559668d44e54cf3f76da8831ffddb8cf01ff89ecb3",
+          "body_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14246-qiuhong-asks-yangyang-to-serve-as-knight",
+      "title": "秋鸿请秧秧暂代后玄骑使，今汐将同忌炎商议调任",
+      "section": "第四章·第二幕 · 玄翎振壑定澜音 · 玄方战后",
+      "text": "秋鸿说咎庭逃出的残象仍需要清理，邀请秧秧暂任后玄骑使。秧秧愿意接受能帮到人的职责。今汐答应同忌炎商量，把她临时调到玄方军策府麾下。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092750000",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "25d4dc3c80ad49c9d90ca301f0a5593c343c75827331f76f16aa1f615817cf26",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "秋鸿",
+        "今汐",
+        "忌炎",
+        "椋羽"
+      ],
+      "terms": [
+        "暂代后玄骑使",
+        "忌炎协商临时调任"
+      ],
+      "quests": [
+        "huiji-task-14246"
+      ],
+      "available_after": "huiji-task-14246",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092750000",
+          "quest_id": "192750000",
+          "reviewed_reference_id": "yakita-1092750000-c3-d11-20",
+          "chapter_field": "displayChapters",
+          "chapter_index": 3,
+          "chapter_sha256": "7855dd80044427d6c84c1927ae27e33fb591b2b502dd9b4cd312860fef4356b2",
+          "detail_sha256": "61c0307615f23aee658241559668d44e54cf3f76da8831ffddb8cf01ff89ecb3",
+          "body_indices": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14241-yangyang-coming-of-age-shell",
+      "title": "穗穗把母亲为秧秧挑选的成年礼海螺交给她",
+      "section": "第四章·幕间 · 灵籁之契冥相因",
+      "text": "穗穗说家中有给成年子女送乐器的传统，父母为姐妹选的都是海螺。穗穗那只已由父亲送出，秧秧这只则是母亲在海边走了一整天挑来的。途中生了变故，穗穗直到这次在华胥院相见才把礼物交到秧秧手里。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092000007",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "491a1ae36e5276b161bc2a2b0d8f8cbde05a7a3c50bb4e168fffc6e876476d6a",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "穗穗",
+        "秧秧"
+      ],
+      "terms": [
+        "成年礼",
+        "海螺",
+        "母亲",
+        "礼物",
+        "乐器",
+        "家族传统",
+        "明庭"
+      ],
+      "quests": [
+        "huiji-task-14241"
+      ],
+      "available_after": "huiji-task-14241",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092000007",
+          "quest_id": "192000007",
+          "reviewed_reference_id": "yakita-1092000007-c3-d8-17",
+          "chapter_field": "displayChapters",
+          "chapter_index": 3,
+          "chapter_sha256": "99a61ed0b749f0519c6e10e3cc7e2a0e50e8ae3b9a1610fadf3355e955196a2b",
+          "detail_sha256": "b08e4bd4a4b0edc8de6022bf4721cab4b2012121de6c552ad6701a0be9564d04",
+          "body_indices": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14241-yangyang-hears-cloud-valley-recollection",
+      "title": "秧秧在云陵谷的记忆片段里听见初遇前的勘查",
+      "section": "第四章·幕间 · 灵籁之契冥相因",
+      "text": "一段响起的记忆将秧秧带回云陵谷。交谈中有人提到，秧秧此前从流息预感到无音区可能形成，炽霞担心会有人受困。随后又有人察觉前方似乎有人，几人发现对方后，秧秧和炽霞留下来照看。这是初遇前后的记忆片段。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092000007",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "491a1ae36e5276b161bc2a2b0d8f8cbde05a7a3c50bb4e168fffc6e876476d6a",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "炽霞",
+        "白芷",
+        "漂泊者"
+      ],
+      "terms": [
+        "云陵谷",
+        "无音区",
+        "流息",
+        "初遇",
+        "记忆"
+      ],
+      "quests": [
+        "huiji-task-14241"
+      ],
+      "available_after": "huiji-task-14241",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092000007",
+          "quest_id": "192000007",
+          "reviewed_reference_id": "yakita-1092000007-c4-d0-6",
+          "chapter_field": "displayChapters",
+          "chapter_index": 4,
+          "chapter_sha256": "fe0e2dca5d5a8dd056f818ce276078e72965fa86416094b05c7106242cbc7eab",
+          "detail_sha256": "b08e4bd4a4b0edc8de6022bf4721cab4b2012121de6c552ad6701a0be9564d04",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:192000007/Data/5/Flow -> 剧情_3_5_后日谈_4_1:/2/TalkItems/0/TidTalk",
+            "PlotHandBook:192000007/Data/5/Flow -> 剧情_3_5_后日谈_4_1:/2/TalkItems/1/TidTalk",
+            "PlotHandBook:192000007/Data/5/Flow -> 剧情_3_5_后日谈_4_1:/2/TalkItems/2/TidTalk",
+            "PlotHandBook:192000007/Data/5/Flow -> 剧情_3_5_后日谈_4_1:/2/TalkItems/3/TidTalk",
+            "PlotHandBook:192000007/Data/5/Flow -> 剧情_3_5_后日谈_4_1:/2/TalkItems/4/TidTalk",
+            "PlotHandBook:192000007/Data/5/Flow -> 剧情_3_5_后日谈_4_1:/2/TalkItems/5/TidTalk",
+            "PlotHandBook:192000007/Data/6/Flow -> 剧情_3_5_后日谈_5_1:/1/TalkItems/0/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1092000007",
+          "quest_id": "192000007",
+          "reviewed_reference_id": "yakita-1092000007-c5-d0-5",
+          "chapter_field": "displayChapters",
+          "chapter_index": 5,
+          "chapter_sha256": "63aa5bbc0c54fc4b621811fa7ccaddd7616288024012729c7fd0ab5575a5d8cc",
+          "detail_sha256": "b08e4bd4a4b0edc8de6022bf4721cab4b2012121de6c552ad6701a0be9564d04",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:192000007/Data/8/Flow -> 剧情_3_5_后日谈_6_1:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:192000007/Data/8/Flow -> 剧情_3_5_后日谈_6_1:/1/TalkItems/1/TidTalk",
+            "PlotHandBook:192000007/Data/8/Flow -> 剧情_3_5_后日谈_6_1:/1/TalkItems/2/TidTalk",
+            "PlotHandBook:192000007/Data/8/Flow -> 剧情_3_5_后日谈_6_1:/1/TalkItems/3/TidTalk",
+            "PlotHandBook:192000007/Data/8/Flow -> 剧情_3_5_后日谈_6_1:/1/TalkItems/4/TidTalk",
+            "PlotHandBook:192000007/Data/9/Flow -> 剧情_3_5_后日谈_10_1:/1/TalkItems/0/TidTalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14241-yangyang-speaks-her-pledge",
+      "title": "秧秧不再把同行的愿望推到以后，当面说想站在漂泊者身旁",
+      "section": "第四章·幕间 · 灵籁之契冥相因",
+      "text": "秧秧觉得新力量也许能让自己多保护一些人。她本来想把一个愿望留给将来，随即决定现在就告诉漂泊者。无论顺逆和悲喜，她都希望站在对方身旁一起面对。她用随风而行的鸟比喻自己，并将这份心意视为今后指引她的信标。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092000007",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "491a1ae36e5276b161bc2a2b0d8f8cbde05a7a3c50bb4e168fffc6e876476d6a",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者"
+      ],
+      "terms": [
+        "同行",
+        "心意",
+        "愿望",
+        "誓言",
+        "鸟儿",
+        "信标",
+        "世界尽头",
+        "且听风吟",
+        "华胥院",
+        "频谱检验"
+      ],
+      "quests": [
+        "huiji-task-14241"
+      ],
+      "available_after": "huiji-task-14241",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092000007",
+          "quest_id": "192000007",
+          "reviewed_reference_id": "yakita-1092000007-c8-d4-12",
+          "chapter_field": "displayChapters",
+          "chapter_index": 8,
+          "chapter_sha256": "3787d08b99e31d03b83de69c4c3f0208aa8ee648545649bc783a3c33b19ddb94",
+          "detail_sha256": "b08e4bd4a4b0edc8de6022bf4721cab4b2012121de6c552ad6701a0be9564d04",
+          "body_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-34786-yangyang-helps-qiuhong-while-rover-in-palace",
+      "title": "秧秧来飞讯请漂泊者报平安，自己协助秋鸿疏散和安抚民众",
+      "section": "第四章·第四幕 · 梦枢心相由心生 · 梦枢天罗",
+      "text": "神宫内信号断续。秧秧听椋羽说漂泊者陪锁暝进了神宫，便发飞讯询问情况，哪怕只收到一两句也好。漂泊者回复自己平安，会在解决问题后回来。秧秧告诉他，自己正协助秋鸿疏散民众、安抚受惊的人，会履行后玄骑使的职责并等他回来。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1786000002",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "6277e903a8702804d223aabf09cfa6243fbcee7adb23aed54fe263bf4f563c7d",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者",
+        "秋鸿",
+        "椋羽",
+        "锁暝"
+      ],
+      "terms": [
+        "秧秧飞讯请神宫内的漂泊者报平安",
+        "秧秧协助秋鸿疏散安抚民众"
+      ],
+      "quests": [
+        "huiji-task-34786"
+      ],
+      "available_after": "huiji-task-34786",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1786000002",
+          "quest_id": "886000002",
+          "reviewed_reference_id": "yakita-1786000002-c183-d0-13",
+          "chapter_field": "displayChapters",
+          "chapter_index": 183,
+          "chapter_sha256": "ee3c167f1867c8bb4864079cba03eaeeda143814d105b79ca1c46f726e8c76e6",
+          "detail_sha256": "1442d01b6394890f4ba8bd1dde9dc0dd013b3f56be8b3ab326fe37b8ad2ea566",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "independent_scene_corroboration": [
+            {
+              "url": "https://encore.moe/story/100050?lang=zh-Hans",
+              "revision": "2026-11-19 核对公开任务档案的飞讯",
+              "locator": "回到梦玄溪山 → 发送飞讯 → 秧秧飞讯，位于找到乐岄之前",
+              "limit": "只支持秧秧报平安与疏散、安抚的场景梗概。第182场景内重复对白未重复入库。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-main-119000001-yangyang-finds-jackad",
+      "title": "秧秧先安置杰凯德，再把战场异常转告漂泊者",
+      "section": "第四章·第五幕 予以明日的花束",
+      "text": "来自新联邦的淘金客杰凯德不断听见战场声音，秧秧先请人护送他去军策府休息，再告诉漂泊者：她姐姐已通过商会渠道核对过他的来历。据杰凯德所说，他在梦路寻宝时误入战场，推开一扇门后才来到梦州。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1019000001",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "c48a10d350bf134bfed40f946b8ad2faaad2d4ab30fb4f263320c8c16705a314",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "杰凯德",
+        "漂泊者"
+      ],
+      "terms": [
+        "玄方城",
+        "共鸣者战争",
+        "心之集域",
+        "淘金客"
+      ],
+      "quests": [
+        "main-119000001"
+      ],
+      "available_after": "main-119000001",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1019000001",
+          "quest_id": "119000001",
+          "reviewed_reference_id": "yakita-1019000001-c1-d0-16",
+          "chapter_field": "displayChapters",
+          "chapter_index": 1,
+          "chapter_sha256": "6ec394627678f4ce56e81db29df194b5998a73f14c109612363fb02fa26a07b5",
+          "detail_sha256": "98ce42f95495280d8c3603a350a991674c8fd8fb0b776fcd88cea7eaad143bab",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-main-119000001-yangyang-offers-to-stay-with-jackad",
+      "title": "秧秧看出漂泊者放不下战争线索，主动留下照看杰凯德",
+      "section": "第四章·第五幕 予以明日的花束",
+      "text": "秧秧注意到漂泊者仍在想普罗米厄和共鸣者战争，主动留下照看杰凯德，让漂泊者先调查心之集域的异常。漂泊者联系黑海岸后，守岸人答应安排秋水去玄方城帮杰凯德，也会加强对集域的监测。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1019000001",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "c48a10d350bf134bfed40f946b8ad2faaad2d4ab30fb4f263320c8c16705a314",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者",
+        "杰凯德",
+        "守岸人",
+        "秋水"
+      ],
+      "terms": [
+        "军策府",
+        "共鸣者战争",
+        "普罗米厄",
+        "玄方城"
+      ],
+      "quests": [
+        "main-119000001"
+      ],
+      "available_after": "main-119000001",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1019000001",
+          "quest_id": "119000001",
+          "reviewed_reference_id": "yakita-1019000001-c1-d13-25",
+          "chapter_field": "displayChapters",
+          "chapter_index": 1,
+          "chapter_sha256": "6ec394627678f4ce56e81db29df194b5998a73f14c109612363fb02fa26a07b5",
+          "detail_sha256": "98ce42f95495280d8c3603a350a991674c8fd8fb0b776fcd88cea7eaad143bab",
+          "body_indices": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14250-aemeath-became-digital-ghost",
+      "title": "爱弥斯说自己超频唤醒隧者一瞬，躯体消失后仍以幽灵存在",
+      "section": "第三章·第三幕 · 远航星 · 重逢与天槎空间站",
+      "text": "爱弥斯说，十多年前地下的部分封印遭破坏，鸣式开始威胁拉海洛。那时她还是学生，同步率未到百分之百，仍选择超频和隧者共鸣，让它短暂醒来并恢复封印。这超出她的承受程度，躯体被撕裂，她此后以电子幽灵的状态存在。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1590000001",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "edcb90ed02100037567d57cab0b3841e12208eda0f9d3f67693647de5ff34974",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "电子幽灵",
+        "旧日超频",
+        "适格者",
+        "隧者共鸣",
+        "地下封印"
+      ],
+      "quests": [
+        "huiji-task-14250"
+      ],
+      "available_after": "huiji-task-14250",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1590000001",
+          "quest_id": "690000001",
+          "reviewed_reference_id": "yakita-1590000001-c4-d7-17",
+          "chapter_field": "displayChapters",
+          "chapter_index": 4,
+          "chapter_sha256": "bf992dd61dca155cbc9367b2f36648c0216353373b3fcf139a8905522e6a2490",
+          "detail_sha256": "691084e88a10096ea40592015ba2ca358dc09a2fde8a7aabcfe9f4f9f8f2fd1e",
+          "body_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14250-reactor-core-lets-rover-see-aemeath",
+      "title": "漂泊者手中的炉芯核心使其能看见爱弥斯",
+      "section": "第三章·第三幕 · 远航星 · 重逢与天槎空间站",
+      "text": "爱弥斯依附于隧者，称这枚炉芯核心对自己就像心脏。炉芯坠落后，核心以能量形态留在漂泊者体内，所以漂泊者能看见她。她过去也借它和日灵的帮助找回自己的频率，想重新感受到自己在现实世界中的存在。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1590000001",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "edcb90ed02100037567d57cab0b3841e12208eda0f9d3f67693647de5ff34974",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "炉芯核心",
+        "电子幽灵",
+        "看见爱弥斯",
+        "炉芯坠落",
+        "日灵"
+      ],
+      "quests": [
+        "huiji-task-14250"
+      ],
+      "available_after": "huiji-task-14250",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1590000001",
+          "quest_id": "690000001",
+          "reviewed_reference_id": "yakita-1590000001-c4-d18-26",
+          "chapter_field": "displayChapters",
+          "chapter_index": 4,
+          "chapter_sha256": "bf992dd61dca155cbc9367b2f36648c0216353373b3fcf139a8905522e6a2490",
+          "detail_sha256": "691084e88a10096ea40592015ba2ca358dc09a2fde8a7aabcfe9f4f9f8f2fd1e",
+          "body_indices": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14250-young-aemeath-finds-comfort-in-the-plush-cat",
+      "title": "年幼的爱弥斯抱着漂泊者送的猫玩偶感到安心",
+      "section": "《远航星②》 · 爱弥斯与旧居",
+      "text": "小屋的童年片段里，爱弥斯把漂泊者送的毛绒猫抱在怀里，觉得暖和，也像漂泊者仍在身边。她希望对方能多留一会儿，又知道自己劝不住漂泊者，想尽量把握一起说话的时间。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1014000031",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "382799df9d7dc75f14fd9e5a5711590a77442f442ffd054fa3e7e3cb450efa16",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "毛绒猫、童年小屋、像漂泊者在身边"
+      ],
+      "quests": [
+        "huiji-task-14250"
+      ],
+      "available_after": "huiji-task-14250",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1014000031",
+          "quest_id": "114000031",
+          "reviewed_reference_id": "yakita-1014000031-c11-d63-68",
+          "chapter_field": "displayChapters",
+          "chapter_index": 11,
+          "chapter_sha256": "617246224d48efb3362a7d401b794643bd89d2d4bf24f8156affb7cb28d2409b",
+          "detail_sha256": "066c09511dddd72a0cc0275b8c190f7f1788fd403f06c727dbaa6383aa209864",
+          "body_indices": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14250-young-aemeath-vows-to-protect-rover",
+      "title": "年幼的爱弥斯看见漂泊者也会疲惫，说以后要保护对方",
+      "section": "第三章·第三幕 · 远航星 · 逆行与车站告别",
+      "text": "旧日漂泊者解释，自己走过受悲鸣折磨的地方，能够理解那些生灵的痛苦，有能做的事便会去做。年幼的爱弥斯看出漂泊者同样会受伤、疲惫和流泪，认真说以后也要保护漂泊者。对方听进去了，并答应把这份心意交给她。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1014000032",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "a234e3efb6a7a2c56ba97cc26747c857b98eeb0446848278091fb65d3ff6f066",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "童年誓言",
+        "保护漂泊者",
+        "悲鸣",
+        "太空战士卡佳",
+        "天台回忆"
+      ],
+      "quests": [
+        "huiji-task-14250"
+      ],
+      "available_after": "huiji-task-14250",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1014000032",
+          "quest_id": "114000032",
+          "reviewed_reference_id": "yakita-1014000032-c0-d21-36",
+          "chapter_field": "displayChapters",
+          "chapter_index": 0,
+          "chapter_sha256": "d9f84c68ce45cd098f79b6b248c0675cf4e914a9ad33c0779f49aa925cab4c54",
+          "detail_sha256": "8799a08e9d5eddc9c7efc94fd2098fbfcd5b14be91dc3f30a425667a523a4d8c",
+          "body_indices": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14250-aemeath-farewell-at-ginnungamere",
+      "title": "渐湖告别时，漂泊者想拦，爱弥斯请对方相信自己的选择",
+      "section": "第三章·第三幕 · 远航星 · 逆行与车站告别",
+      "text": "漂泊者追到渐湖，想找其他办法，担心爱弥斯会被放逐到隧门后而无法返航。爱弥斯说只有自己能不受虚质影响穿行，才能让拉海洛幸存并维系两人雪中的相遇。她请漂泊者别总想独自拯救所有人，自己则靠超频支撑穿行。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1014000032",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "a234e3efb6a7a2c56ba97cc26747c857b98eeb0446848278091fb65d3ff6f066",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "渐湖告别",
+        "无法返航",
+        "隧门另一侧",
+        "超频穿行",
+        "旅途愉快"
+      ],
+      "quests": [
+        "huiji-task-14250"
+      ],
+      "available_after": "huiji-task-14250",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1014000032",
+          "quest_id": "114000032",
+          "reviewed_reference_id": "yakita-1014000032-c6-d0-13",
+          "chapter_field": "displayChapters",
+          "chapter_index": 6,
+          "chapter_sha256": "15aa986c67c3709360ec3286e649ba567d0d46cbc7c06a7b0b306566fd85f700",
+          "detail_sha256": "8799a08e9d5eddc9c7efc94fd2098fbfcd5b14be91dc3f30a425667a523a4d8c",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/1/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/10/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/11/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/2/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/3/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/4/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/5/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/6/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/7/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/8/TidTalk",
+            "PlotHandBook:114000032/Data/13/Flow -> 剧情_3_1_拉海洛主线_上半_1_59_1:/1/TalkItems/9/TidTalk",
+            "PlotHandBook:114000032/Data/14/Flow -> 剧情_3_1_拉海洛主线_上半_1_57_1:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:114000032/Data/14/Flow -> 剧情_3_1_拉海洛主线_上半_1_57_1:/1/TalkItems/1/TidTalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14232-aemeath-asked-hess-about-rover",
+      "title": "漂泊者离开拉海洛后，爱弥斯曾借咨询打听近况",
+      "section": "第三章·幕间 · 日光落处",
+      "text": "漂泊者离开后，爱弥斯几次以心理咨询为由找陆·赫斯问起漂泊者。漂泊者以前刻意没介绍两人认识，是想让她远离陆调查的危险。爱弥斯自己读懂了这层用意，后来也不再来问。陆倒希望她愿意说出自己的烦心事。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1089000000",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "514e0e95be940ed09f6286663522711bd46c810efaba824c92822a619d08873b",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "陆·赫斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "借咨询打听漂泊者",
+        "爱弥斯找校医"
+      ],
+      "quests": [
+        "huiji-task-14232"
+      ],
+      "available_after": "huiji-task-14232",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1089000000",
+          "quest_id": "189000000",
+          "reviewed_reference_id": "yakita-1089000000-c2-d34-43",
+          "chapter_field": "displayChapters",
+          "chapter_index": 2,
+          "chapter_sha256": "d2648605a1517da6e12c7420e5b108fc14f3efaad25cc536c86d513c400cb626",
+          "detail_sha256": "d6875e7fb219a7184066615828ce4bf3847ba4b649233291ce3ec2c7d8bcb5a6",
+          "body_indices": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14232-rover-respects-aemeath-continues-search",
+      "title": "漂泊者理解爱弥斯的选择，也决定继续寻找她",
+      "section": "第三章·幕间 · 日光落处",
+      "text": "把冰原的经过讲给陆·赫斯后，漂泊者说自己理解爱弥斯是为了拉海洛而作出选择。漂泊者尊重她，也认为自己还能尝试把她带回来，决定继续寻找她。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1089000000",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "514e0e95be940ed09f6286663522711bd46c810efaba824c92822a619d08873b",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "漂泊者",
+        "爱弥斯",
+        "陆·赫斯"
+      ],
+      "terms": [
+        "尊重爱弥斯的选择",
+        "继续寻找爱弥斯"
+      ],
+      "quests": [
+        "huiji-task-14232"
+      ],
+      "available_after": "huiji-task-14232",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1089000000",
+          "quest_id": "189000000",
+          "reviewed_reference_id": "yakita-1089000000-c11-d43-47",
+          "chapter_field": "displayChapters",
+          "chapter_index": 11,
+          "chapter_sha256": "12fc99aa1cbc36b42547e63a8754d7f91cd0ea4ac94e84d7a811d88e88a2ff65",
+          "detail_sha256": "d6875e7fb219a7184066615828ce4bf3847ba4b649233291ce3ec2c7d8bcb5a6",
+          "body_indices": [
+            43,
+            44,
+            45,
+            46,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14224-aemeath-song-overcomes-shadow-block",
+      "title": "爱弥斯的歌借学生留下的温柔回忆穿过暗面的封锁",
+      "section": "第三章·第四幕 · 影下不落的黄金",
+      "text": "残星会的残象限制了学院暗面的出入权限，洛瑟菈无法直接进去援助。先前歌友会给学生留下的感受却仍能在暗面落下痕迹。洛瑟菈借飞行雪绒爱弥斯的歌，让漂泊者和西格莉卡有机会穿过封锁。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1068800009",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "7e88b6b5e742a92e561ec09030275145cf169a3e9c5d3ab36ddbafd0948e3588",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "洛瑟菈",
+        "西格莉卡",
+        "漂泊者"
+      ],
+      "terms": [
+        "飞行雪绒的歌穿过暗面",
+        "歌友会的回忆"
+      ],
+      "quests": [
+        "huiji-task-14224"
+      ],
+      "available_after": "huiji-task-14224",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1068800009",
+          "quest_id": "168800009",
+          "reviewed_reference_id": "yakita-1068800009-c59-d4-10",
+          "chapter_field": "displayChapters",
+          "chapter_index": 59,
+          "chapter_sha256": "05ec25ad7bb955eb06d6bce7685881c897e42cfdc4e1eb3e3a5bdbaabfad1ee6",
+          "detail_sha256": "b5b5e19f7522f6cc86458a85444cc3f1a1f6c30b98308cd810d8296f0f71607c",
+          "body_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14235-aemeath-shell-frequency-for-search",
+      "title": "与爱弥斯频率相连的空壳可以帮助搜寻",
+      "section": "第三章·第五幕 · 昨夜群星",
+      "text": "守岸人赞同陆·赫斯的初步方案：驾驶舱里出现的空壳像隧群生物，却和隧门另一侧的爱弥斯有频率上的联系。漂泊者可在启动隧者时带上这具空壳，把这种联系用于寻找爱弥斯。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1021000040",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "e5b214852ac42f013c0be3bdf6481b1d03b1244f9fc730311096ade10febfc1a",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "守岸人",
+        "陆·赫斯",
+        "爱弥斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "爱弥斯空壳频率",
+        "空壳帮助寻找爱弥斯"
+      ],
+      "quests": [
+        "huiji-task-14235"
+      ],
+      "available_after": "huiji-task-14235",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c4-d26-35",
+          "chapter_field": "displayChapters",
+          "chapter_index": 4,
+          "chapter_sha256": "2f18d58ec201d2fb941b70ee315917b133190c355db816a46b5aa385db2b4a65",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c15-d18-21",
+          "chapter_field": "displayChapters",
+          "chapter_index": 15,
+          "chapter_sha256": "72b7d4321144e69c07dee14ffe2452bc1f7fdd8c591979f537ea6d2b8191e6cc",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14235-rover-enters-high-dimensional-voidspace",
+      "title": "漂泊者在门后的混乱时空里追到爱弥斯的频率",
+      "section": "第三章·第五幕 · 昨夜群星",
+      "text": "漂泊者进入隧门后发现，鸣式阿列夫一的内部像爱弥斯此前形容的高维空间，时间和空间失去连续性。他看到一些穿着深空联合与罗伊族服饰的人影，随后听到爱弥斯确认她和隧者撑住了原点的光。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1021000040",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "e5b214852ac42f013c0be3bdf6481b1d03b1244f9fc730311096ade10febfc1a",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "漂泊者",
+        "爱弥斯",
+        "隧者"
+      ],
+      "terms": [
+        "门后时空不连续",
+        "爱弥斯原点的光"
+      ],
+      "quests": [
+        "huiji-task-14235"
+      ],
+      "available_after": "huiji-task-14235",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c24-d0-2",
+          "chapter_field": "displayChapters",
+          "chapter_index": 24,
+          "chapter_sha256": "64f1c0c275fbbd0bc2e81013cb63c12009dd7cc8eda9d5f872483fcbe3a8451e",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            0,
+            1,
+            2
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:121000040/Data/43/Flow -> 剧情_3_3_拉海洛主线_虚质空间_1_1:/2/TalkItems/0/TidTalk",
+            "PlotHandBook:121000040/Data/45/Flow -> 剧情_3_3_拉海洛主线_虚质空间_1_3:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:121000040/Data/45/Flow -> 剧情_3_3_拉海洛主线_虚质空间_1_3:/1/TalkItems/1/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c25-d0-1",
+          "chapter_field": "displayChapters",
+          "chapter_index": 25,
+          "chapter_sha256": "91a737c7dc187f3d8d932d7f8692824fd16243f1a533e32e7d604feee095370e",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            0,
+            1
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:121000040/Data/52/Flow -> 剧情_3_3_拉海洛主线_虚质空间_1_5:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:121000040/Data/52/Flow -> 剧情_3_3_拉海洛主线_虚质空间_1_5:/1/TalkItems/1/TidTalk"
+          ]
+        },
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c26-d0-2",
+          "chapter_field": "displayChapters",
+          "chapter_index": 26,
+          "chapter_sha256": "d1285ed0bb595227ed1968eea0273af72763ff4b9a66af14946019820d269b51",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            0,
+            1,
+            2
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:121000040/Data/54/Flow -> 剧情_3_3_拉海洛主线_虚质空间_1_4:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:121000040/Data/55/Flow -> 剧情_3_3_拉海洛主线_上半新_23_2:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:121000040/Data/55/Flow -> 剧情_3_3_拉海洛主线_上半新_23_2:/3/TalkItems/0/TidTalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14235-rover-asks-aemeath-to-bring-heart",
+      "title": "漂泊者请爱弥斯带来拟制炉芯，选择一起完成拯救",
+      "section": "第三章·第五幕 · 昨夜群星",
+      "text": "在虚质深处，漂泊者把人类为隧者准备的拟制炉芯托付给爱弥斯去带来。他告诉爱弥斯，这次不会再把拯救当成自己必须独自扛下的事。爱弥斯答应把大家的希望带过去，后来炉芯重新唤醒隧者。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1021000040",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "e5b214852ac42f013c0be3bdf6481b1d03b1244f9fc730311096ade10febfc1a",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者",
+        "隧者"
+      ],
+      "terms": [
+        "请爱弥斯带来拟制炉芯",
+        "漂泊者不再独自拯救"
+      ],
+      "quests": [
+        "huiji-task-14235"
+      ],
+      "available_after": "huiji-task-14235",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c73-d41-46",
+          "chapter_field": "displayChapters",
+          "chapter_index": 73,
+          "chapter_sha256": "14f9f2cfd35ef01988752fddd228e16122eba1af6ea2d0f77c5bf78ca317b937",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "independent_scene_corroboration": [
+            {
+              "url": "https://wutheringwaves.fandom.com/zh/wiki/昨夜群星",
+              "revision": "2026-11-19 核对关键词摘要、角色经历或剧情录像目录",
+              "locator": "先行者们 → 回到黯原对话重述坐标、拟制炉芯的来历",
+              "limit": "公开搜索摘要及本地同幕结尾能对应先行者完成测绘和磁带传递。炉芯托付细节以本地剧情场景定位。"
+            }
+          ]
+        },
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c75-d0-5",
+          "chapter_field": "displayChapters",
+          "chapter_index": 75,
+          "chapter_sha256": "64621c55d050ef9ddcc02b129a91786c8b7f6b804be1260d327dbec04bb9b815",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "quest_plot_handbook_paths": [
+            "PlotHandBook:121000040/Data/78/Flow -> 剧情_3_3_拉海洛主线_上半新_6_5:/1/TalkItems/0/TidTalk",
+            "PlotHandBook:121000040/Data/78/Flow -> 剧情_3_3_拉海洛主线_上半新_6_5:/1/TalkItems/1/TidTalk",
+            "PlotHandBook:121000040/Data/78/Flow -> 剧情_3_3_拉海洛主线_上半新_6_5:/1/TalkItems/2/TidTalk",
+            "PlotHandBook:121000040/Data/78/Flow -> 剧情_3_3_拉海洛主线_上半新_6_5:/1/TalkItems/3/TidTalk",
+            "PlotHandBook:121000040/Data/78/Flow -> 剧情_3_3_拉海洛主线_上半新_6_5:/1/TalkItems/4/TidTalk",
+            "PlotHandBook:121000040/Data/80/Flow -> 剧情_3_3_拉海洛主线_上半新_6_6:/1/TalkItems/0/TidTalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14235-aemeath-returns-with-rover-world-saves-hero",
+      "title": "《昨夜群星》结尾，爱弥斯和漂泊者一起回来了",
+      "section": "第三章·第五幕 · 昨夜群星",
+      "text": "爱弥斯和漂泊者一起回到索拉里斯。她解释，被虚质吞下的探索者们在鸣式黑洞中完成了测绘，才让她能把信息刻进磁带。拉海洛的人解出信息、做成拟制炉芯，隧者才能击退鸣式。爱弥斯因此把这趟旅程看成世界帮助英雄回家的故事。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1021000040",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "e5b214852ac42f013c0be3bdf6481b1d03b1244f9fc730311096ade10febfc1a",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者",
+        "绯雪",
+        "隧者"
+      ],
+      "terms": [
+        "爱弥斯回到拉海洛",
+        "世界拯救英雄",
+        "爱弥斯回来了"
+      ],
+      "quests": [
+        "huiji-task-14235"
+      ],
+      "available_after": "huiji-task-14235",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1021000040",
+          "quest_id": "121000040",
+          "reviewed_reference_id": "yakita-1021000040-c76-d0-8",
+          "chapter_field": "displayChapters",
+          "chapter_index": 76,
+          "chapter_sha256": "8f362488883adeb3f562c59707984c75b917e9e8f40615ec632e40a9a2373474",
+          "detail_sha256": "6f323f6930db53afe5c26db7d14c660efdaf090031847cf80d4684245cf86bd2",
+          "body_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14221-aemeath-outlines-a-journey-through-the-rovers-old-stops",
+      "title": "爱弥斯想循漂泊者走过的路线去看黎那汐塔、今州和黑海岸",
+      "section": "《山雨欲来风满楼①》 · 星炬学院告别飞讯",
+      "text": "爱弥斯准备先在学院继续取得学位，之后想沿漂泊者的旧路走一趟。她想去黎那汐塔看双子群岛，去今州看边关，亲眼见一见曾与漂泊者结缘的人和地方。她也想去黑海岸结识守岸人、再和椿打格斗游戏，并借当地对悲鸣的监测寻找可以帮忙的地方。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092000006",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "f4da1f784a31b374204acdb029f21162cc11efbf49d9a22f9c5ed562aec7cfbd",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者",
+        "守岸人",
+        "椿"
+      ],
+      "terms": [
+        "黎那汐塔双子群岛、今州边关、去黑海岸、监测悲鸣"
+      ],
+      "quests": [
+        "huiji-task-14221"
+      ],
+      "available_after": "huiji-task-14221",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092000006",
+          "quest_id": "192000006",
+          "reviewed_reference_id": "yakita-1092000006-c8-d92-99",
+          "chapter_field": "displayChapters",
+          "chapter_index": 8,
+          "chapter_sha256": "e7a3e4592db2834889b9952797c93e6c68955fdcc539b2f1cf9717dac8785e0c",
+          "detail_sha256": "f3752368963eb427f583bdbdb35429e677d2406181a23aeeef57a33add26caf5",
+          "body_indices": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "quest_phone_message_paths": {
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/1/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/2/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/3/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/4/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/5/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/6/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/7/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/8/TidTalk": "192000006_83"
+          }
+        }
+      ]
+    },
+    {
+      "id": "summary-huiji-task-14221-aemeath-wants-to-share-the-rovers-burden-even-on-a-different-route",
+      "title": "爱弥斯想走自己的路，也分担漂泊者守护世界的辛劳",
+      "section": "《山雨欲来风满楼①》 · 星炬学院告别飞讯",
+      "text": "爱弥斯说这是她自己想走的路。即使不能时刻同行，只要彼此在索拉里斯做着相似的事，她也会高兴。她希望自己多分担一些守护世界的工作，让漂泊者少独自承担一些，并约好继续用飞讯联络。",
+      "source_url": "https://mc.yakitahome.com/api/story-archive/detail/1092000006",
+      "source_revision": "unknown",
+      "source_task_kind": "潮汐任务",
+      "summary_review_sha256": "f4da1f784a31b374204acdb029f21162cc11efbf49d9a22f9c5ed562aec7cfbd",
+      "categories": [
+        "人物经历",
+        "剧情梗概"
+      ],
+      "characters": [
+        "爱弥斯",
+        "漂泊者"
+      ],
+      "terms": [
+        "各走各的路、守护世界、给漂泊者分担、飞讯联络"
+      ],
+      "quests": [
+        "huiji-task-14221"
+      ],
+      "available_after": "huiji-task-14221",
+      "required_tasks": [],
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_method": "ai_assisted",
+      "source_evidence": [
+        {
+          "story_id": "1092000006",
+          "quest_id": "192000006",
+          "reviewed_reference_id": "yakita-1092000006-c8-d101-110",
+          "chapter_field": "displayChapters",
+          "chapter_index": 8,
+          "chapter_sha256": "e7a3e4592db2834889b9952797c93e6c68955fdcc539b2f1cf9717dac8785e0c",
+          "detail_sha256": "f3752368963eb427f583bdbdb35429e677d2406181a23aeeef57a33add26caf5",
+          "body_indices": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "quest_phone_message_paths": {
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/10/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/11/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/12/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/13/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/14/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/15/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/16/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/17/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/18/TidTalk": "192000006_83",
+            "PhoneMsgByQuestNode:/Data/Slots/0/Node/Children/4/FinishActions/5/Params/InteractType/PhoneRecordActionConfig/PhoneMessageId -> PhoneMsg/35004/FlowParam -> 剧情_3_5_拉海洛今州_49_5:/1/TalkItems/19/TidTalk": "192000006_83"
+          }
+        }
+      ]
+    }
+  ]
+}

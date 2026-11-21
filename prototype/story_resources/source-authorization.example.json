@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "source": "huiji-wuwa",
+  "authorization_reference": "取得授权后填写可核验的许可文件或站方回复编号；此示例不构成授权",
+  "granted_by": "",
+  "allowed_uses": [],
+  "categories": ["分类:剧情梗概", "分类:世界观"],
+  "seed_pages": [],
+  "page_prefixes": ["档案回顾/"],
+  "request_interval_seconds": 2
+}

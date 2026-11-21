@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "pack_id": "rewinding-raindrops-v1",
+  "title": "欲知天将雨：人物、事件与设定试点",
+  "version": "2026-11-12.3",
+  "coverage": "任务事件与设定梗概；不是逐句字幕库，不收录完整机关解法或后续章剧情。",
+  "sources": {
+    "bwiki": {
+      "url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "revision": "11659",
+      "access": "http_html_200",
+      "section": "任务回顾/欲知天将雨"
+    },
+    "quest": {
+      "url": "https://wuwa.huijiwiki.com/wiki/潮汐任务/欲知天将雨",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "基本信息"
+    },
+    "chixia": {
+      "url": "https://wuwa.huijiwiki.com/wiki/炽霞/经历",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "第一章·第五幕 欲知天将雨"
+    },
+    "chun": {
+      "url": "https://wuwa.huijiwiki.com/wiki/椿/经历",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "第一章·第五幕 欲知天将雨"
+    },
+    "jiting": {
+      "url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "怨鸟泽遗址"
+    },
+    "shores": {
+      "url": "https://wuwa.huijiwiki.com/wiki/黑海岸",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "简介（仅限初期可知职能）"
+    },
+    "world": {
+      "url": "https://wuwa.huijiwiki.com/wiki/今州",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "基本资料"
+    },
+    "verina": {
+      "url": "https://wuwa.huijiwiki.com/wiki/维里奈",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "简介"
+    },
+    "history": {
+      "url": "https://wuwa.huijiwiki.com/wiki/考据/瑝珑时间线",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "三年前：弯刀之役"
+    }
+  },
+  "materials": [
+    {
+      "id": "rain-quest",
+      "title": "任务目标：寻找黑海岸",
+      "section": "基本信息",
+      "text": "今汐的提示将调查引向黑海岸。该任务前接庭际刀刃鸣，后接千里卷戎旌。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/潮汐任务/欲知天将雨",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概"
+      ],
+      "characters": [
+        "漂泊者",
+        "今汐"
+      ],
+      "terms": [
+        "黑海岸",
+        "任务目标",
+        "前置",
+        "后续"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 1
+    },
+    {
+      "id": "rain-history",
+      "title": "弯刀之役：转述而非亲历",
+      "section": "任务回顾/欲知天将雨",
+      "text": "秧秧转述说书人眼中的弯刀之役，评价不等于战役全貌。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "秧秧",
+        "忌炎",
+        "哥舒临"
+      ],
+      "terms": [
+        "弯刀之役",
+        "历史",
+        "说书人",
+        "撤退",
+        "军令"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 2
+    },
+    {
+      "id": "rain-flower",
+      "title": "黑花的仿制与引人注意",
+      "section": "第一章·第五幕 欲知天将雨",
+      "text": "为追查黑花，众人向维里奈求助。她判断黑花几乎不见于自然界，并以共鸣能力仿制；炽霞希望借佩花接触相关成员。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/炽霞/经历",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "维里奈",
+        "炽霞",
+        "秧秧"
+      ],
+      "terms": [
+        "黑花",
+        "复制",
+        "仿制",
+        "佩戴",
+        "线索"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 3
+    },
+    {
+      "id": "rain-street",
+      "title": "炽霞盘查秋水",
+      "section": "第一章·第五幕 欲知天将雨",
+      "text": "炽霞和秧秧戴花进城查访。发现秋水向老人和孩子打听消息，炽霞以巡尉身份查问他的经营许可。安可认出秋水后，两人离开。秋水随后向漂泊者自称是一名情报商人。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/炽霞/经历",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "炽霞",
+        "秧秧",
+        "秋水",
+        "安可"
+      ],
+      "terms": [
+        "盘查",
+        "许可",
+        "逃跑",
+        "商业街",
+        "打听"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 4
+    },
+    {
+      "id": "rain-petals",
+      "title": "花瓣与跟踪者",
+      "section": "第一章·第五幕 欲知天将雨",
+      "text": "维里奈造花之后，秧秧发现额外花瓣及被扰动的气流，判断有人尾随；漂泊者设法引出对方。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/椿/经历",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "秧秧",
+        "漂泊者",
+        "椿",
+        "维里奈"
+      ],
+      "terms": [
+        "花瓣",
+        "跟踪",
+        "尾随",
+        "流息",
+        "引出"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 5
+    },
+    {
+      "id": "rain-chun",
+      "title": "椿承认观察任务",
+      "section": "第一章·第五幕 欲知天将雨",
+      "text": "椿自称黑海岸执花，承认受命观察漂泊者，并说黑花代表职责。她对漂泊者有特别兴趣，这不等于其个人态度代表整个组织。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/椿/经历",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "椿",
+        "漂泊者"
+      ],
+      "terms": [
+        "观察",
+        "跟踪",
+        "执花",
+        "黑花",
+        "职责",
+        "兴趣"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 6
+    },
+    {
+      "id": "rain-deal",
+      "title": "秋水的情报交易",
+      "section": "任务回顾/欲知天将雨",
+      "text": "秋水请漂泊者去稷廷遗址协助回收信标，并承诺完成后提供身世情报。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "秋水",
+        "安可",
+        "漂泊者"
+      ],
+      "terms": [
+        "交易",
+        "报酬",
+        "信任",
+        "身世",
+        "情报",
+        "回收",
+        "信标"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 7,
+      "review_note": "真实回复复核后明确交易行动者与报酬方向，避免简写造成关系颠倒。"
+    },
+    {
+      "id": "rain-beacon",
+      "title": "调查稷廷与受损信标",
+      "section": "任务回顾/欲知天将雨",
+      "text": "稷廷成员失踪后，那里的一些数据信标受损。黑海岸后来发现监测系统出现异常，怀疑与受损信标有关，于是派秋水和安可到稷廷调查并回收信标。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "组织"
+      ],
+      "characters": [
+        "秋水",
+        "安可"
+      ],
+      "terms": [
+        "稷廷",
+        "信标",
+        "损坏",
+        "监测",
+        "调查",
+        "失踪",
+        "怨鸟泽"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 8
+    },
+    {
+      "id": "rain-rain",
+      "title": "溯洄雨为何能出现旧日影像",
+      "section": "怨鸟泽遗址",
+      "text": "溯洄雨涉及来自天空海的高密度回音能量，其中记录过往事件，接触者可能看到旧日影像。影像重现不能直接等同于改变历史。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "世界观"
+      ],
+      "characters": [
+        "秋水"
+      ],
+      "terms": [
+        "溯洄雨",
+        "天空海",
+        "回音",
+        "过去",
+        "影像",
+        "幻影",
+        "雨"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 9
+    },
+    {
+      "id": "rain-research",
+      "title": "稷廷的人工降雨研究",
+      "section": "怨鸟泽遗址",
+      "text": "怨鸟泽遗址的研究涉及人工复现溯洄雨，实验室曾受残星会会监资助；不能将这一群体的行为等同于整个稷廷组织。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "组织"
+      ],
+      "characters": [
+        "秋水"
+      ],
+      "terms": [
+        "稷廷",
+        "人工溯洄雨",
+        "实验",
+        "资助",
+        "残星会"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 10
+    },
+    {
+      "id": "rain-motive",
+      "title": "秋水对研究动机的推测",
+      "section": "怨鸟泽遗址",
+      "text": "秋水将部分研究者的追求理解为重温过往或重见思念之人。这是人物提出的解释，不足以确认所有研究者的内心。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "秋水"
+      ],
+      "terms": [
+        "稷廷",
+        "研究",
+        "动机",
+        "思念",
+        "执念",
+        "重逢",
+        "重见",
+        "遗憾"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "inference",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 11
+    },
+    {
+      "id": "rain-funding",
+      "title": "研究员留下的资助线索",
+      "section": "任务回顾/欲知天将雨",
+      "text": "研究员影像透露实验获残星会资助，试图复现神迹。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概"
+      ],
+      "characters": [
+        "研究员"
+      ],
+      "terms": [
+        "残星会",
+        "资助",
+        "实验",
+        "神迹",
+        "影像"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 12
+    },
+    {
+      "id": "rain-monster",
+      "title": "仿制实验与成员失踪",
+      "section": "任务回顾/欲知天将雨",
+      "text": "研究把仿制品喂成吞噬怪物；秋水据此解释稷廷人的失踪。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概"
+      ],
+      "characters": [
+        "秋水",
+        "研究员"
+      ],
+      "terms": [
+        "仿制品",
+        "怪物",
+        "饥饿",
+        "吞噬",
+        "失踪",
+        "疯狂",
+        "偏执"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 13
+    },
+    {
+      "id": "rain-awakening",
+      "title": "秋水透露此前苏醒地点",
+      "section": "任务回顾/欲知天将雨",
+      "text": "秋水说漂泊者曾在黑海岸苏醒，并说明自己先前送出的黑花可以作为前往黑海岸的凭据。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概",
+        "人物经历"
+      ],
+      "characters": [
+        "秋水",
+        "漂泊者"
+      ],
+      "terms": [
+        "苏醒",
+        "身世",
+        "黑海岸",
+        "黑花",
+        "以前"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 14
+    },
+    {
+      "id": "rain-ending",
+      "title": "离开实验室后的警讯",
+      "section": "任务回顾/欲知天将雨",
+      "text": "出实验室时真正的溯洄雨降临，秧秧通讯报告今州遇袭。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "剧情梗概"
+      ],
+      "characters": [
+        "秧秧",
+        "秋水",
+        "安可"
+      ],
+      "terms": [
+        "实验室",
+        "溯洄雨",
+        "大雨",
+        "通讯",
+        "残象潮",
+        "今州",
+        "结尾"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 15
+    },
+    {
+      "id": "rain-shores",
+      "title": "黑海岸的初期职能",
+      "section": "简介（仅限初期可知职能）",
+      "text": "黑海岸从事悲鸣的观测、研究与预警，与多国合作。黑花是其标志。本片段不包含组织领导者、后期经历或系统深层信息。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/黑海岸",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "世界观",
+        "组织"
+      ],
+      "characters": [
+        "秋水",
+        "安可",
+        "椿"
+      ],
+      "terms": [
+        "黑海岸",
+        "悲鸣",
+        "观测",
+        "研究",
+        "预警",
+        "合作",
+        "黑花"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 16
+    },
+    {
+      "id": "rain-jinzhou",
+      "title": "今州的边境处境",
+      "section": "基本资料",
+      "text": "今州位于瑝珑北部，是抵御残象威胁的边塞重城，行政中心为边庭。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/今州",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "世界观",
+        "地区"
+      ],
+      "characters": [
+        "今汐"
+      ],
+      "terms": [
+        "今州",
+        "瑝珑",
+        "边境",
+        "残象",
+        "边庭",
+        "城市"
+      ],
+      "quests": [
+        "chapter1-act4"
+      ],
+      "available_after": "chapter1-act4",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 17
+    },
+    {
+      "id": "rain-verina",
+      "title": "维里奈与植物",
+      "section": "简介",
+      "text": "维里奈能聆听植物，以共鸣能力促进植物生长。不能仅凭植物能力推断她知道每一个人的意图。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/维里奈",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "世界观",
+        "人物经历"
+      ],
+      "characters": [
+        "维里奈"
+      ],
+      "terms": [
+        "植物",
+        "共鸣能力",
+        "花",
+        "生长",
+        "聆听"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "第一章第五幕及其解释背景",
+      "kind": "summary",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 18
+    },
+    {
+      "id": "rain-timeline",
+      "title": "弯刀之役的时间定位",
+      "section": "弯刀之役（仅相对先后）",
+      "text": "弯刀之役早于当前调查；本条只保留事件的相对先后。具体年份尚未核实在第五幕是否已经揭晓，因此不作为当前可用事实。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/考据/瑝珑时间线",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "checked_at": "2026-11-12",
+      "categories": [
+        "时间线"
+      ],
+      "characters": [
+        "忌炎",
+        "哥舒临"
+      ],
+      "terms": [
+        "弯刀之役",
+        "先后",
+        "年代",
+        "历史"
+      ],
+      "quests": [
+        "chapter1-act5"
+      ],
+      "available_after": "chapter1-act5",
+      "event_time": "早于当前调查；具体年份未启用",
+      "kind": "analysis",
+      "perspective": "reported",
+      "reviewed": true,
+      "review_basis": "逐段核对已读取正文或公开索引；社区资料梗概，不是官方认证。",
+      "order": 19,
+      "review_note": "任务正文未找到精确年代的揭晓依据，移除时间线中的具体年数，保留来源与缺口。"
+    }
+  ]
+}

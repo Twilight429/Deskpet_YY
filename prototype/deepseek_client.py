@@ -10,7 +10,9 @@ import urllib.request
 API_ORIGIN="https://api.deepseek.com"
 
 
-class DeepSeekError(RuntimeError):pass
+from llm_client import LLMError
+
+DeepSeekError = LLMError
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):

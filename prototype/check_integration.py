@@ -10,6 +10,7 @@ import time
 
 from connection_settings import ConnectionSettings
 from deepseek_client import DeepSeekClient
+from llm_client import create_chat_model
 from plain_dialogue import ChatSession, prepare, commit
 from speech_bridge import SpeechBridge
 
@@ -38,12 +39,12 @@ def main():
     turn=prepare(session,"她是个好女孩。请自然回应，只说一句简短中文，不超过二十个字。")
     settings=ConnectionSettings(ROOT/"data"/"connections.json")
     if args.live:
-        key=settings.api_key()
-        if not key:
+        if settings.values.get("provider")!="compatible" and not settings.api_key():
             print("Live check skipped: no saved or environment credential available. No request sent.",flush=True)
             return 2
-        client=DeepSeekClient(key,settings.values["model"])
-        mode="live_deepseek"
+        persona=ConnectionSettings(ROOT/"data"/"persona-connection.json",persona=True)
+        client=create_chat_model(settings,persona)
+        mode="live_"+settings.values.get("provider","deepseek")
     else:
         client=DeepSeekClient("mock-not-a-real-credential",opener=MockOpener())
         mode="mock_api_contract_not_live"

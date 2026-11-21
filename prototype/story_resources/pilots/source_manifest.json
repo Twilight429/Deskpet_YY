@@ -1,0 +1,300 @@
+{
+  "checked_at": "2026-11-12",
+  "pack_version": "2026-11-12.3",
+  "normal_access_checks": [
+    {
+      "source": "灰机鸣潮站",
+      "method": "GET /api.php?action=query&prop=revisions&rvprop=ids|timestamp&titles=潮汐任务/欲知天将雨&format=json",
+      "http_status": 403,
+      "result": "stopped_no_retry_no_bypass",
+      "revision": "unknown"
+    },
+    {
+      "source": "鸣潮 BWIKI 备用任务正文",
+      "url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "http_status": 200,
+      "revision": "11659",
+      "private_snapshot": "prototype/data/source_checks/bwiki_pilot.html",
+      "sha256": "d3d36cc420fe9d5464584dcfb90bf5962c15003efa1421c5babbb4de82d9baa6",
+      "result": "readable_normal_https"
+    }
+  ],
+  "sources": {
+    "bwiki": {
+      "url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "revision": "11659",
+      "access": "http_html_200",
+      "section": "任务回顾/欲知天将雨"
+    },
+    "quest": {
+      "url": "https://wuwa.huijiwiki.com/wiki/潮汐任务/欲知天将雨",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "基本信息"
+    },
+    "chixia": {
+      "url": "https://wuwa.huijiwiki.com/wiki/炽霞/经历",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "第一章·第五幕 欲知天将雨"
+    },
+    "chun": {
+      "url": "https://wuwa.huijiwiki.com/wiki/椿/经历",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "第一章·第五幕 欲知天将雨"
+    },
+    "jiting": {
+      "url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "怨鸟泽遗址"
+    },
+    "shores": {
+      "url": "https://wuwa.huijiwiki.com/wiki/黑海岸",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "简介（仅限初期可知职能）"
+    },
+    "world": {
+      "url": "https://wuwa.huijiwiki.com/wiki/今州",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "基本资料"
+    },
+    "verina": {
+      "url": "https://wuwa.huijiwiki.com/wiki/维里奈",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "简介"
+    },
+    "history": {
+      "url": "https://wuwa.huijiwiki.com/wiki/考据/瑝珑时间线",
+      "revision": "unknown",
+      "access": "public_search_index",
+      "section": "三年前：弯刀之役"
+    }
+  },
+  "coverage": [
+    {
+      "id": "rain-quest",
+      "title": "任务目标：寻找黑海岸",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/潮汐任务/欲知天将雨",
+      "section": "基本信息",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-history",
+      "title": "弯刀之役：转述而非亲历",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "section": "任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-flower",
+      "title": "黑花的仿制与引人注意",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/炽霞/经历",
+      "section": "第一章·第五幕 欲知天将雨",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-street",
+      "title": "炽霞盘查秋水",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/炽霞/经历",
+      "section": "第一章·第五幕 欲知天将雨",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-petals",
+      "title": "花瓣与跟踪者",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/椿/经历",
+      "section": "第一章·第五幕 欲知天将雨",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-chun",
+      "title": "椿承认观察任务",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/椿/经历",
+      "section": "第一章·第五幕 欲知天将雨",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-deal",
+      "title": "秋水的情报交易",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "section": "任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-beacon",
+      "title": "调查稷廷与受损信标",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "section": "任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-rain",
+      "title": "溯洄雨为何能出现旧日影像",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "section": "怨鸟泽遗址",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-research",
+      "title": "稷廷的人工降雨研究",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "section": "怨鸟泽遗址",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-motive",
+      "title": "秋水对研究动机的推测",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/稷廷",
+      "section": "怨鸟泽遗址",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "inference",
+      "reviewed": true
+    },
+    {
+      "id": "rain-funding",
+      "title": "研究员留下的资助线索",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "section": "任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-monster",
+      "title": "仿制实验与成员失踪",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "section": "任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-awakening",
+      "title": "秋水透露此前苏醒地点",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "section": "任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-ending",
+      "title": "离开实验室后的警讯",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨",
+      "section": "任务回顾/欲知天将雨",
+      "source_revision": "11659",
+      "source_access": "http_html_200",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-shores",
+      "title": "黑海岸的初期职能",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/黑海岸",
+      "section": "简介（仅限初期可知职能）",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-jinzhou",
+      "title": "今州的边境处境",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/今州",
+      "section": "基本资料",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act4",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-verina",
+      "title": "维里奈与植物",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/维里奈",
+      "section": "简介",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "summary",
+      "reviewed": true
+    },
+    {
+      "id": "rain-timeline",
+      "title": "弯刀之役的时间定位",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/考据/瑝珑时间线",
+      "section": "弯刀之役（仅相对先后）",
+      "source_revision": "unknown",
+      "source_access": "public_search_index",
+      "available_after": "chapter1-act5",
+      "kind": "analysis",
+      "reviewed": true
+    }
+  ],
+  "gaps": [
+    "未取得灰机正常 API 正文与真实修订号；公共索引可能滞后。",
+    "人物经历与设定片段不是完整逐句台词库，暂不承担 OCR 逐句定位。",
+    "不含所有机关解法、密码及全部对话选项。",
+    "说书人的战役叙事只保留转述边界；不把后续揭示的历史细节回填到第五幕。",
+    "未确认的幻影身份与更晚章节揭晓内容不入库。",
+    "弯刀之役的具体年代在第五幕是否已揭晓未确认，当前只使用相对先后，不注入具体年数。"
+  ],
+  "collection_note": "只发布少量自行归纳梗概与来源清单，原始网页快照留在已忽略的本地 data 目录。",
+  "pack_sha256": "d38e72c8a61800e5fabcc8391e7a6843cfbece58556659ae9c49ae61833881c5",
+  "cases_sha256": "5bd347d0871ba459de8c59512e3a2f0d13651df002f55116391d5ed125c4f8ca"
+}

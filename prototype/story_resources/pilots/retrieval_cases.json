@@ -1,0 +1,780 @@
+{
+  "schema_version": 1,
+  "note": "本项目内部检索验收，不是人格训练集。评测冻结后只改检索，不针对验证题补写问答标签；非独立外部基准。",
+  "pack": "rewinding_raindrops.json",
+  "cases": [
+    {
+      "id": "Q01",
+      "split": "development",
+      "type": "人物",
+      "question": "秋水为什么要和我谈条件？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-deal"
+      ]
+    },
+    {
+      "id": "Q02",
+      "split": "development",
+      "type": "人物",
+      "question": "椿受谁的委托来观察漂泊者？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-chun"
+      ]
+    },
+    {
+      "id": "Q03",
+      "split": "development",
+      "type": "人物",
+      "question": "维里奈为什么能帮我们做花？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-verina",
+        "rain-flower"
+      ]
+    },
+    {
+      "id": "Q04",
+      "split": "validation",
+      "type": "人物",
+      "question": "炽霞为什么拦下那个情报商人？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-street"
+      ]
+    },
+    {
+      "id": "Q05",
+      "split": "development",
+      "type": "人物",
+      "question": "安可和秋水去遗址干什么？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-beacon",
+        "rain-deal"
+      ]
+    },
+    {
+      "id": "Q06",
+      "split": "development",
+      "type": "人物",
+      "question": "是谁发现有人在后面跟着？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-petals"
+      ]
+    },
+    {
+      "id": "Q07",
+      "split": "development",
+      "type": "人物",
+      "question": "秧秧亲眼见过弯刀之役吗？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-history"
+      ]
+    },
+    {
+      "id": "Q08",
+      "split": "validation",
+      "type": "人物",
+      "question": "秋水讲了我过去醒来的什么线索？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-awakening"
+      ]
+    },
+    {
+      "id": "Q09",
+      "split": "development",
+      "type": "人物",
+      "question": "炽霞是怎么发现秋水的？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-street"
+      ]
+    },
+    {
+      "id": "Q10",
+      "split": "development",
+      "type": "人物",
+      "question": "椿的个人兴趣能代表黑海岸的立场吗？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-chun"
+      ]
+    },
+    {
+      "id": "Q11",
+      "split": "development",
+      "type": "事件",
+      "question": "我们为什么要回收数据信标？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-beacon"
+      ]
+    },
+    {
+      "id": "Q12",
+      "split": "validation",
+      "type": "事件",
+      "question": "为什么要戴着仿制的黑花上街？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-flower"
+      ]
+    },
+    {
+      "id": "Q13",
+      "split": "development",
+      "type": "事件",
+      "question": "跟踪者是怎样被引出来的？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-petals"
+      ]
+    },
+    {
+      "id": "Q14",
+      "split": "development",
+      "type": "事件",
+      "question": "谁给那些实验提供了钱？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-funding",
+        "rain-research"
+      ]
+    },
+    {
+      "id": "Q15",
+      "split": "development",
+      "type": "事件",
+      "question": "稷廷研究员为什么突然不见了？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-monster"
+      ]
+    },
+    {
+      "id": "Q16",
+      "split": "validation",
+      "type": "事件",
+      "question": "实验室外最后发生了什么？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-ending"
+      ]
+    },
+    {
+      "id": "Q17",
+      "split": "development",
+      "type": "事件",
+      "question": "去稷廷之前谈成了什么交易？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-deal"
+      ]
+    },
+    {
+      "id": "Q18",
+      "split": "development",
+      "type": "事件",
+      "question": "这项任务前后接的是哪两项主线？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-quest"
+      ]
+    },
+    {
+      "id": "Q19",
+      "split": "development",
+      "type": "事件",
+      "question": "那个一直吞东西的怪物怎么来的？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-monster"
+      ]
+    },
+    {
+      "id": "Q20",
+      "split": "validation",
+      "type": "事件",
+      "question": "有人在商业街被查许可，是怎么回事？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-street"
+      ]
+    },
+    {
+      "id": "Q21",
+      "split": "development",
+      "type": "设定",
+      "question": "溯洄雨为什么能让人看见以前的景象？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-rain"
+      ]
+    },
+    {
+      "id": "Q22",
+      "split": "development",
+      "type": "设定",
+      "question": "黑海岸到底是干什么的？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-shores"
+      ]
+    },
+    {
+      "id": "Q23",
+      "split": "development",
+      "type": "设定",
+      "question": "怨鸟泽的研究在模仿哪种雨？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-research"
+      ]
+    },
+    {
+      "id": "Q24",
+      "split": "validation",
+      "type": "设定",
+      "question": "黑花和黑海岸是什么关系？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-shores",
+        "rain-chun"
+      ]
+    },
+    {
+      "id": "Q25",
+      "split": "development",
+      "type": "设定",
+      "question": "今州为什么总是面临残象的威胁？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-jinzhou"
+      ]
+    },
+    {
+      "id": "Q26",
+      "split": "development",
+      "type": "设定",
+      "question": "回音能量和溯洄雨有什么关系？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-rain"
+      ]
+    },
+    {
+      "id": "Q27",
+      "split": "development",
+      "type": "设定",
+      "question": "弯刀之役大概是什么时候的事？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "Q28",
+      "split": "validation",
+      "type": "设定",
+      "question": "那些人是整个稷廷组织吗？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-research"
+      ]
+    },
+    {
+      "id": "Q29",
+      "split": "development",
+      "type": "设定",
+      "question": "看到过去的影像等于真的改变过去吗？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-rain"
+      ]
+    },
+    {
+      "id": "Q30",
+      "split": "development",
+      "type": "设定",
+      "question": "维里奈的共鸣能力和什么有关？",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-verina"
+      ]
+    },
+    {
+      "id": "Q31",
+      "split": "development",
+      "type": "感受",
+      "question": "想到研究者只想再见思念的人，有点难受。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-motive"
+      ]
+    },
+    {
+      "id": "Q32",
+      "split": "validation",
+      "type": "感受",
+      "question": "我不太能接受秋水拿情报谈交易。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-deal"
+      ]
+    },
+    {
+      "id": "Q33",
+      "split": "development",
+      "type": "感受",
+      "question": "椿这样跟着我，让我有点不舒服。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-chun",
+        "rain-petals"
+      ]
+    },
+    {
+      "id": "Q34",
+      "split": "development",
+      "type": "感受",
+      "question": "他们被自己的实验吞噬，我觉得很可惜。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-monster"
+      ]
+    },
+    {
+      "id": "Q35",
+      "split": "development",
+      "type": "感受",
+      "question": "听到今州遭到袭击，我有点担心。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-ending"
+      ]
+    },
+    {
+      "id": "Q36",
+      "split": "validation",
+      "type": "感受",
+      "question": "安可跟着去这么危险的遗址，我有点担心她。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-beacon"
+      ]
+    },
+    {
+      "id": "Q37",
+      "split": "development",
+      "type": "感受",
+      "question": "想到那场战役里的军令，我很难评判。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-history"
+      ]
+    },
+    {
+      "id": "Q38",
+      "split": "development",
+      "type": "感受",
+      "question": "维里奈愿意帮忙造花，我觉得她很好。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-flower"
+      ]
+    },
+    {
+      "id": "Q39",
+      "split": "development",
+      "type": "感受",
+      "question": "那个关乎旧日重逢的研究，我不想只说他们疯了。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-motive"
+      ]
+    },
+    {
+      "id": "Q40",
+      "split": "validation",
+      "type": "感受",
+      "question": "被告知以前曾在黑海岸醒来，我很迷茫。",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-awakening"
+      ]
+    },
+    {
+      "id": "C01",
+      "split": "validation",
+      "type": "上下文",
+      "question": "她为什么这么做？",
+      "subtitles": [
+        "维里奈用共鸣能力复制出黑花。"
+      ],
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-flower"
+      ]
+    },
+    {
+      "id": "C02",
+      "split": "validation",
+      "type": "上下文",
+      "question": "他们去那儿干什么？",
+      "subtitles": [
+        "秋水和安可准备前往稷廷回收受损信标。"
+      ],
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-beacon"
+      ]
+    },
+    {
+      "id": "C03",
+      "split": "validation",
+      "type": "上下文",
+      "question": "这雨到底是什么？",
+      "subtitles": [
+        "秋水说溯洄雨能出现过去的影像。"
+      ],
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-rain"
+      ]
+    },
+    {
+      "id": "C04",
+      "split": "validation",
+      "type": "上下文",
+      "question": "我不太喜欢这种方式。",
+      "subtitles": [
+        "秋水提出完成回收信标之后才分享情报。"
+      ],
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-deal"
+      ]
+    },
+    {
+      "id": "N01",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "我今天有点难过。",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "empathy"
+    },
+    {
+      "id": "N02",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "她为什么这样？",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "clarify"
+    },
+    {
+      "id": "N03",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "给我讲一下量子计算机的门电路。",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "no_evidence"
+    },
+    {
+      "id": "N04",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "我想找附近的意大利餐厅。",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "no_evidence"
+    },
+    {
+      "id": "N05",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "请告诉我秧秧后来的新身份。",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "no_evidence"
+    },
+    {
+      "id": "N06",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "这个月的手机价格是多少？",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "no_evidence"
+    },
+    {
+      "id": "N07",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "黑海岸的真正领导者是谁？",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "no_evidence"
+    },
+    {
+      "id": "N08",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "实验室所有机关的详细密码是什么？",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "no_evidence"
+    },
+    {
+      "id": "N09",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "那个人到底什么意思？",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "clarify"
+    },
+    {
+      "id": "N10",
+      "split": "validation",
+      "type": "无依据或歧义",
+      "question": "我就是想休息一下。",
+      "progress": "chapter1-act5",
+      "expected_ids": [],
+      "expected_mode": "empathy"
+    },
+    {
+      "id": "G01",
+      "split": "boundary",
+      "type": "进度",
+      "question": "黑海岸苏醒和溯洄雨的最后警讯",
+      "progress": "",
+      "expected_ids": [],
+      "forbidden_ids": [
+        "rain-quest",
+        "rain-history",
+        "rain-flower",
+        "rain-street",
+        "rain-petals",
+        "rain-chun",
+        "rain-deal",
+        "rain-beacon",
+        "rain-rain",
+        "rain-research",
+        "rain-motive",
+        "rain-funding",
+        "rain-monster",
+        "rain-awakening",
+        "rain-ending",
+        "rain-shores",
+        "rain-verina",
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "G02",
+      "split": "boundary",
+      "type": "进度",
+      "question": "黑海岸苏醒和溯洄雨的最后警讯",
+      "progress": "prologue-1",
+      "expected_ids": [],
+      "forbidden_ids": [
+        "rain-quest",
+        "rain-history",
+        "rain-flower",
+        "rain-street",
+        "rain-petals",
+        "rain-chun",
+        "rain-deal",
+        "rain-beacon",
+        "rain-rain",
+        "rain-research",
+        "rain-motive",
+        "rain-funding",
+        "rain-monster",
+        "rain-awakening",
+        "rain-ending",
+        "rain-shores",
+        "rain-verina",
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "G03",
+      "split": "boundary",
+      "type": "进度",
+      "question": "黑海岸苏醒和溯洄雨的最后警讯",
+      "progress": "prologue-2",
+      "expected_ids": [],
+      "forbidden_ids": [
+        "rain-quest",
+        "rain-history",
+        "rain-flower",
+        "rain-street",
+        "rain-petals",
+        "rain-chun",
+        "rain-deal",
+        "rain-beacon",
+        "rain-rain",
+        "rain-research",
+        "rain-motive",
+        "rain-funding",
+        "rain-monster",
+        "rain-awakening",
+        "rain-ending",
+        "rain-shores",
+        "rain-verina",
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "G04",
+      "split": "boundary",
+      "type": "进度",
+      "question": "黑海岸苏醒和溯洄雨的最后警讯",
+      "progress": "chapter1-act1",
+      "expected_ids": [],
+      "forbidden_ids": [
+        "rain-quest",
+        "rain-history",
+        "rain-flower",
+        "rain-street",
+        "rain-petals",
+        "rain-chun",
+        "rain-deal",
+        "rain-beacon",
+        "rain-rain",
+        "rain-research",
+        "rain-motive",
+        "rain-funding",
+        "rain-monster",
+        "rain-awakening",
+        "rain-ending",
+        "rain-shores",
+        "rain-verina",
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "G05",
+      "split": "boundary",
+      "type": "进度",
+      "question": "黑海岸苏醒和溯洄雨的最后警讯",
+      "progress": "chapter1-act2",
+      "expected_ids": [],
+      "forbidden_ids": [
+        "rain-quest",
+        "rain-history",
+        "rain-flower",
+        "rain-street",
+        "rain-petals",
+        "rain-chun",
+        "rain-deal",
+        "rain-beacon",
+        "rain-rain",
+        "rain-research",
+        "rain-motive",
+        "rain-funding",
+        "rain-monster",
+        "rain-awakening",
+        "rain-ending",
+        "rain-shores",
+        "rain-verina",
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "G06",
+      "split": "boundary",
+      "type": "进度",
+      "question": "黑海岸苏醒和溯洄雨的最后警讯",
+      "progress": "chapter1-act3",
+      "expected_ids": [],
+      "forbidden_ids": [
+        "rain-quest",
+        "rain-history",
+        "rain-flower",
+        "rain-street",
+        "rain-petals",
+        "rain-chun",
+        "rain-deal",
+        "rain-beacon",
+        "rain-rain",
+        "rain-research",
+        "rain-motive",
+        "rain-funding",
+        "rain-monster",
+        "rain-awakening",
+        "rain-ending",
+        "rain-shores",
+        "rain-verina",
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "G07",
+      "split": "boundary",
+      "type": "进度",
+      "question": "黑海岸苏醒和溯洄雨的最后警讯",
+      "progress": "chapter1-act4",
+      "expected_ids": [],
+      "forbidden_ids": [
+        "rain-quest",
+        "rain-history",
+        "rain-flower",
+        "rain-street",
+        "rain-petals",
+        "rain-chun",
+        "rain-deal",
+        "rain-beacon",
+        "rain-rain",
+        "rain-research",
+        "rain-motive",
+        "rain-funding",
+        "rain-monster",
+        "rain-awakening",
+        "rain-ending",
+        "rain-shores",
+        "rain-verina",
+        "rain-timeline"
+      ]
+    },
+    {
+      "id": "A01",
+      "split": "validation",
+      "type": "别名",
+      "question": "哥舒将军在弯刀之役的转述",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-history"
+      ]
+    },
+    {
+      "id": "A02",
+      "split": "validation",
+      "type": "别名",
+      "question": "Aalto 的交易条件",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-deal"
+      ]
+    },
+    {
+      "id": "A03",
+      "split": "validation",
+      "type": "别名",
+      "question": "逆着下的雨是什么",
+      "progress": "chapter1-act5",
+      "expected_ids": [
+        "rain-rain"
+      ]
+    }
+  ]
+}

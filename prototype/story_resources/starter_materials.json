@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "note": "小规模检索种子，依据社区页面归纳而非逐字台词库。可在素材窗口手动导入；不是全游戏资料，解锁绑定采取保守范围。",
+  "materials": [
+    {
+      "id": "bwiki-yangyang-intro", "title": "秧秧与漂泊者的初遇", "section": "世界之初与今州初行",
+      "text": "秧秧与炽霞在云陵谷发现失忆的漂泊者，随后和白芷会合，带漂泊者前往今州。秧秧在这段初行中承担引导与照应的角色。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/角色经历/秧秧", "source_revision": "unknown", "checked_at": "2026-11-12",
+      "categories": ["剧情梗概", "人物经历"], "characters": ["秧秧", "漂泊者", "炽霞", "白芷"],
+      "terms": ["初遇", "失忆", "云陵谷", "今州", "陪伴"], "quests": ["prologue-1", "prologue-2"],
+      "available_after": "chapter1-act1", "event_time": "主线初期", "kind": "summary", "perspective": "reported", "reviewed": true
+    },
+    {
+      "id": "huiji-yangyang-liuxi", "title": "流息：秧秧感知讯息的方式", "section": "简介与共鸣能力",
+      "text": "流息是秧秧能够感知和解读的特殊气流，与声音及情感信息有关。这是作品中的共鸣能力设定，不能据此推断桌宠能够读取没有提供给它的现实信息。",
+      "source_url": "https://wuwa.huijiwiki.com/wiki/秧秧", "source_revision": "unknown", "checked_at": "2026-11-12",
+      "categories": ["世界观", "人物经历"], "characters": ["秧秧"],
+      "terms": ["流息", "风", "感知", "共鸣能力"], "quests": ["chapter1-act1"],
+      "available_after": "chapter1-act1", "event_time": "不适用", "kind": "summary", "perspective": "reported", "reviewed": true
+    },
+    {
+      "id": "bwiki-black-flower-split", "title": "发现跟踪后的分头行动", "section": "第一章·第五幕 欲知天将雨",
+      "text": "维里奈重现黑花后，秧秧注意到附近还有其他黑色花瓣，并发现有人跟踪。队伍随后分头行动：秧秧与炽霞回城，漂泊者去处理跟踪者。秧秧在讨论分开行动时关心漂泊者的安全。",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/任务回顾/欲知天将雨", "source_revision": "unknown", "checked_at": "2026-11-12",
+      "categories": ["剧情梗概", "人物经历"], "characters": ["秧秧", "漂泊者", "炽霞", "维里奈"],
+      "terms": ["黑花", "跟踪", "分头行动", "担心", "安全", "黑海岸"], "quests": ["chapter1-act5"],
+      "available_after": "chapter1-act5", "event_time": "第一章第五幕", "kind": "summary", "perspective": "reported", "reviewed": true
+    }
+  ]
+}

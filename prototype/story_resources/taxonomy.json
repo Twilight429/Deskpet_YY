@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-12",
+  "access_note": "分类页已通过正常浏览器读取核对。2026-11-12 直接公共 API 取得剧情梗概分类首页及两个人物经历正文；档案回顾/前缀返回 403，2026-11-13 同方式复核仍拒绝。尚无批量获取及 AI 应用授权，自动同步默认关闭，全量正文未取得。",
+  "categories": [
+    {"id": "剧情梗概", "parents": [], "url": "https://wuwa.huijiwiki.com/wiki/分类:剧情梗概", "note": "含剧透提醒的页面自动归类，不是严格任务树。"},
+    {"id": "人物经历", "parents": ["剧情梗概"], "virtual": true, "note": "本地检索入口；对应人物/经历页，不冒称站点正式子分类。"},
+    {"id": "世界观", "parents": [], "url": "https://wuwa.huijiwiki.com/wiki/分类:世界观"},
+    {"id": "时间线", "parents": ["剧情梗概", "世界观"], "url": "https://wuwa.huijiwiki.com/wiki/分类:时间线", "note": "历史年代与揭晓进度分别记录，考据中的假设不能自动视为事实。"},
+    {"id": "心之集域剧情", "parents": ["剧情梗概"], "url": "https://wuwa.huijiwiki.com/wiki/分类:心之集域剧情"},
+    {"id": "地区", "parents": ["世界观"]},
+    {"id": "读物", "parents": ["世界观"]},
+    {"id": "机械体", "parents": ["世界观"]},
+    {"id": "浸梦海床", "parents": ["世界观"]},
+    {"id": "鸣式", "parents": ["世界观"]},
+    {"id": "内测设定", "parents": ["世界观"], "excluded_by_default": true},
+    {"id": "NPC", "parents": ["世界观"]},
+    {"id": "岁主", "parents": ["世界观"]},
+    {"id": "物品", "parents": ["世界观"]},
+    {"id": "组织", "parents": ["世界观"]}
+  ]
+}

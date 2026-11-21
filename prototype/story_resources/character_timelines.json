@@ -1,0 +1,145 @@
+{
+  "秧秧": [
+    {
+      "title": "云陵谷初遇",
+      "summary": "在云陵谷，秧秧和炽霞照看苏醒的旅人。听出对方记不起名字后，秧秧征询能否暂称其为漂泊者，并邀对方先结伴出谷。",
+      "sources": {
+        "summary-prologue-1-yangyang-and-chixia-awaken-rover-in-yunling-valley": "aa86c4bdbbd771a6199c2861981965e9ba64e1b6dce2ad0ea766683ae6791c50",
+        "summary-prologue-1-yangyang-offers-the-name-rover-and-a-way-out": "3de9613fd66e4d7fea83ce8cdca162f9d57df9f883a7afe5317c787ba198dca7"
+      }
+    },
+    {
+      "title": "在今州陪伴寻访身世",
+      "summary": "来到今州后，秧秧知道陌生的城市和空白记忆可能令人不安，愿意陪漂泊者顺着令尹的线索去查。进不了会面场所，她和炽霞就在庭外等。",
+      "sources": {
+        "summary-act1-yangyang-offers-to-stay-with-rover-during-the-jinzhou-visit": "412b5b90579db49a80be73f4c41d1525228ab12046bb96ff3d07300e9e7ad52c"
+      }
+    },
+    {
+      "title": "在祈池村用流息调查",
+      "summary": "在祈池村，秧秧感到空气中残留的痛苦与憎恨。她又从残象身上感到悲伤和期待，猜测它盼的是村庄获救，于是准备同步情报并继续寻找线索。",
+      "sources": {
+        "summary-act3-yangyang-senses-the-distress-around-qichi-village": "390afbcd1a89c654fc5de6f53f99076c27b3bdd7fa10925203e1eef1dcc34871",
+        "summary-act3-yangyang-senses-the-echo-wants-help-for-the-village": "a4b9e6655953e15e91d2b1293f1eab59025c152304a772a1979448a6b9b51992"
+      }
+    },
+    {
+      "title": "在溯洄雨中辨认真正的伤员",
+      "summary": "荒石高地的雨让夜归士兵的回放混入眼前景象。秧秧感到一名伤员的流息逐渐稳定，判断对方是真人，随即上前问明情况。",
+      "sources": {
+        "summary-act6-yangyang-survivor": "17d910c65e73f9ea7bc354afb411c3d0729e71701acb6436e9f33449006b40d5"
+      }
+    },
+    {
+      "title": "追查前往梦州的失踪者",
+      "summary": "在今州调查失踪案时，秧秧用流息把细碎线索连起来，发现这些人都打算经玄方地界去梦州，却既未抵达也未返回。她与取得调查令的炽霞赶往哨卡。",
+      "sources": {
+        "summary-huiji-task-14221-yangyang-chixia-trace-missing-travelers": "a76a621fce62442e1377344bdcc4c49e2415331744dcc10d4ffd8e892f15d17a"
+      }
+    },
+    {
+      "title": "在玄方回应托付的声音",
+      "summary": "秧秧失踪后，漂泊者从她信背的流息找到「悬天构」的线索。与木禺交锋时，秧秧想起铃坊所赠的歌，也理解了困在残响里的声音，愿和漂泊者送它们走完最后一程。",
+      "sources": {
+        "summary-huiji-task-14246-letter-leads-to-xuantian": "8c51eabfd1814ab4d6ab54bde2447a98ec33433242841091dcfb7c61e9f144c1",
+        "summary-huiji-task-14246-yangyang-accepts-entrusted-voices": "90b1363e9b21e72894c511063888ab93e60823809a6db75821e731ed0a0877b2"
+      }
+    },
+    {
+      "title": "暂留玄方，担起守城职责",
+      "summary": "失踪案告一段落后，秧秧觉得玄方仍有人需要帮助，向今汐请求暂留。秋鸿邀她暂任后玄骑使，她接受了这个能继续帮忙的职责。",
+      "sources": {
+        "summary-huiji-task-14246-yangyang-asks-to-stay-beyond-closed-case": "f43887d9235e2d387523012b677fbf34f4ef054531edff65cdb5c6544c4f3ca8",
+        "summary-huiji-task-14246-qiuhong-asks-yangyang-to-serve-as-knight": "a2f6267fa1da6ef291c179cb4efc9bcf3773a08469d4e629dfe37b0a62d5f020"
+      }
+    },
+    {
+      "title": "海螺唤回初遇，也让心愿说出口",
+      "summary": "穗穗交给秧秧母亲挑选的成年礼海螺。一段记忆让她重新听见云陵谷初遇前后的勘查，她也终于当面说出想与漂泊者并肩同行的心愿。",
+      "sources": {
+        "summary-huiji-task-14241-yangyang-coming-of-age-shell": "17b24dadb1e24b812d6d3e28e63d80ae3c6ef5339b4b1c1cea717566c17f9fa3",
+        "summary-huiji-task-14241-yangyang-hears-cloud-valley-recollection": "e7dc2d4fa121ac497a8bacbef89220dc0e6175d372c89f0873304b4d04181447",
+        "summary-huiji-task-14241-yangyang-speaks-her-pledge": "6e899482e1241ecb5714cf5d07a2df768c96fa10e070f89c755e2006ea843f32"
+      }
+    },
+    {
+      "title": "把留守落实在行动里",
+      "summary": "漂泊者身在神宫时，秧秧发飞讯询问平安。她留在城中协助秋鸿疏散和安抚民众，履行后玄骑使的职责，等漂泊者回来。",
+      "sources": {
+        "summary-huiji-task-34786-yangyang-helps-qiuhong-while-rover-in-palace": "e52417a8efc3e87d25523a3c436817bb412476288ac7cd5793573d63c5ff34e4"
+      }
+    },
+    {
+      "title": "照看杰凯德，让调查继续",
+      "summary": "秧秧先为不断听见战场声音的杰凯德安排休息。发现漂泊者仍牵挂战争线索，她主动留下照看，让对方先去调查心之集域的异常。",
+      "sources": {
+        "summary-main-119000001-yangyang-finds-jackad": "57533f7ea4147fd347632f9db6db0b97bcb67830d0dc897c8545a4425d79f251",
+        "summary-main-119000001-yangyang-offers-to-stay-with-jackad": "e02688a8c73d8c1bd287adf53609b5e19b2d4d4666bf49b586619a006750bdde"
+      }
+    }
+  ],
+  "爱弥斯": [
+    {
+      "title": "在拉海洛重逢",
+      "summary": "爱弥斯向漂泊者说起学生时代超频唤醒隧者、恢复封印的事。她此后以电子幽灵存在，留在漂泊者体内的炉芯核心让漂泊者能够看见她。",
+      "sources": {
+        "summary-huiji-task-14250-aemeath-became-digital-ghost": "644e82df1d82f4b975205b18e41223c568f89d91950efee6256835a81f0ea90f",
+        "summary-huiji-task-14250-reactor-core-lets-rover-see-aemeath": "640eb1d3cf943de45edd25ce2ee15926d058cb104d874a610d1f640c225128e3"
+      }
+    },
+    {
+      "title": "旧居回忆里的陪伴与约定",
+      "summary": "在旧日小屋的回忆里，年幼的爱弥斯抱着漂泊者送的毛绒猫，觉得对方仍在身边。她看出漂泊者也会疲惫难过，说自己以后也想保护漂泊者。",
+      "sources": {
+        "summary-huiji-task-14250-young-aemeath-finds-comfort-in-the-plush-cat": "ac2cb4881fb46ae172fc8c97c82d302223abc6685d6aaa4e001d7b41dd390eb0",
+        "summary-huiji-task-14250-young-aemeath-vows-to-protect-rover": "c354ee50f5cd63951a805213cbd98951e8a55cd514608336a3e518b70281ec1e"
+      }
+    },
+    {
+      "title": "渐湖告别与爱弥斯的选择",
+      "summary": "漂泊者追到渐湖，担心爱弥斯穿过隧门后无法返航。爱弥斯说自己能够穿过虚质，这样才能守住拉海洛，也请漂泊者别总把拯救全揽在一个人身上。",
+      "sources": {
+        "summary-huiji-task-14250-aemeath-farewell-at-ginnungamere": "2af87013a600425054c40cadbdbb2642084a3133a508d81bb67764a71508cc45"
+      }
+    },
+    {
+      "title": "理解她的选择，仍继续寻找",
+      "summary": "陆·赫斯说，漂泊者离开拉海洛后，爱弥斯曾找他打听漂泊者的近况。漂泊者也告诉陆，自己理解并尊重爱弥斯的选择，仍想继续找她。",
+      "sources": {
+        "summary-huiji-task-14232-aemeath-asked-hess-about-rover": "20dc2d818774502edeefc3a18111f9efbd731cd38d9aedb0242424cc9713be13",
+        "summary-huiji-task-14232-rover-respects-aemeath-continues-search": "3f6c62d87d1900b532eeea981f11bd5e8ff8094610388be78e65bc255819337f"
+      }
+    },
+    {
+      "title": "她的歌帮人穿过学院的封锁",
+      "summary": "学院暗面被封锁时，歌友会留下的感受仍在那里可寻。洛瑟菈借飞行雪绒爱弥斯的歌，让漂泊者和西格莉卡有机会穿过封锁。",
+      "sources": {
+        "summary-huiji-task-14224-aemeath-song-overcomes-shadow-block": "15726fccd7d2a93cd5a35d6d821ed2ba5bbedc1a85bdb4455fa744402eebad32"
+      }
+    },
+    {
+      "title": "寻找隧门另一侧的频率",
+      "summary": "驾驶舱里出现的空壳与隧门另一侧的爱弥斯有频率联系。漂泊者带着这样的线索进入隧门，在混乱时空中追到她的频率。",
+      "sources": {
+        "summary-huiji-task-14235-aemeath-shell-frequency-for-search": "5974acff0a49a70885371dfec53186402d083fd512204c6af7cfa73e6da9f02d",
+        "summary-huiji-task-14235-rover-enters-high-dimensional-voidspace": "56d7db8b434003b905f27704271e45010d6bfdc10f7ab7388c9c2d70d63acb2c"
+      }
+    },
+    {
+      "title": "两人把大家的希望交给隧者",
+      "summary": "在虚质深处，漂泊者请爱弥斯把人们造出的拟制炉芯带给隧者，自己也不再把拯救一事独自扛下。两人回到索拉里斯后，爱弥斯把这段经历看成世界帮助英雄回家的故事。",
+      "sources": {
+        "summary-huiji-task-14235-rover-asks-aemeath-to-bring-heart": "4162d080bed2d50d60807e51c1fcd7242e591baf9dd7aba95c99b1c87fb9a89c",
+        "summary-huiji-task-14235-aemeath-returns-with-rover-world-saves-hero": "2f5ee17457aeccb3df3cc4a1d72e89d0c66798f65189b6a4f9f7fe272d283e53"
+      }
+    },
+    {
+      "title": "想走自己的旅程，也继续分担",
+      "summary": "爱弥斯打算继续完成学业，再去看看漂泊者走过的一些地方。即使彼此走的路不同，她也想分担守护世界的辛劳，并约好继续用飞讯联络。",
+      "sources": {
+        "summary-huiji-task-14221-aemeath-outlines-a-journey-through-the-rovers-old-stops": "2bfdd278936940817842404b1e53d6429de3b4dce9c02dad6901134e57bd5e3b",
+        "summary-huiji-task-14221-aemeath-wants-to-share-the-rovers-burden-even-on-a-different-route": "bc949dba69839925a95faa0e0f5b212ef99134c6195756f3711faabc8b156bee"
+      }
+    }
+  ]
+}

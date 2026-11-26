@@ -96,8 +96,9 @@ def open_review_window(app):
     tree.heading("#0",text="来源页");tree.heading("section",text="小节");tree.heading("revision",text="修订");tree.heading("review",text="状态")
     tree.column("#0",width=220);tree.column("section",width=260);tree.column("revision",width=90);tree.column("review",width=90)
     tree.pack(fill="x")
+    footer=ttk.Frame(frame);footer.pack(side="bottom",fill="x")
     details=tk.Text(frame,wrap="word",height=15);details.pack(fill="both",expand=True,pady=8)
-    row=ttk.Frame(frame);row.pack(fill="x")
+    row=ttk.Frame(footer);row.pack(fill="x")
     ttk.Label(row,text="揭晓任务").pack(side="left")
     gate=tk.StringVar();picker=ttk.Combobox(row,textvariable=gate,state="readonly",width=48,values=[q["label"] for q in app.story.catalog["quests"]]);picker.pack(side="left",padx=8)
     chunks={};selected=None
@@ -136,6 +137,6 @@ def open_review_window(app):
             cache.review(selected['id'],key,app.story,selected['revision'],expected_text=selected['text'])
             app.publish_sources();refresh();status.set("已校对并发布该片段；只有满足任务进度时才参与检索。")
         except (ValueError,OSError) as error:messagebox.showinfo("素材审核",str(error),parent=win)
-    ttk.Button(row,text="确认校对并入库",command=review).pack(side="left")
-    ttk.Button(frame,text="刷新片段列表",command=refresh).pack(anchor="w",pady=6)
+    ttk.Button(row,text="确认校对并入库",command=review,style="Primary.TButton").pack(side="left")
+    ttk.Button(footer,text="刷新片段列表",command=refresh).pack(anchor="w",pady=6)
     refresh();return win

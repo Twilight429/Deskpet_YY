@@ -141,7 +141,8 @@ def open_ocr_window(app):
     def stop():
         app.ocr.stop();app.ocr_status="字幕采集已停止"
     for name,action in (("开始",start),("暂停",pause),("继续",resume),("停止",stop)):
-        ttk.Button(row,text=name,command=lambda fn=action:app.safe(fn)).pack(side="left",padx=(0,6))
+        ttk.Button(row,text=name,command=lambda fn=action:app.safe(fn),
+                   style="Primary.TButton" if name=="开始" else "TButton").pack(side="left",padx=(0,6))
     def clear():
         app.ocr.invalidate_context();app.story.clear_subtitles();app.ocr_last="";app.ocr_status="字幕缓存已清空"
         app.invalidate_turn();app.engine.reset_chat()

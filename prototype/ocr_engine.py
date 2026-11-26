@@ -32,8 +32,10 @@ class WindowsOcrEngine:
     def __init__(self, cache_dir,preprocessing='none'):
         self.cache_dir=Path(cache_dir)
         self.proc=None
+        self.reader=None
         self.messages=queue.Queue()
         self.lock=threading.Lock()
+        self.lifecycle_lock=threading.Lock()
         self.language=None
         self.preprocessing=preprocessing
 
@@ -42,6 +44,8 @@ class WindowsOcrEngine:
             for line in proc.stdout:
                 try:messages.put(json.loads(line))
                 except (ValueError,UnicodeError):pass
+        except OSError:
+            pass
         finally:
             messages.put({"kind":"error","detail":"OCR helper exited."})
 
@@ -56,16 +60,20 @@ class WindowsOcrEngine:
         return message
 
     def start(self):
-        if self.proc and self.proc.poll() is None:
+        proc=self.proc
+        if proc and proc.poll() is None:
             return
         if os.name!="nt":raise OcrError("自动 OCR 当前需要 Windows。")
         shell=Path(os.environ.get("WINDIR",r"C:\Windows"))/"System32/WindowsPowerShell/v1.0/powershell.exe"
-        self.messages=queue.Queue()
-        self.proc=subprocess.Popen([str(shell),"-NoLogo","-NoProfile","-NonInteractive","-File",
-            str(Path(__file__).with_name("windows_ocr_worker.ps1"))],
-            stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,
-            encoding="utf-8",text=True,bufsize=1,creationflags=getattr(subprocess,"CREATE_NO_WINDOW",0))
-        threading.Thread(target=self._read,args=(self.proc,self.messages),daemon=True,name="ocr-results").start()
+        self.close()
+        with self.lifecycle_lock:
+            self.messages=queue.Queue()
+            self.proc=subprocess.Popen([str(shell),"-NoLogo","-NoProfile","-NonInteractive","-File",
+                str(Path(__file__).with_name("windows_ocr_worker.ps1"))],
+                stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,
+                encoding="utf-8",text=True,bufsize=1,creationflags=getattr(subprocess,"CREATE_NO_WINDOW",0))
+            self.reader=threading.Thread(target=self._read,args=(self.proc,self.messages),daemon=True,name="ocr-results")
+            self.reader.start()
         ready=self._receive(20)
         if ready.get("kind")!="ready":raise OcrError("OCR 初始化失败。")
         self.language=ready["language"]
@@ -93,10 +101,28 @@ class WindowsOcrEngine:
                 path.unlink(missing_ok=True)
 
     def close(self):
-        proc=self.proc
-        self.proc=None
-        if proc and proc.poll() is None:
-            try:proc.terminate();proc.wait(timeout=3)
-            except (OSError,subprocess.TimeoutExpired):
-                try:proc.kill()
+        with self.lifecycle_lock:
+            proc,reader=self.proc,self.reader
+            self.proc=self.reader=None
+        if proc is None:
+            return
+        if proc.poll() is None:
+            try:
+                proc.terminate()
+                proc.wait(timeout=3)
+            except subprocess.TimeoutExpired:
+                try:
+                    proc.kill()
+                    proc.wait(timeout=3)
+                except (OSError,subprocess.TimeoutExpired):
+                    pass
+            except OSError:
+                pass
+        if reader is not None:
+            reader.join(timeout=1)
+        # Leave stdout with the reader if the pipe has not received EOF yet.
+        streams=(proc.stdin,) if reader is not None and reader.is_alive() else (proc.stdin,proc.stdout)
+        for stream in streams:
+            if stream is not None:
+                try:stream.close()
                 except OSError:pass

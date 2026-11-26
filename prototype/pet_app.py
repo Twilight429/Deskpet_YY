@@ -33,12 +33,12 @@ from source_controller import SourceController
 from source_sync import SourceError
 from source_window import open_source_window
 from progress_window import open_progress_window
+from ui_theme import (CARD, COCOA, COCOA_DARK, FIELD, FONT, GOLD, INK, LINE, MUTED, PAPER,
+                      RoundedPanel, install_theme, rounded_rectangle)
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
-PAPER, CARD, INK, MUTED, TEAL, LINE = "#f7f7f1", "#ffffff", "#2c4348", "#859396", "#36596a", "#dce4df"
 KEY = "#ff00ff"
-FONT = "Microsoft YaHei UI"
 
 
 class ScrollPane(tk.Frame):
@@ -111,10 +111,7 @@ class PetApp:
         self.bubble_until = time.monotonic()+9
         self.draft = ""
         self.busy = False
-        self.style = ttk.Style(self.root)
-        self.style.theme_use("clam")
-        self.style.configure("TCombobox", fieldbackground=CARD, background=CARD, foreground=INK, padding=7)
-        self.style.configure("Vertical.TScrollbar", background="#d5e0df", troughcolor=PAPER, arrowcolor=MUTED, bordercolor=PAPER)
+        self.style = install_theme(self.root)
         self.canvas = tk.Canvas(self.root, bg=KEY, bd=0, highlightthickness=0, cursor="hand2")
         self.canvas.pack(fill="both", expand=True)
         self.load_images()
@@ -346,18 +343,18 @@ class PetApp:
                 self.images[name] = original.subsample(scale,scale)
         self.pet_height = max(i.height() for i in self.images.values())
 
-    def rounded(self, canvas, x1, y1, x2, y2, radius, **kw):
-        return canvas.create_polygon(x1+radius,y1,x2-radius,y1,x2,y1,x2,y1+radius,x2,y2-radius,x2,y2,x2-radius,y2,x1+radius,y2,x1,y2,x1,y2-radius,x1,y1+radius,x1,y1, smooth=True, splinesteps=20, **kw)
-
     def rebuild_pet(self):
         c = self.canvas; c.delete("all"); w=self.pet_size+40; h=self.pet_height+91
         self.root.geometry(f"{w}x{h}")
-        self.bubble_shape = self.rounded(c, 12, 7, w-12, 46, 14, fill="#fffef7", outline="#cbdadd", width=1, tags="bubble")
-        c.create_polygon(w/2-7,45,w/2,52,w/2+7,45,fill="#fffef7",outline="", tags="bubble")
-        self.bubble_label = c.create_text(w/2,27,text=self.bubble_text,font=(FONT,9),fill="#557483",width=w-45,tags="bubble")
+        rounded_rectangle(c, 12, 9, w-12, 48, 15, fill="#ba946f", outline="", tags="bubble")
+        self.bubble_shape = rounded_rectangle(c, 12, 6, w-12, 45, 15, fill=CARD, outline=COCOA, width=1, tags="bubble")
+        c.create_polygon(w/2-7,44,w/2,52,w/2+7,44,fill=CARD,outline=COCOA,tags="bubble")
+        c.create_line(w/2-6,44,w/2+6,44,fill=CARD,tags="bubble")
+        self.bubble_label = c.create_text(w/2,26,text=self.bubble_text,font=(FONT,9),fill=COCOA_DARK,width=w-45,tags="bubble")
         self.pet_item = c.create_image(w/2,58,anchor="n",image=self.images["idle"],tags="pet")
-        self.rounded(c,w/2-75,h-27,w/2+75,h-3,10,fill="#f4f8f4",outline="#bdced1")
-        c.create_text(w/2,h-15,text="秧秧  ·  点击说说话",font=(FONT,8),fill="#526e77")
+        rounded_rectangle(c,w/2-78,h-25,w/2+78,h-2,11,fill=COCOA,outline=COCOA_DARK)
+        rounded_rectangle(c,w/2-78,h-28,w/2+78,h-5,11,fill=GOLD,outline=COCOA)
+        c.create_text(w/2,h-16,text="秧秧  ·  点击说说话",font=(FONT,8),fill=COCOA_DARK)
 
     def tick(self):
         now=time.monotonic()
@@ -409,7 +406,7 @@ class PetApp:
 
     def context_menu(self,e):
         self.last_touch=time.monotonic()
-        menu=tk.Menu(self.root,tearoff=False,font=(FONT,10),bg=CARD,fg=INK,activebackground="#e4eff2",bd=1)
+        menu=tk.Menu(self.root,tearoff=False,font=(FONT,10),bg=CARD,fg=INK,activebackground=GOLD,activeforeground=COCOA_DARK,bd=1)
         menu.add_command(label="聊天",command=lambda:self.open_panel("chat"))
         menu.add_command(label="设置",command=lambda:self.open_panel("settings"))
         menu.add_separator()
@@ -431,7 +428,8 @@ class PetApp:
     def toggle_animation(self):self.animating=not self.animating
 
     def button(self,parent,text,command,primary=False,small=False):
-        return tk.Button(parent,text=text,command=lambda:self.safe(command),bg=TEAL if primary else "#edf1ef",fg="#ffffff" if primary else "#536d73",activebackground="#dce8e8",activeforeground=INK,font=(FONT,8 if small else 9),relief="flat",bd=0,padx=12,pady=7,cursor="hand2",highlightthickness=0)
+        style = "Primary.TButton" if primary else "Compact.TButton" if small else "TButton"
+        return ttk.Button(parent, text=text, command=lambda:self.safe(command), style=style, cursor="hand2")
 
     def label(self,parent,text,size=10,color=INK,**kw):
         return tk.Label(parent,text=text,font=(FONT,size),bg=parent.cget("bg"),fg=color,anchor="w",justify="left",**kw)
@@ -449,34 +447,52 @@ class PetApp:
             sx,sy,x,y=window._move;nx=max(0,min(window.winfo_screenwidth()-window.winfo_width(),x+e.x_root-sx));ny=max(0,min(window.winfo_screenheight()-window.winfo_height()-35,y+e.y_root-sy));window.geometry(f"+{nx}+{ny}")
         widget.bind("<ButtonPress-1>",start);widget.bind("<B1-Motion>",move)
 
+    @staticmethod
+    def paint_panel(event):
+        canvas = event.widget
+        width, height = event.width, event.height
+        canvas.delete("decoration")
+        if width < 70 or height < 100:
+            return
+        rounded_rectangle(canvas, 1, 1, width-2, height-2, 27, fill=COCOA_DARK, outline="", tags="decoration")
+        rounded_rectangle(canvas, 3, 3, width-4, height-5, 25, fill=COCOA, outline="#a16f4e", tags="decoration")
+        rounded_rectangle(canvas, 5, 51, width-6, height-6, 21, fill=PAPER, outline="#edcda0", width=2, tags="decoration")
+        canvas.create_rectangle(14, 64, width-15, 74, fill="#f7e5c6", outline="", tags="decoration")
+        for x in range(15, width-24, 12):
+            canvas.create_line(x, 74, x+9, 64, fill="#edd6af", tags="decoration")
+
     def open_panel(self,page="chat"):
         self.last_touch=time.monotonic()
         if self.panel is None or not self.panel.winfo_exists():
             self.panel=tk.Toplevel(self.root)
             self.panel.title("秧秧")
             self.panel.overrideredirect(True)
-            self.panel.configure(bg=LINE)
+            backdrop = KEY if sys.platform == "win32" else COCOA_DARK
+            self.panel.configure(bg=backdrop)
+            if sys.platform == "win32":
+                self.panel.wm_attributes("-transparentcolor", KEY)
             self.panel.attributes("-topmost",self.topmost)
             self.panel.bind("<Escape>",lambda _:self.hide_panel())
             self.panel.bind("<Alt-F4>",lambda _:self.hide_panel())
-            border=tk.Frame(self.panel,bg=PAPER)
-            border.pack(fill="both",expand=True,padx=1,pady=1)
-            header=tk.Frame(border,bg=PAPER,height=52)
-            header.pack(fill="x")
-            header.pack_propagate(False)
-            self.panel_title=self.label(header,"秧秧",12,TEAL)
-            self.panel_title.pack(side="left",padx=17)
+            shell=tk.Canvas(self.panel,bg=backdrop,bd=0,highlightthickness=0)
+            shell.pack(fill="both",expand=True)
+            shell.bind("<Configure>",self.paint_panel)
+            header=tk.Frame(shell,bg=COCOA)
+            header.place(x=19,y=8,relwidth=1,width=-38,height=43)
+            self.panel_title=self.label(header,"秧秧",15,CARD)
+            self.panel_title.configure(font=(FONT,15,"bold"))
+            self.panel_title.pack(side="left",padx=(4,0))
             self.move_bind(header,self.panel)
             self.move_bind(self.panel_title,self.panel)
-            close=tk.Button(header,text="×",command=self.hide_panel,bg=PAPER,fg=MUTED,font=(FONT,17),relief="flat",bd=0,cursor="hand2")
-            close.pack(side="right",padx=(3,13))
+            close=ttk.Button(header,text="×",command=self.hide_panel,style="Close.TButton",cursor="hand2")
+            close.pack(side="right",padx=(8,0))
             self.page_button=self.button(header,"设置",lambda:self.render_page("chat" if self.current_page=="settings" else "settings"),small=True)
+            self.page_button.configure(style="Header.TButton")
             self.page_button.pack(side="right")
-            tk.Frame(border,bg=LINE,height=1).pack(fill="x")
-            self.content=tk.Frame(border,bg=PAPER)
-            self.content.pack(fill="both",expand=True,padx=16,pady=12)
+            self.content=tk.Frame(shell,bg=PAPER)
+            self.content.place(x=17,y=82,relwidth=1,width=-34,relheight=1,height=-99)
         sw,sh=self.root.winfo_screenwidth(),self.root.winfo_screenheight()
-        pw,ph=400,min(560,sh-75)
+        pw,ph=min(464,sw-28),min(612,sh-75)
         x=self.root.winfo_x()-pw-12
         if x<8:x=min(sw-pw-8,self.root.winfo_x()+self.root.winfo_width()+10)
         y=max(8,min(sh-ph-45,self.root.winfo_y()+self.root.winfo_height()-ph))
@@ -508,22 +524,26 @@ class PetApp:
         self.chat_status=self.label(status_row,"",8,MUTED,wraplength=255)
         self.chat_status.pack(side="left")
         self.stop_voice_button=self.button(status_row,"停止朗读",self.stop_voice,small=True)
-        composer=tk.Frame(footer,bg=CARD,highlightbackground=LINE,highlightthickness=1)
-        composer.pack(fill="x")
-        self.entry=tk.Entry(composer,font=(FONT,10),bg=CARD,fg=INK,relief="flat",bd=0)
+        composer_card=RoundedPanel(footer,color=FIELD,padding=(9,6))
+        composer_card.pack(fill="x")
+        composer=composer_card.body
+        self.entry=tk.Entry(composer,font=(FONT,10),bg=FIELD,fg=INK,insertbackground=COCOA,
+                            selectbackground=GOLD,selectforeground=INK,relief="flat",bd=0)
         self.entry.pack(side="left",fill="x",expand=True,padx=10,pady=12)
         self.entry.insert(0,self.draft)
         self.entry.bind("<Return>",lambda _:self.safe(self.send))
         self.send_button=self.button(composer,"发送",lambda:self.cancel_reply() if self.busy else self.send(),primary=True)
         self.send_button.pack(side="right",padx=4,pady=4)
-        transcript=tk.Frame(self.content,bg=PAPER)
-        transcript.pack(fill="both",expand=True,pady=(0,8))
+        transcript_card=RoundedPanel(self.content,padding=(12,11))
+        transcript_card.pack(fill="both",expand=True,pady=(0,8))
+        transcript=transcript_card.body
         scrollbar=ttk.Scrollbar(transcript,orient="vertical")
-        self.chat=tk.Text(transcript,wrap="word",bg=PAPER,fg=INK,relief="flat",bd=0,font=(FONT,10),spacing1=5,spacing3=8,padx=2,cursor="arrow",height=5,yscrollcommand=scrollbar.set)
+        self.chat=tk.Text(transcript,wrap="word",bg=CARD,fg=INK,relief="flat",bd=0,highlightthickness=0,
+                          font=(FONT,10),spacing1=5,spacing3=8,padx=4,pady=4,cursor="arrow",height=5,yscrollcommand=scrollbar.set)
         scrollbar.configure(command=self.chat.yview)
         scrollbar.pack(side="right",fill="y")
         self.chat.pack(side="left",fill="both",expand=True)
-        for tag,config in {"name":{"foreground":TEAL,"font":(FONT,9,"bold")},"body":{"foreground":INK,"lmargin1":4,"lmargin2":4,"spacing3":17},"user":{"foreground":"#647d82","justify":"right","spacing3":17},"meta":{"foreground":MUTED,"font":(FONT,8),"spacing3":10}}.items():
+        for tag,config in {"name":{"foreground":COCOA_DARK,"font":(FONT,9,"bold")},"body":{"foreground":INK,"lmargin1":4,"lmargin2":4,"rmargin":8,"spacing3":17},"user":{"foreground":COCOA_DARK,"justify":"right","lmargin1":32,"lmargin2":32,"rmargin":8,"spacing3":17},"meta":{"foreground":MUTED,"font":(FONT,8),"spacing3":10}}.items():
             self.chat.tag_configure(tag,**config)
         if not self.engine.history:
             self.chat.insert("end","秧秧\n","name")
@@ -555,25 +575,29 @@ class PetApp:
             if hasattr(self,"entry") and self.entry.winfo_exists():self.entry.delete(0,"end")
             self.render_page("chat")
 
-    def heading(self,parent,title,sub=None):
-        self.label(parent,title,12,TEAL).pack(anchor="w",pady=(2,8))
-        if sub:self.label(parent,sub,8,MUTED,wraplength=320).pack(anchor="w",pady=(0,10))
+    def settings_section(self,parent,title,sub=None):
+        panel=RoundedPanel(parent,padding=(14,11))
+        panel.pack(fill="x",padx=(0,8),pady=(0,9))
+        heading=self.label(panel.body,title,12,COCOA_DARK)
+        heading.configure(font=(FONT,12,"bold"))
+        heading.pack(anchor="w",pady=(0,8))
+        if sub:self.label(panel.body,sub,9,MUTED,wraplength=345).pack(anchor="w",pady=(0,10))
+        return panel.body
 
     def render_settings(self):
         pane=ScrollPane(self.content)
         pane.pack(fill="both",expand=True)
-        p=pane.body
-        self.heading(p,"对话连接")
+        p=self.settings_section(pane.body,"对话连接")
         self.provider_var=tk.StringVar(value="人格模型 / 兼容接口" if self.connections.values.get("provider")=="compatible" else "DeepSeek")
         provider=ttk.Combobox(p,textvariable=self.provider_var,values=["DeepSeek","人格模型 / 兼容接口"],state="readonly",font=(FONT,9))
         provider.pack(fill="x",padx=(0,8),pady=(0,8))
         provider.bind("<<ComboboxSelected>>",lambda _:self.change_provider_form())
         self.label(p,"API Key · 留空保留当前连接",8,MUTED).pack(anchor="w")
-        self.api_key_entry=tk.Entry(p,show="•",font=(FONT,10),bg=CARD,fg=INK,relief="solid",bd=1)
+        self.api_key_entry=ttk.Entry(p,show="•",font=(FONT,10))
         self.api_key_entry.pack(fill="x",ipady=6,pady=(5,6),padx=(0,8))
         self.remember_key_var=tk.BooleanVar(value=bool(self.connections.encrypted_key))
-        tk.Checkbutton(p,text="加密保存密钥",variable=self.remember_key_var,bg=PAPER,fg=MUTED,activebackground=PAPER,selectcolor=PAPER,font=(FONT,9),highlightthickness=0).pack(anchor="w")
-        row=tk.Frame(p,bg=PAPER)
+        ttk.Checkbutton(p,text="加密保存密钥",variable=self.remember_key_var,style="Card.TCheckbutton").pack(anchor="w")
+        row=tk.Frame(p,bg=CARD)
         row.pack(fill="x",pady=(6,0),padx=(0,8))
         self.model_var=tk.StringVar(value=self.connections.values["model"])
         self.model_picker=ttk.Combobox(row,textvariable=self.model_var,values=MODELS,state="readonly",font=(FONT,9),width=17)
@@ -582,20 +606,20 @@ class PetApp:
         self.test_connection_button=self.button(row,"测试",self.test_connection,small=True)
         self.test_connection_button.pack(side="right",padx=(0,5))
         self.base_url_var=tk.StringVar()
-        self.endpoint_entry=tk.Entry(p,textvariable=self.base_url_var,font=(FONT,9))
+        self.endpoint_entry=ttk.Entry(p,textvariable=self.base_url_var,font=(FONT,9))
         self.endpoint_entry.pack(fill="x",ipady=5,padx=(0,8),pady=(8,0))
         self.connection_result=self.label(p,self.connection_notice(),8,MUTED,wraplength=320)
         self.connection_result.pack(anchor="w",pady=(5,12))
         self.change_provider_form()
         main_tasks=[q for q in self.story.catalog['quests'] if q.get('kind','潮汐任务')=='潮汐任务']
-        self.heading(p,"剧情进度",f"选择最近完成的主线，作为检索起点。主线 {len(main_tasks)} 项；伴星等其他任务可逐项确认。")
+        p=self.settings_section(pane.body,"剧情进度",f"选择最近完成的主线，作为检索起点。主线 {len(main_tasks)} 项；伴星等其他任务可逐项确认。")
         labels=["尚未开始主线"]+[q["label"] for q in main_tasks]
         self.progress_var=tk.StringVar(value=self.story.progress_label)
         progress=ttk.Combobox(p,textvariable=self.progress_var,values=labels,state="readonly",font=(FONT,9))
         progress.pack(fill="x",padx=(0,8),pady=(0,6))
         progress.bind("<<ComboboxSelected>>",lambda _:self.safe(self.set_story_progress))
         self.progress_chain=tk.BooleanVar(value=self.story.includes_prerequisites)
-        self.progress_chain_control=tk.Checkbutton(p,text="同时确认已核实的前置任务（跳章时取消）",variable=self.progress_chain,command=lambda:self.safe(self.set_story_progress),bg=PAPER,font=(FONT,8),highlightthickness=0)
+        self.progress_chain_control=ttk.Checkbutton(p,text="同时确认已核实的前置任务（跳章时取消）",variable=self.progress_chain,command=lambda:self.safe(self.set_story_progress),style="Card.TCheckbutton")
         self.progress_chain_control.configure(state='disabled' if self.story.progress_mode=='custom' else 'normal')
         self.progress_chain_control.pack(anchor="w",pady=(0,6))
         self.button(p,'逐项选择已完成任务',lambda:open_progress_window(self),small=True).pack(anchor='w',pady=(0,6))
@@ -603,18 +627,20 @@ class PetApp:
         self.button(p,"剧情素材 · 检索与导入",lambda:open_story_window(self),small=True).pack(anchor="w",pady=(0,12))
         self.button(p,"人物剧情 · 回顾",lambda:open_character_story_window(self),small=True).pack(anchor="w",pady=(0,12))
         self.button(p,"剧情来源 · 同步与覆盖",lambda:open_source_window(self),small=True).pack(anchor="w",pady=(0,12))
-        self.heading(p,"字幕采集","本机中文 OCR，仅采集选定窗口的字幕区域。")
+        p=self.settings_section(pane.body,"字幕采集","本机中文 OCR，仅采集选定窗口的字幕区域。")
         self.button(p,"设置自动 OCR",lambda:open_ocr_window(self),small=True).pack(anchor="w",pady=(0,12))
-        self.heading(p,"声音")
+        p=self.settings_section(pane.body,"声音")
         self.voice_var=tk.BooleanVar(value=self.connections.values["voice_enabled"])
-        tk.Checkbutton(p,text="自动朗读回复",variable=self.voice_var,command=lambda:self.safe(self.toggle_voice),bg=PAPER,fg=INK,activebackground=PAPER,selectcolor=PAPER,font=(FONT,9),highlightthickness=0).pack(anchor="w")
-        row=tk.Frame(p,bg=PAPER)
+        ttk.Checkbutton(p,text="自动朗读回复",variable=self.voice_var,command=lambda:self.safe(self.toggle_voice),style="Card.TCheckbutton").pack(anchor="w")
+        row=tk.Frame(p,bg=CARD)
         row.pack(fill="x",padx=(0,8))
         self.label(row,"语速",9,MUTED).pack(side="left",padx=(0,10))
         self.voice_speed=tk.DoubleVar(value=self.connections.values["voice_speed"])
-        tk.Scale(row,from_=.7,to=1.3,resolution=.05,variable=self.voice_speed,orient="horizontal",bg=PAPER,highlightthickness=0,command=self.set_voice_speed).pack(side="left",fill="x",expand=True)
-        self.heading(p,"桌宠")
-        row=tk.Frame(p,bg=PAPER)
+        tk.Scale(row,from_=.7,to=1.3,resolution=.05,variable=self.voice_speed,orient="horizontal",bg=CARD,
+                 fg=INK,troughcolor="#efddbf",activebackground=GOLD,highlightthickness=0,
+                 command=self.set_voice_speed).pack(side="left",fill="x",expand=True)
+        p=self.settings_section(pane.body,"桌宠")
+        row=tk.Frame(p,bg=CARD)
         row.pack(fill="x",pady=(0,5))
         self.label(row,"大小",9,MUTED).pack(side="left",padx=(0,10))
         self.size_var=tk.StringVar(value={160:"小",200:"中",240:"大"}[self.pet_size])
@@ -622,10 +648,10 @@ class PetApp:
         size.pack(side="left")
         size.bind("<<ComboboxSelected>>",lambda _:self.resize_pet({"小":160,"中":200,"大":240}[self.size_var.get()]))
         self.topmost_var=tk.BooleanVar(value=self.topmost)
-        tk.Checkbutton(row,text="置顶",variable=self.topmost_var,command=self.toggle_topmost,bg=PAPER,fg=INK,activebackground=PAPER,selectcolor=PAPER,font=(FONT,9),highlightthickness=0).pack(side="left",padx=(10,0))
+        ttk.Checkbutton(row,text="置顶",variable=self.topmost_var,command=self.toggle_topmost,style="Card.TCheckbutton").pack(side="left",padx=(10,0))
         self.animation_var=tk.BooleanVar(value=self.animating)
-        tk.Checkbutton(row,text="动画",variable=self.animation_var,command=self.toggle_animation,bg=PAPER,fg=INK,activebackground=PAPER,selectcolor=PAPER,font=(FONT,9),highlightthickness=0).pack(side="left")
-        more=tk.Frame(p,bg=PAPER)
+        ttk.Checkbutton(row,text="动画",variable=self.animation_var,command=self.toggle_animation,style="Card.TCheckbutton").pack(side="left")
+        more=tk.Frame(p,bg=CARD)
         self.more_options=more
         def toggle_more():
             if more.winfo_manager():
@@ -640,18 +666,18 @@ class PetApp:
         self.more_button=self.button(p,"更多设置 ▸",toggle_more,small=True)
         self.more_button.pack(anchor="w",pady=(8,0))
         self.online_var=tk.BooleanVar(value=self.connections.values["online_enabled"])
-        tk.Checkbutton(more,text="使用在线对话",variable=self.online_var,command=lambda:self.safe(self.toggle_online),bg=PAPER,fg=INK,activebackground=PAPER,selectcolor=PAPER,font=(FONT,9),highlightthickness=0).pack(anchor="w")
+        ttk.Checkbutton(more,text="使用在线对话",variable=self.online_var,command=lambda:self.safe(self.toggle_online),style="Card.TCheckbutton").pack(anchor="w")
         self.label(more,"朗读质量",9,MUTED).pack(anchor="w",pady=(8,5))
         self.voice_steps=tk.StringVar(value=str(self.connections.values["voice_steps"]))
         steps=ttk.Combobox(more,textvariable=self.voice_steps,values=["8","16","32"],width=7,state="readonly",font=(FONT,9))
         steps.pack(anchor="w")
         steps.bind("<<ComboboxSelected>>",lambda _:self.set_voice_steps())
-        row=tk.Frame(more,bg=PAPER)
+        row=tk.Frame(more,bg=CARD)
         row.pack(fill="x",pady=8)
         self.button(row,"预加载声音",self.warmup_voice,small=True).pack(side="left",padx=(0,5))
         self.button(row,"重播回复",self.speak,small=True).pack(side="left")
         self.label(more,"对话会向所选模型发送当前消息、最近六轮对话、字幕与检索到的已解锁素材；声音在本机生成。",8,MUTED,wraplength=320).pack(anchor="w",pady=(5,10))
-        row=tk.Frame(more,bg=PAPER)
+        row=tk.Frame(more,bg=CARD)
         row.pack(fill="x",pady=(0,8))
         self.button(row,"新对话",self.reset_chat,small=True).pack(side="left",padx=(0,5))
         self.button(more,"清除保存的密钥",self.forget_api_key,small=True).pack(anchor="w",pady=(0,8))
